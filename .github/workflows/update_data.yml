@@ -1,0 +1,37 @@
+name: Napi Adat Frissites
+
+on:
+  schedule:
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Kód letöltése
+        uses: actions/checkout@v4
+
+      - name: Python beállítása
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Csomagok telepítése
+        run: pip install -r requirements.txt
+
+      - name: Adatgyűjtés futtatása
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+        run: python bot.py
+
+      - name: Élő webcím frissítése
+        run: |
+          git config user.name "AdatBot"
+          git config user.email "bot@users.noreply.github.com"
+          git add napi_adat.txt
+          git commit -m "Napi adat frissites" || exit 0
+          git push
