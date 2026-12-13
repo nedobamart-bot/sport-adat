@@ -2,10 +2,12 @@ name: Napi Adat Frissites
 
 on:
   schedule:
-    # UTC időzóna: 07:00 UTC = 08:00 CET | 17:30 UTC = 18:30 CET | 21:30 UTC = 22:30 CET
+    # 08:00 CET (reggeli frissítés)
     - cron: '0 7 * * *'
-    - cron: '30 17 * * *'
-    - cron: '30 21 * * *'
+    # 20:10 CET (a 20:30-as Muse briefing előtt)
+    - cron: '10 19 * * *'
+    # 21:35 CET (a 21:50-es GTD újraellenőrzés előtt)
+    - cron: '35 20 * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,7 +31,6 @@ jobs:
       - name: Adatgyűjtés futtatása
         env:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python bot.py
 
       - name: Élő webcím frissítése
