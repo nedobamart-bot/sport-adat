@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-15 14:38 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-15 15:05 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 13 (Összes hátralévő: 13)
 
 ==================================================
@@ -298,11 +298,11 @@ MECCS: [NBA] Portland Trail Blazers vs Denver Nuggets (UTC: 2026-12-16T04:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Portland Trail Blazers: Yang Hansen (Out - Ankle)
 - [ESPN Injury] Portland Trail Blazers: Jrue Holiday (Out - Shoulder)
 - [ESPN Injury] Portland Trail Blazers: Damian Lillard (Out - Calf)
 - [ESPN Injury] Portland Trail Blazers: Toumani Camara (Day-To-Day - Illness)
 - [ESPN Injury] Portland Trail Blazers: Vit Krejci (Out - Ankle)
-- [ESPN Injury] Portland Trail Blazers: Shaedon Sharpe (Out - Knee)
 - [ESPN Injury] Denver Nuggets: Spencer Jones (Out - Thumb)
 
 [ESPN PREVIEW]:
