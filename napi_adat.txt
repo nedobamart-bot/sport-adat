@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-16 08:55 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-16 09:18 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 17 (Összes hátralévő: 17)
 
 ==================================================
@@ -3967,11 +3967,12 @@ MECCS: [NHL] Philadelphia Flyers vs New York Rangers (UTC: 2026-12-17T00:30Z)
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Philadelphia Flyers: Porter Martone (Day-To-Day - Illness)
 - [ESPN Injury] Philadelphia Flyers: Dan Vladar (Injured Reserve - Lower Body)
+- [ESPN Injury] Philadelphia Flyers: Nikita Grebenkin (Injured Reserve - Back)
 - [ESPN Injury] New York Rangers: Eeli Tolvanen (Injured Reserve - Lower Body)
 - [ESPN Injury] New York Rangers: Pavel Dorofeyev (Injured Reserve - Lower Body)
 - [ESPN Injury] New York Rangers: Gabe Perreault (Injured Reserve - Lower Body)
+- [ESPN Injury] New York Rangers: Oliver Bjorkstrand (Injured Reserve - Upper Body)
 - [ESPN Injury] New York Rangers: Alberts Smits (Injured Reserve - Upper Body)
-- [ESPN Injury] New York Rangers: Aidan Thompson (Injured Reserve - Undisclosed)
 
 
 FORRÁS: 2 Important Flyers Out vs. Rangers (https://thehockeynews.com/nhl/philadelphia-flyers/latest-news/2-important-flyers-out-vs-rangers)
@@ -4210,6 +4211,7 @@ MECCS: [NHL] Colorado Avalanche vs New York Islanders (UTC: 2026-12-17T02:00Z)
 - [ESPN Injury] New York Islanders: Ryan Pulock (Out - Shoulder)
 - [ESPN Injury] New York Islanders: Anthony Duclair (Injured Reserve - Lower Body)
 - [ESPN Injury] New York Islanders: Kyle Palmieri (Injured Reserve - Knee)
+- [ESPN Injury] New York Islanders: Alexander Romanov (Injured Reserve - Knee)
 
 
 FORRÁS: Islanders vs. Avalanche (Dec 16, 2026) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401892943/islanders-avalanche)
