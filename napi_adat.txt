@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-17 01:34 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-17 06:15 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 12 (Összes hátralévő: 12)
 
 ==================================================
@@ -6,6 +6,7 @@ MECCS: [NBA] Indiana Pacers vs Portland Trail Blazers (UTC: 2026-12-18T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Indiana Pacers: Tyrese Haliburton (Day-To-Day - Leg)
 - [ESPN Injury] Indiana Pacers: Johnny Furphy (Out - Knee)
 - [ESPN Injury] Indiana Pacers: Quenton Jackson (Out - Foot)
 - [ESPN Injury] Indiana Pacers: Ben Sheppard (Out - Knee)
@@ -16,6 +17,22 @@ MECCS: [NBA] Indiana Pacers vs Portland Trail Blazers (UTC: 2026-12-18T00:00Z)
 - [ESPN Injury] Portland Trail Blazers: Shaedon Sharpe (Out - Knee)
 
 
+FORRÁS: Pacers Injury Report Today: Who Is Out vs Trail Blazers (https://statz.ai/nba/teams/indiana-pacers/injuries)
+TARTALOM:
+# Indiana Pacers injury report and the Trail Blazers injuries
+Their next game is against the Portland Trail Blazers on Thursday 17 December 2026, who list 6 players: Shaedon Sharpe (Out, expected back 2 Mar), Vit Krejci (Out, expected back 12 Jan), Jrue Holiday (Out, expected back 17 Dec), Hansen Yang (Out, expected back 17 Dec), Damian Lillard (Doubtful, expected back 2 Jan) and Toumani Camara (Questionable). The report was last updated Tuesday 15 December at 6:00 PM ET.
+
+Updated Tue, Dec 15 6:00 PM ET [...] 
+## Portland Trail Blazers injury report
+Injury/Illness - Left Shoulder Strain (2026-12-15, DEN@POR). Prior reporting (2026-12-15): Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets. Holiday will miss a fourth straight game due to a left shoulder strain. Sidy Cissoko and Scoot Henderson will continue to earn additional minutes with the veteran Holiday sidelined.
+  
+  Expected back 17 Dec
+- Hansen Yang [...] 
+Injury/Illness - Left Ankle Sprain (2026-12-15, DEN@POR). Prior reporting (2026-12-15): Hansen (ankle) has been ruled out for Tuesday's game against Denver. Hansen will miss his seventh out of Portland's last eight games due to a left ankle sprain. He was available for Saturday's game against the Hawks, but he didn't log any playing time.
+  
+  Expected back 17 Dec
+- Damian Lillard
+----------------------------------------
 FORRÁS: Indiana Pacers vs. Portland Trail Blazers - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/portland-trail-blazers-vs-indiana-pacers-2026-12-17-19-00)
 TARTALOM:
 # Indiana Pacers vs. Portland Trail Blazers - December 17, 2026
@@ -277,87 +294,7 @@ B/R Writers
 ----------------------------------------
 FORRÁS: Trail Blazers vs. Pacers (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401910130/trail-blazers-pacers)
 TARTALOM:
-PORPOR
-
-15-10, 8-5 Away
-
-Dec 18
-
-12:00 AM
-
-INDIND
-
-10-15, 5-6 Home
-
 # Portland Trail Blazers @ Indiana Pacers
-
-## Season Leaders
-
-POR
-
-Avg. Per Game
-
-IND
-
-Points
-
-24.0
-
-D. Avdija#8
-
-49.5 FG%, 70.0 FT%
-
-24.0
-
-Deni Avdija
-
-22.6
-
-P. Siakam#43
-
-50.9 FG%, 73.9 FT%
-
-22.6
-
-Pascal Siakam
-
-Rebounds
-
-11.2
-
-D. Clingan#23
-
-7.2 DRPG, 4.0 ORPG
-
-11.2
-
-Donovan Clingan
-
-10.0
-
-I. Zubac#40
-
-6.2 DRPG, 3.8 ORPG
-
-10.0
-
-Ivica Zubac
-
-Assists
-
-6.2
-
-D. Avdija#8
-
-3.6 TOPG, 32.6 MPG
-
-6.2
-
-Deni Avdija
-
-7.3
-
-A. Nembhard#2 [...] 
 ## Injury Report
 Portland Trail Blazers
 | Name | Status | Est. Return |
@@ -373,40 +310,257 @@ Indiana Pacers
 |  | OutFoot | Mar 2 |
 |  | OutKnee | Jan 2 |
 ----------------------------------------
-FORRÁS: 2026-2027 NBA Games: Trail Blazers Pacers Injury Report - TeamRankings.com (https://www.teamrankings.com/nba/matchup/trail-blazers-pacers-2026-12-17/injuries)
+FORRÁS: Blazers vs Pacers Prediction, Picks & Odds (Dec 17) (https://wiseguyteam.com/nba/blazers-vs-pacers-prediction)
 TARTALOM:
-# Portland at Indiana: Injury Report
-Thursday Dec 17, 2026 7:00 pm - Indianapolis, IN Odds: N/A, Total Points: N/A [...] 
-## Indiana Injuries
-| Name | Pos | Updated | Injury | Status | Details |
-|---|---|---|---|---|---|
-| Tyrese Haliburton | G | 12/14 | Calf | DAY TO DAY | Haliburton did not play in Sunday's (Dec. 13) game against the Pistons. |
-| Johnny Furphy | G | 12/10 | Knee | OUT | The Pacers said on Thursday (Dec. 10) that Furphy was assigned to the G-League for reconditioning. | [...] 
-| Quenton Jackson | G | 12/4 | Foot | OUT | The Pacers said on Friday (Dec. 4) that Jackson is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star. |
-| Ben Sheppard | G | 10/28 | Meniscus | OUT | Head coach Rick Carlise said on Wednesday (Oct. 28) that Sheppard will miss months after undergoing surgery to repair a torn meniscus in his left knee, per Tony East of Forbes.com. |
+# Blazers vs Pacers: Prediction, Odds and Picks
+Quick answer
+
+Portland Trail Blazers vs Indiana Pacers starts Thu, Dec 17, 7:00 PM ET at Gainbridge Fieldhouse. The Desk's lean: Blazers moneyline, best price once posted. Injury report: IND Johnny Furphy (Out) and 2 more; POR Jrue Holiday (Out) and 4 more.
+
+From the numbers on this page, compiled by the Wise Guy Desk. Page content last changed December 10, 2026. [...] Blazers vs Pacers prediction for Dec 17: the opening line is not posted yet. This page updates when books post a number.
+
+## Blazers vs Pacers: injuries and start time right now
+
+Blazers injuries
+
+the Blazers play another game first (Thu, Dec 10); the report for this game follows it updated 10:43 AM ET
+
+Pacers injuries
+
+the Pacers play another game first (Thu, Dec 10); the report for this game follows it updated 11:43 AM ET
+
+Start
+
+7:00 PM ET, Thu, Dec 17 updated 11:54 AM ET [...] Desk leans are free previews, not Wise Guy Team official plays.
+
+Portland Trail Blazers vs Indiana Pacers: Portland's better record and Deni Avdija's all-around game earn our lean to the Blazers in Indianapolis, but only if the price is right once odds post. · Gainbridge Fieldhouse
+
+The lean: Blazers moneyline, best price once posted
+
+Tip-offThu, Dec 17, 7:00 PM ET
+
+Get the free play before the games
 ----------------------------------------
-FORRÁS: Trail Blazers vs Pacers Prediction, Picks and Odds for December 17 (https://statz.ai/nba/news/portland-trail-blazers-vs-indiana-pacers-prediction-picks-odds-december-17-2026)
+FORRÁS: Trail Blazers vs Pacers Odds & Live Scores - December 17, 2026 | The Action Network (https://www.actionnetwork.com/nba-game/trail-blazers-pacers-score-odds-december-17-2026/295583)
 TARTALOM:
-We give the Indiana Pacers a 53% chance, against 47% for the Portland Trail Blazers. The injury that matters most is Damian Lillard, still
+# Trail Blazers vs. Pacers Odds & Betting Predictions - December 18, 2026
+## Pacers vs. Trail Blazers Injury Updates
+### Last 5 Matchups
+
+Indiana Pacers logo
+
+### Pacers Injuries
+
+Portland Trail Blazers logo
+### Trail Blazers Injuries
+- Damian LillardPG
+Lillard is doubtful with calf
+  
+  Doubtful
+- Jrue HolidayPG
+Holiday is out with shoulder
+  
+  Out
+- Vit KrejciPG
+Krejci is out with ankle
+  
+  Out
+- Shaedon SharpeSG
+Sharpe is out with knee
+  
+  Out
+- Toumani CamaraPF
+Camara is questionable with illness
+  
+  Questionable
+- Yang HansenC [...] 
+Hansen is out with ankle
+  
+  Out
+
+Player Stats
+- scoringPascal Siakam logoPascal Siakam22.4ppg
+- reboundingIvica Zubac logoIvica Zubac10.3rpg
+- assistsTyrese Haliburton logoTyrese Haliburton8apg
+- shootingIvica Zubac logoIvica Zubac56.8fg% [...] 
+Team Stats
+
+Trail Blazers
+
+Trail Blazers logo
+
+Pacers
+
+Pacers logo
+
+39-88 (44%)
+
+Field Goals
+
+41-88 (47%)
+
+20-26 (77%)
+
+Free Throws
+
+18-23 (78%)
+
+15-44 (34%)
+
+3P
+
+12-35 (34%)
+
+46.44
+
+Rebounds
+
+42.96
+
+24.8
+
+Assists
+
+27.8
+
+15.44
+
+Turnovers
+
+13.12
+
+7
+
+Steals
+
+7.8
+
+5.6
+
+Blocks
+
+4.4
+
+21.4
+
+Fouls
+
+19.36
+
+## Trail Blazers vs. Pacers Odds Comparison
+
+Could not load odds
 ----------------------------------------
-FORRÁS: Indiana Pacers at Portland Trail Blazers: Odds, Injury Updates, How ... (https://sports.yahoo.com/articles/indiana-pacers-portland-trail-blazers-143326762.html)
+FORRÁS: Indiana Pacers vs Portland Trail Blazers, 12/17: time, how to watch and preview · BlazersArgento (https://www.blazersargento.com/en/games/2026-12-17-por-ind)
 TARTALOM:
-Portland Trail Blazers Injury Report Deni Avdija (Back) Damian Lillard (Achilles) - Out for the Season Kris Murray (Illness) Shaedon Sharpe …
+# Last 5 games
+#### Portland 15-9
+
+LDAL95-129
+
+LMEM88-102
+
+WUTA118-109
+
+LMIN104-113
+
+WNOP112-109
+
+Home 7-4 · Road 8-5 · Last 10 6-4 · Streak L2
+
+#### Pacers 9-15
+
+LWAS105-106
+
+WMIA138-110
+
+WATL127-119
+
+WCLE124-107
+
+LCHI107-108
+
+Home 4-6 · Road 5-8 · Last 10 4-6 · Streak L1
+## Team leaders
+
+#### Portland
+- Deni Avdija24.0PTS
+- Donovan Clingan11.2REB
+- Deni Avdija6.0AST
+#### Pacers
+- Pascal Siakam22.6PTS
+- Ivica Zubac10.0REB
+- Andrew Nembhard7.3AST
+## Injuries
+
+Injury report → [...] 
+
+#### Portland
+- OutDamian Lillardright Calf · soreness
+- OutVit Krejcileft Ankle
+- OutShaedon Sharperight Knee · surgery
+- Day-to-dayJrue Holidayleft Shoulder · soreness
+#### Pacers
+- OutQuenton JacksonFoot · fracture
+- OutBen Sheppardleft Knee
+## Season series
+
+They have not met yet this season.
+----------------------------------------
+FORRÁS: Game Preview: Pacers vs Trail Blazers | Indiana Pacers (https://www.nba.com/pacers/preview-pacers-trailblazers-161210)
+TARTALOM:
+# Projected Starters
+Jeff Teague
+
+Jeff Teague
+
+Monta Ellis
+
+Monta Ellis
+
+Paul George
+
+Paul George
+
+Thaddeus Young
+
+Thaddeus Young
+
+Myles Turner
+
+Myles Turner
+
+Damian Lillard
+
+Damian Lillard
+
+C.J. McCollum
+
+C.J. McCollum
+
+Evan Turner
+
+Evan Turner
+
+Meyers Leonard
+
+Meyers Leonard
+
+Mason Plumlee
+
+Mason Plumlee [...] 
+
+Pacers: PG - Jeff Teague, SG - Monta Ellis, SF - Paul George, PF - Thaddeus Young, C - Myles TurnerTrail Blazers: PG - Damian Lillard, SG - C.J. McCollum, SF - Evan Turner, SF - Meyers Leonard, C - Mason Plumlee
+
+### Injury Report
+
+Pacers: None
+
+Trail Blazers: Festus Ezeli - out (left knee)
 ----------------------------------------
 FORRÁS: Trail Blazers vs. Pacers - Live Score - December 17, 2026 | FOX Sports (https://www.foxsports.com/nba/portland-trail-blazers-vs-indiana-pacers-dec-17-2026-game-boxscore-106897)
 TARTALOM:
-Siakam 22.4 PPG 5.6 RPG 3.5 APG TEAM STATS POR 6TH WEST 114.0 PPG 113.3 46.4 RPG 43.0 24.8 APG 27.8 15.4 TPG 13.1 110.6 PPG Allowed 114.1 IND 11TH EAST TEAM LEADERS POR Deni Avdija 24.0 PPG Pascal Siakam 22.4 Donovan Clingan 11.2 RPG Ivica Zubac 10.3 Deni Avdija 6.2 APG Andrew Nembhard 7.4 Donovan Clingan 2.1 BPG Kelly Oubre Jr. [...] 1.0 Jrue Holiday 1.2 SPG Quenton Jackson 1.5 IND PREVIOUS GAMES POR 12/12 ATL L 121-114 12/10 @DAL L 129-95 12/5 MEM L 102-88 12/3 UTA W 118-109 12/1 MIN L 113-104 IND 12/13 DET W 122-108 12/10 @WAS L 106-105 12/7 MIA W 138-110 12/2 @ATL W 127-119 12/1 @CLE W 124-107 PLAYER NEWS Donovan Clingan POR #23 - C Clingan logged 10 points (5-9 FG, 0-2 3Pt), 12 rebounds and three assists over 31 minutes during Saturday's 121-114 loss to the Hawks. [...] Ja Morant POR #1 - PG Morant contributed 20 points (7-13 FG, 2-4 3Pt, 4-4 FT), one rebound, seven assists and one steal in 39 minutes during Saturday's 121-114 loss to the Hawks. Tyrese Haliburton IND #0 - PG Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports. Ivica Zubac IND #40 - C Zubac posted 28 points (13-20 FG, 2-2 FT), 16 rebounds and three assists across 36 minutes in Sunday's 122-108 win over the Pistons.
-----------------------------------------
-FORRÁS: Pacers vs. Trail Blazers prediction: Why Portland is favored to win Sunday's NBA game [3/8/2026] (https://www.dimers.com/news/indiana-pacers-vs-portland-trail-blazers-prediction-nba-sunday-03-08-2026-ac)
-TARTALOM:
-# Pacers vs. Trail Blazers prediction: Why Portland is favored to win Sunday's NBA game [3/8/2026]
-This prediction follows the latest NBA Injury Report, which suggests the Trail Blazers lineup will feature stars like Deni Avdija, Jerami Grant and Jrue Holiday, while the Pacers will be led by Pascal Siakam, Andrew Nembhard and Jarace Walker.
-
-This article offers an expanded analysis of Sunday's matchup, including an expanded look at the predicted score, best bets and player prop picks.
-----------------------------------------
-FORRÁS: Portland Trail Blazers vs Indiana Pacers Dec 17, 2026 Game Summary | NBA.com (https://www.nba.com/game/por-vs-ind-0022600381)
-TARTALOM:
-Navigation Toggle Home Tickets Sync Calendar 2026-27 Regular Season Schedule National TV Games League Pass Schedule Emirates NBA Cup Schedule Local Viewing Options Inside The NBA Key Dates Tap To Watch Featured NBA TV Home Top Stories Key Dates Features NBA on Christmas Day Events Transactions History Writer Archive More Overview Players Teams Leaders Stats 101 Lineups Tool Dunk Score Inside the Game Cume Stats Media Central Game Stats Draft Quick Links Contact Us 2026-27 Regular Season [...] Division Conference Emirates NBA Cup Standings Atlantic Boston Celtics Brooklyn Nets New York Knicks Philadelphia 76ers Toronto Raptors Central Chicago Bulls Cleveland Cavaliers Detroit Pistons Indiana Pacers Milwaukee Bucks Southeast Atlanta Hawks Charlotte Hornets Miami Heat Orlando Magic Washington Wizards Northwest Denver Nuggets Minnesota Timberwolves Oklahoma City Thunder Portland Trail Blazers Utah Jazz Pacific Golden State Warriors LA Clippers Los Angeles Lakers Phoenix [...] Suns Sacramento Kings Southwest Dallas Mavericks Houston Rockets Memphis Grizzlies New Orleans Pelicans San Antonio Spurs League Roster Player Stats Starting Lineups Pronunciation Guide Injury Report Transactions NBA Pick'Em Home Pick'Em Tournament Challenge Fantasy Home Play Yahoo Fantasy FantasyPros Tools Play Sorare NBA NBA Store Shop End of Ordinary Jerseys Men Women Kids Custom Shop Hardwood Classics Hats Footwear Auctions NBA Game Worn NYC Store NBA Photo Store
+1.0 Jrue Holiday 1.2 SPG Quenton Jackson 1.5 IND PREVIOUS GAMES POR 12/12 ATL L 121-114 12/10 @DAL L 129-95 12/5 MEM L 102-88 12/3 UTA W 118-109 12/1 MIN L 113-104 IND 12/13 DET W 122-108 12/10 @WAS L 106-105 12/7 MIA W 138-110 12/2 @ATL W 127-119 12/1 @CLE W 124-107 PLAYER NEWS Toumani Camara POR #33 - PF Camara (illness) is available for Tuesday's game against the Nuggets. [...] Damian Lillard POR #0 - PG Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN. Tyrese Haliburton IND #0 - PG Haliburton (calf) is questionable for Wednesday's game against the Warriors. Johnny Furphy IND #12 - SG Furphy (knee) will remain on the inactive list for Wednesday's game against the Warriors.
 ----------------------------------------
 
 
@@ -426,170 +580,102 @@ MECCS: [NBA] Philadelphia 76ers vs Dallas Mavericks (UTC: 2026-12-18T00:00Z)
 - [ESPN Injury] Dallas Mavericks: Dereck Lively II (Out - Foot)
 
 
-FORRÁS: 76ers Injury Report 2026-27: Who Is Out vs Mavericks (https://statz.ai/nba/teams/philadelphia-76ers/injuries)
+FORRÁS: Mavericks vs. 76ers (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401910131/mavericks-76ers)
 TARTALOM:
-Philadelphia 76ers
+DALDAL
 
-# Philadelphia 76ers injury report and the Mavericks injuries
+13-10, 5-5 Away
 
-Updated Dec 14 at 1:40 PM ET.
+Dec 18
 
-Philadelphia 76ers logo Atlantic · 1st
+12:00 AM
 
-+0.2Net pts
+PHIPHI
 
-19thOffense
+18-7, 10-4 Home
 
-12thDefense
-
-9.00xTitle odds
-
-NextHThu 7:00 PM ET
-
-DAL Mavericks
-
-The Philadelphia 76ers list 5 players on the injury report: Ariel Hukporti (Out, expected back 1 Oct), Jaylen Brown (Out, expected back 17 Dec), Dean Wade (Out, expected back 17 Dec), Dominick Barlow (Probable) and Joel Embiid (Probable). [...] Their next game is against the Dallas Mavericks on Thursday 17 December 2026, who list 7 players: Dereck Lively II (Out, expected back 22 Dec), Tarik Biberovic (Out, expected back 22 Dec), Sergio De Larrea (Out, expected back 22 Dec), Kyrie Irving (Doubtful), Jett Howard (Questionable), Moussa Cisse (Questionable) and Tobi Lawal (Questionable). The report was last updated Monday 14 December at 1:40 PM ET.
-
-Updated Mon, Dec 14 1:40 PM ET [...] 
-## Philadelphia 76ers injury report
-- Dean Wade
-Injury/Illness - Left Hamstring Injury Management (2026-12-14, PHI@ORL). Prior reporting (2026-12-13): Wade (hamstring) won't play in Monday's game against Orlando. Wade will miss an eighth consecutive game due to left hamstring injury management. His next chance to play will come against the Mavericks on Thursday.
-  
-  Expected back 17 Dec
-- Dominick Barlow
-----------------------------------------
-FORRÁS: Mavericks vs. 76ers (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401910131)
-TARTALOM:
 # Dallas Mavericks @ Philadelphia 76ers
-## Team Stats
-112.9
 
-112.7
+## Season Leaders
 
-Points Against
+DAL
 
-111.3
+Avg. Per Game
 
-46%
+PHI
 
-Field Goal %
+Points
 
-46%
+25.2
 
-43.2
+C. Flagg#32
+
+47.6 FG%, 86.9 FT%
+
+25.2
+
+Cooper Flagg
+
+24.5
+
+T. Maxey#0
+
+46.2 FG%, 89.8 FT%
+
+24.5
+
+Tyrese Maxey
 
 Rebounds
 
-42.3
+6.7
 
-26.7
+P.J. Washington#25
+
+5.1 DRPG, 1.5 ORPG
+
+6.7
+
+P.J. Washington
+
+9.0
+
+J. Embiid#21
+
+7.1 DRPG, 1.9 ORPG
+
+9.0
+
+Joel Embiid
 
 Assists
 
-26.4
+7.0
 
-5.4
+C. Flagg#32
 
-Blocks
+3.2 TOPG, 34.5 MPG
 
-4.5
+7.0
 
-9.7
+Cooper Flagg
 
-Steals
+6.5
 
-8.1
-
+L. James#23 [...] 
 ## Injury Report
-
 Dallas Mavericks
-
-NameStatusEst. Return
-
-Dereck Lively IID. Lively IIC
-
-OutFoot
-
-Dec 22
-
-Marcus SasserM. SasserG
-
-GTDLeg
-
-Dec 10
-
-Caleb MartinC. MartinF
-
-GTDAnkle
-
-Dec 10
-
-Tarik BiberovicT. BiberovicF
-
-OutHeel
-
-Dec 19
-
-Sergio de LarreaS. de LarreaF
-
-OutKnee
-
-Dec 14
-
+| Name | Status | Est. Return |
+|---|---|---|
+|  | OutFoot | Dec 22 |
+|  | OutHeel | Dec 19 |
+|  | GTDKnee | Dec 14 | [...] 
 Philadelphia 76ers
-
-NameStatusEst. Return
-
-Dean WadeD. WadeF [...] 
-
-GTDHamstring
-
-Dec 10
-
-Jaylen BrownJ. BrownG
-
-GTDHamstring
-
-Dec 10
-
-Ariel HukportiA. HukportiC
-
-OFSAchilles
-
-Oct 1
-
-Full Injury Report
-----------------------------------------
-FORRÁS: Mavericks vs 76ers Prediction, Picks & Odds (Dec 17) (https://wiseguyteam.com/nba/mavericks-vs-76ers-prediction)
-TARTALOM:
-# Mavericks vs 76ers: Prediction, Odds and Picks
-Quick answer
-
-Dallas Mavericks vs Philadelphia 76ers starts Thu, Dec 17, 7:00 PM ET at Xfinity Mobile Arena. The Desk's lean: 76ers moneyline (no price posted yet, shop every book). Injury report: PHI Dean Wade (Out) and 3 more; DAL Dereck Lively II (Out) and 4 more.
-
-From the numbers on this page, compiled by the Wise Guy Desk. Page content last changed December 10, 2026. [...] Mavericks vs 76ers prediction for Dec 17: the opening line is not posted yet. This page updates when books post a number.
-
-## Mavericks vs 76ers: injuries and start time right now
-
-Mavericks injuries
-
-the Mavericks play another game first (Thu, Dec 10); the report for this game follows it updated 7:09 PM ET
-
-76ers injuries
-
-the 76ers play another game first (Thu, Dec 10); the report for this game follows it updated 12:14 AM ET
-
-Start
-
-7:00 PM ET, Thu, Dec 17 updated 11:54 AM ET [...] Desk leans are free previews, not Wise Guy Team official plays.
-
-Dallas Mavericks vs Philadelphia 76ers: Dallas plays its third game in four days while a rested Philadelphia team waits at home, and we lean the 76ers to win once a fair price posts. · Xfinity Mobile Arena
-
-The lean: 76ers moneyline (no price posted yet, shop every book)
-
-Tip-offThu, Dec 17, 7:00 PM ET
-
-Get the free play before the games
+| Name | Status | Est. Return |
+|---|---|---|
+|  | OutHamstring | Dec 14 |
+|  | OutHamstring | Dec 14 |
+|  | OFSAchilles | Oct 1 |
 ----------------------------------------
 FORRÁS: Philadelphia 76ers vs. Dallas Mavericks - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/dallas-mavericks-vs-philadelphia-76ers-2026-12-17-19-00)
 TARTALOM:
@@ -785,34 +871,44 @@ FORRÁS: Mavericks vs. 76ers - Live Score - December 17, 2026 | FOX Sports (http
 TARTALOM:
 Washington 6.7 RPG Joel Embiid 9.1 Cooper Flagg 7.0 APG LeBron James 6.4 Daniel Gafford 1.6 BPG Joel Embiid 1.1 Cooper Flagg 2.1 SPG VJ Edgecombe 1.6 PHI PREVIOUS GAMES DAL 12/10 POR W 129-95 12/4 SAS L 129-122 12/2 ORL L 104-96 11/30 BOS L 125-101 11/27 @PHX W 113-109 PHI 12/12 ORL L 118-100 12/10 DET L 110-93 12/4 @ATL L 107-98 12/2 DEN W 119-103 12/1 MEM W 103-97 PLAYER NEWS Kyrie Irving DAL #11 - SG Irving (thumb) is doubtful for Monday's game against the Bucks. [...] Santi Aldama DAL #34 - PF Aldama will start Monday's game against Milwaukee, Christian Clark of The Athletic reports. Joel Embiid PHI #21 - C Embiid (hip) is listed as available for Monday's game versus the Magic. Jaylen Brown PHI #7 - SF Brown (hamstring) is targeting Thursday's game against Dallas for his return to game action, Shams Charania of ESPN reports. DAL FOLLOW Follow a team and personalize your FOX Sports experience PHI
 ----------------------------------------
-FORRÁS: Sixers vs. Mavericks preview: How to watch, lineups, broadcast info (https://sixerswire.usatoday.com/story/sports/nba/sixers/2025/12/20/sixers-vs-mavericks-preview-how-to-watch-lineups-broadcast-info/87853050007)
+FORRÁS: Mavericks vs 76ers Prediction, Picks and Odds for December 17 (https://statz.ai/nba/news/dallas-mavericks-vs-philadelphia-76ers-prediction-picks-odds-december-17-2026)
 TARTALOM:
-# Sixers vs. Mavericks preview: How to watch, lineups, broadcast info
-## Notable injuries
-Sixers: NOT YET SUBMITTED
+The injury that matters most is Jaylen Brown, who is targeting a return from a hamstring problem. Lines move with injury news and money,
+----------------------------------------
+FORRÁS: Mavericks vs 76ers Preview, Start Time, TV Schedule, and Injury Report | Mavs Moneyball (https://mavsmoneyball.com/mavericks-game-previews/54298/mavericks-vs-76ers-preview-start-time-tv-stream-injury-report-how-to-watch)
+TARTALOM:
+# Mavericks vs 76ers Preview and Injury Update: Philly comes to Dallas
+Welcome to 2026 Maverick basketball
 
-Mavericks: OUT: Kyrie Irving (left knee surgery), Dante Exum (right knee surgery), Dereck Lively II (right foot injury management) QUESTIONABLE: Klay Thompson (left knee soreness) PROBABLE: Anthony Davis (illness)
+by Kirk Henderson [...] 
 
-## Uniform assignments
+The Dallas Mavericks (12-22) host the Philadelphia 76ers (17-14) Thursday evening in a match up on New Years Day. The Mavericks are coming off a few days of rest following an annoying loss to the Blazers in Portland where they got down huge early and couldn’t claw all the way back in. The Sixers played a wild game on Tuesday against the Memphis Grizzlies where they pulled it out in overtime.
 
-Sixers: Classic Edition (Black)
+Heres the main things you need to know before tipoff. [...] The Mavericks have a fairly clean injury report for them. The usual three are out: Dereck Lively, Kyrie Irving, Dante Exum. Joining them today for certain is D’Angelo Russell, who is out with an illness. Anthony Davis is not showing up on the report at all. On the Sixer side of things, Kelly Oubre is out as is Trendon Watford. Joel Embiid is listed as probable, a bit of a surprise to me.
 
-Mavericks: Association Edition (White)
+#### Join the conversation!
 
-## Probable starting lineups
+Sign up for a user account and get:
+----------------------------------------
+FORRÁS: Dallas Mavericks vs Philadelphia 76ers Projections (https://statz.ai/nba/games/philadelphia-76ers-vs-dallas-mavericks-2026-12-17/preview/projections)
+TARTALOM:
+MavericksDallas Mavericks
 
-Philadelphia 76ers [...] 
-* Guard - Tyrese Maxey
-* Guard - VJ Edgecombe
-* Forward - Paul George
-* Forward - Dominick Barlow
-* Center - Andre Drummond
 Dallas Mavericks
-* Guard - Ryan Nembhard
-* Guard - Naji Marshall
-* Forward - Cooper Flagg
-* Forward - PJ Washington
-* Center - Anthony Davis
+
+Thu, Dec 177:00 PMETPhiladelphia
+
+76ersPhiladelphia 76ers
+
+Philadelphia 76ers
+
+DAL2.38PHI1.72via Polymarket
+
+# Dallas Mavericks vs Philadelphia 76ers Player Projections
+
+Updated Dec 14, with the latest lineups and odds
+
+The Statz model for this game: win probability, spread, total and every player projection: Dallas Mavericks at Philadelphia 76ers, 17 December 2026. The written preview, odds and model sit on the main preview page.
 ----------------------------------------
 
 
@@ -865,6 +961,56 @@ MECCS: [NBA] Denver Nuggets vs Atlanta Hawks (UTC: 2026-12-18T02:00Z)
               Hawks: <a href="http://www.espn.com/nba/player/_/id/2490149/cj-mccollum">CJ McCollum</a>: out (calf), <a href="http://www.espn.com/nba/player/_/id/5105571/henri-veesaar">Henri Veesaar</a>: out for season (knee), Jalen Johnson: 
 
 
+FORRÁS: Atlanta Hawks Depth Chart and Starting Lineup 2026-27 (https://statz.ai/nba/teams/atlanta-hawks/depth-chart)
+TARTALOM:
+# Atlanta Hawks depth chart and starting lineup 2026-27
+DEN Nuggets
+
+The Atlanta Hawks expected starting lineup at the Denver Nuggets on Thursday 17 December 2026 is Dyson Daniels (G), Nickeil Alexander-Walker (G), Onyeka Okongwu (F-C), Kingston Flemings (G) and Luguentz Dort (G). First off the bench: Aaron Wiggins, Corey Kispert, Zuby Ejiofor and Jock Landale. Out: Henri Veesaar, Mouhamed Gueye, Asa Newell, CJ McCollum and Jalen Johnson. The five comes from recent starts, minus anyone ruled out; minutes are projected for the game. [...] 
+
+## Current Rotation & Positional Breakdown
+Expected five, projected minutes. Out: Jalen Johnson, CJ McCollum, Asa Newell, Mouhamed Gueye, Henri Veesaar, Rafael Castro
+
+Every team's starting lineup tonight →
+
+Dyson Daniels
+
+Dyson Daniels
+
+Nickeil Alexander-Walker
+
+Nickeil Alexander-Walker
+
+Aaron Wiggins
+
+Aaron Wiggins
+
+Kingston Flemings
+
+Kingston Flemings
+
+Luguentz Dort
+
+Luguentz Dort
+
+Keshon Gilbert
+
+Keshon Gilbert
+
+Nickeil Alexander-Walker
+
+Nickeil Alexander-Walker
+
+Dyson Daniels [...] 
+## Team Outlook
+Read the analysis:Hawks starter Flemings plays fewer minutes than the bench
+
+### Quick answers3 questions
+
+## Who is in the Atlanta Hawks starting lineup?
+
+The Atlanta Hawks have 5 expected starters at the Denver Nuggets on Thursday 17 December 2026: Dyson Daniels (G), Nickeil Alexander-Walker (G), Onyeka Okongwu (F-C), Kingston Flemings (G) and Luguentz Dort (G). Confirmed lineups come about 30 minutes before tip-off; this five allows for everyone on the injury report.
+----------------------------------------
 FORRÁS: Hawks at Nuggets Prediction, Odds & Lineups (Dec. 17, 2026) - OG.com (https://og.com/learn/hawks-at-nuggets-12-17-26-prediction)
 TARTALOM:
 # Atlanta Hawks at Denver Nuggets prediction, team news and lineups (Dec. 17, 2026)
@@ -901,7 +1047,87 @@ Projected starting five:
 ----------------------------------------
 FORRÁS: Hawks vs. Nuggets (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401910132/hawks-nuggets)
 TARTALOM:
+ATLATL
+
+15-9, 9-4 Away
+
+Dec 18
+
+2:00 AM
+
+DENDEN
+
+13-10, 5-4 Home
+
 # Atlanta Hawks @ Denver Nuggets
+
+## Season Leaders
+
+ATL
+
+Avg. Per Game
+
+DEN
+
+Points
+
+20.5
+
+J. Johnson#1O
+
+47.6 FG%, 79.1 FT%
+
+20.5
+
+Jalen Johnson
+
+25.6
+
+J. Murray#27
+
+50.1 FG%, 89.6 FT%
+
+25.6
+
+Jamal Murray
+
+Rebounds
+
+9.3
+
+J. Johnson#1O
+
+7.6 DRPG, 1.7 ORPG
+
+9.3
+
+Jalen Johnson
+
+10.9
+
+N. Jokic#15
+
+8.8 DRPG, 2.1 ORPG
+
+10.9
+
+Nikola Jokic
+
+Assists
+
+6.4
+
+J. Johnson#1O
+
+3.4 TOPG, 34.3 MPG
+
+6.4
+
+Jalen Johnson
+
+8.9
+
+N. Jokic#15 [...] 
 ## Injury Report
 Atlanta Hawks
 | Name | Status | Est. Return |
@@ -915,45 +1141,6 @@ Denver Nuggets
 | Name | Status | Est. Return |
 |---|---|---|
 |  | OutThumb | Dec 17 |
-----------------------------------------
-FORRÁS: Hawks vs Nuggets Prediction, Picks & Odds (Dec 17) (https://wiseguyteam.com/nba/hawks-vs-nuggets-prediction)
-TARTALOM:
-# Hawks vs Nuggets: Prediction, Odds and Picks
-Quick answer
-
-Atlanta Hawks vs Denver Nuggets starts Thu, Dec 17, 9:00 PM ET at Ball Arena. The Desk's lean: Nuggets moneyline (odds not posted yet, shop every book). Injury report: DEN Spencer Jones (Out); ATL Luguentz Dort (Out) and 4 more.
-
-From the numbers on this page, compiled by the Wise Guy Desk. Page content last changed December 10, 2026. [...] Hawks vs Nuggets prediction for Dec 17: the opening line is not posted yet. This page updates when books post a number.
-
-## Hawks vs Nuggets: injuries and start time right now
-
-Hawks injuries
-
-the Hawks play another game first (Tue, Dec 8); the report for this game follows it updated 5:49 AM ET
-
-Nuggets injuries
-
-the Nuggets play another game first (Thu, Dec 10); the report for this game follows it updated 7:44 PM ET
-
-Start
-
-9:00 PM ET, Thu, Dec 17 updated 11:54 AM ET [...] Desk leans are free previews, not Wise Guy Team official plays.
-
-Atlanta Hawks vs Denver Nuggets: Five Atlanta players are listed out for a trip a mile up, so we lean Nuggets moneyline, but only once a fair price posts. · Ball Arena
-
-The lean: Nuggets moneyline (odds not posted yet, shop every book)
-
-Tip-offThu, Dec 17, 9:00 PM ET
-
-Get the free play before the games
-
-Ross's free pick lands in your inbox on posting days. Posted before the games, graded in public, win or lose.
-
-Get it free
-----------------------------------------
-FORRÁS: Denver Nuggets vs. Atlanta Hawks - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/atlanta-hawks-vs-denver-nuggets-2026-12-17-19-00)
-TARTALOM:
-Denver Nuggets vs. Atlanta Hawks - December 17, 2026 ATL Dec 18 @ 07:30am on ALT DEN Preview Standings Ball Arena Denver, CO Injuries A. Newell PF Toe OUT C. McCollum PG Calf OUT J. Johnson SF Ankle OUT M. Gueye PF Foot OUT H. Veesaar C Knee OFS Injuries S. Jones SF Thumb OUT Team Comparison ATL DEN 15-10 SEASON RECORD 13-10 13-12 RECORD vs. [...] SPREAD 10-13 9-5 (A) HOME/AWAY 5-4 (H) L1 TEAM STREAK W1 6-4 LAST 10 5-5 League Rankings ATL DEN 11th (114.1) PPG 7th (115.3) 12th (2) PT DIFF 18th (-0.8) 2nd (29.2) APG 8th (27.7) 5th (9.5) SPG 8th (8.6) 29th (3.6) BPG 21st (4.5) 7th (45.3) RPG 28th (41) Season Leaders ATL DEN N. Alexander-Walker 20.3 PPG POINTS J. Murray 25.9 PPG D. Daniels 8.3 RPG REBOUNDS N. Jokić 10.7 RPG D. Daniels 5.7 APG ASSISTS N. Jokić 8.9 APG D. Daniels 2.8 SPG STEALS C. Braun 1.7 SPG O. Okongwu 0.9 BPG BLOCKS J.
 ----------------------------------------
 FORRÁS: Hawks vs Nuggets: Game Preview, Injury Report, Projected Starting Lineup for Tonight's Matchup (https://www.si.com/nba/hawks/onsi/news/hawks-vs-nuggets-game-preview-injury-report-projected-starting-lineup-for-tonight-s-matchup-01kbp2xg87q7)
 TARTALOM:
@@ -1008,19 +1195,9 @@ Rohan Raman
 
 ROHAN ROMAN
 ----------------------------------------
-FORRÁS: Denver Nuggets vs Atlanta Hawks Injury Report (https://www.si.com/nba/nuggets/onsi/news/denver-nuggets-vs-atlanta-hawks-injury-report-01jejszxx692)
+FORRÁS: Hawks vs Nuggets Prediction, Picks and Odds for December 17 (https://statz.ai/nba/news/atlanta-hawks-vs-denver-nuggets-prediction-picks-odds-december-17-2026)
 TARTALOM:
-# Denver Nuggets vs Atlanta Hawks Injury Report
-The Nuggets have eight players listed on their injury report: Jamal Murray, Aaron Gordon, Christian Braun, Vlatko Cancar, DaRon Holmes II, Spencer Jones, Dario Saric, and Julian Strawther.
-
-Jamal Murray is out, Aaron Gordon is probable, Christian Braun is probable, Vlatko Cancar is out, DaRon Holmes II is out, Spencer Jones is out, Dario Saric is out, and Julian Strawther is probable. It's going to be a very uphill climb for Nikola Jokic, Michael Porter Jr., and Russell Westbrook again. [...] The Hawks have seven players listed on their injury report: Trae Young, Dominick Barlow, Mouhamed Gueye, Jalen Johnson, Seth Lundy, Keaton Wallace, and Cody Zeller. [...] Trae Young is currently probable with right Achilles tendinitis, Dominick Barlow is out on his two-way G League contract, Mouhamed Gueye is out on G League assignment, Jalen Johnson is questionable with right shoulder soreness, Seth Lundy is out on his two-way contract, Keaton Wallace is also out on his two-way contract, and Cody Zeller is not currently with the team.
-
-The Denver Nuggets and the Atlanta Hawks will face off at 6:00 p.m. EST.
-----------------------------------------
-FORRÁS: Denver Nuggets vs Atlanta Hawks | Exciting NBA Non-Conference Matchup Preview & Analysis (2026) (https://custommapposter.com/article/denver-nuggets-vs-atlanta-hawks-exciting-nba-non-conference-matchup-preview-analysis/12490)
-TARTALOM:
-# Denver Nuggets vs Atlanta Hawks / Exciting NBA Non-Conference Matchup Preview & Analysis (2026)
-Injury concerns for both teams are notable. The Nuggets have Cameron Johnson, Nikola Jokic, and Spencer Jones on the sidelines, while Jonas Valanciunas is also out with a calf injury. The Hawks' roster includes CJ McCollum, Onyeka Okongwu, N'Faly Dante, and Corey Kispert, all of whom are dealing with various injuries.
+The injury that matters is Jalen Johnson, who is out for Atlanta with a sprained left ankle. Statz 3.2 assists and 2.1 threes. rebounds, 2.7
 ----------------------------------------
 FORRÁS: Injury Report: Denver Nuggets vs Atlanta Hawks (https://www.si.com/nba/nuggets/onsi/news/injury-report-denver-nuggets-vs-atlanta-hawks-01jgg15j9k9f)
 TARTALOM:
@@ -1034,6 +1211,14 @@ Aaron Gordon is out with a right calf strain. [...] Trey Alexander is out due to
 The Hawks have nine players listed on their report: Trae Young, Bogdan Bogdanovic, Kobe Bufkin, Dyson Daniels, Mouhamed Gueye, Larry Nance Jr., Daeqwon Plowden, Keaton Wallace, and Cody Zeller. [...] Kobe Bufkin is out with right shoulder injury management, Dyson Daniels is probable with an illness, Mouhamed Gueye is out on G League assignment, Larry Nance Jr. is out with a fractured fourth metacarpal in his right hand, Daeqwon Plowden is out on his two-way contract, Keaton Wallace is also out on his two-way contract, and Cody Zeller is not currently with the team.
 
 The Denver Nuggets and Atlanta Hawks will face off tonight at 9:00 p.m. EST.
+----------------------------------------
+FORRÁS: Atlanta Hawks Injury Report vs. Denver Nuggets (12/17) (https://sports.yahoo.com/nba/articles/atlanta-hawks-injury-report-vs-022119070.html)
+TARTALOM:
+Atlanta has lost four of six contests. The team is currently 15-10 overall. Jalen Johnson is expected to have his sprained ankle re-evaluated
+----------------------------------------
+FORRÁS: Hawks vs. Nuggets - Live Score - December 17, 2026 | FOX Sports (https://www.foxsports.com/nba/atlanta-hawks-vs-denver-nuggets-dec-17-2026-game-boxscore-106899)
+TARTALOM:
+W 107-98 12/2 IND L 127-119 DEN 12/12 @UTA W 137-123 12/10 @GSW L 142-117 12/6 SAC W 115-102 12/2 @PHI L 119-103 11/30 @DET L 112-99 PLAYER NEWS Jalen Johnson ATL #1 - SF Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.
 ----------------------------------------
 
 
@@ -1049,7 +1234,6 @@ MECCS: [NHL] Boston Bruins vs St. Louis Blues (UTC: 2026-12-18T00:00Z)
 - [ESPN Injury] St. Louis Blues: Robert Thomas (Day-To-Day - Lower Body)
 - [ESPN Injury] St. Louis Blues: Tyler Tucker (Injured Reserve - Knee)
 - [ESPN Injury] St. Louis Blues: Dillon Dube (Injured Reserve - Neck)
-- [ESPN Injury] St. Louis Blues: Torey Krug (Injured Reserve - Ankle)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/stl/st-louis-blues">St. Louis Blues</a> (17-14-4, in the Central Division) vs. <a href="http://www.espn.com/nhl/team/_/name/bos/boston-bruins">Boston Bruins</a> (19-13-1, in the Atlantic Division)
@@ -1091,36 +1275,18 @@ MECCS: [NHL] Boston Bruins vs St. Louis Blues (UTC: 2026-12-18T00:00Z)
               -
 
 
-FORRÁS: Blues vs Bruins: Starting Goalies, Lines and Prediction (Dec 17, 2026) (https://www.fsroundup.com/nhl/game/blues-at-bruins-2026-12-17)
-TARTALOM:
-Starting goalies: Blues, Joel Hofer (projected); Bruins, Jeremy Swayman (projected). Out: Blues, Theo Lindstein. David Pastrnak (injured
-----------------------------------------
 FORRÁS: Blues vs Bruins Prediction: Boston Favored in St. Louis (https://www.genius2play.com/en/hockey/news/st-louis-blues-vs-boston-bruins-2026-10-30-prediction)
 TARTALOM:
 # Blues vs Bruins Prediction: Boston Favored in St. Louis
-## Head-to-Head History
-Two caveats apply. Rosters have changed on both sides since December, so a pair of 5-2 scores is not a promise of a third. And this will be the first regular-season meeting of the 2026-27 series, with no results yet this season to go on. Still, a team that has beaten you twice by three goals is a reasonable reason to lean the other way.
-
 ## Injuries and Probable Lineups
-
-St. Louis has the longer list. Based on the latest report we found, the Blues are missing: [...] Joel Hofer and Jordan Binnington are the goalies, and we did not find a confirmed starter.
+Joel Hofer and Jordan Binnington are the goalies, and we did not find a confirmed starter.
 
 Boston has no injury list we can verify. The only name we can flag is Zacha, and his status is unconfirmed. We also have no confirmed starting goalie, so check the morning skate reports.
 
-The practical point is on defense. With Tucker and Mailloux out, St. Louis has less depth on the back end, and a team that has allowed 3.2 goals per game is not well placed to absorb that. [...] 
-## Final Pick
-St. Louis has the home crowd, a 3-0-1 record at Enterprise Center and a goaltending tandem that can steal a game. Those are real reasons to expect a close contest. But Boston has the better record, the cleaner injury picture and a 2-0 series lead built on two 5-2 wins. We back the Bruins to take the two points, and we would not be surprised if it is decided by a goal.
+The practical point is on defense. With Tucker and Mailloux out, St. Louis has less depth on the back end, and a team that has allowed 3.2 goals per game is not well placed to absorb that.
 ----------------------------------------
 FORRÁS: Blues vs. Bruins (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401892946/blues-bruins)
 TARTALOM:
-STLSTL
-
-17-13-3, 5-8-2 Away
-
-BOSBOS
-
-18-12-1, 11-8-0 Home [...] 
-
 # St. Louis Blues @ Boston Bruins
 ## Injury Report
 | Name, Pos | Status | Est. Return Date |
@@ -1132,6 +1298,10 @@ BOSBOS
 | D | IR | Feb 13 |
 | RW | IR | Dec 17 |
 | C | IR | Apr 1 |
+----------------------------------------
+FORRÁS: St. Louis Blues at Boston Bruins - NHL Game Summary - Dec 17, 2026 | USA TODAY (https://sportsdata.usatoday.com/hockey/nhl/summary/2998825)
+TARTALOM:
+All Games St. Louis Blues STL 17-14-3 , 6th in Central, 8th in Western 17-14-3 TV: ESP+, BN+, NESN, AB32 Boston Bruins BOS 18-13-1 , 5th in Atlantic, 7th in Eastern 18-13-1 Summary Stats News Odds Advertisement Game Info TD Garden Boston , Massachusetts Coverage ESP+, BN+, NESN, AB32 Standings Blues 6th in Western Central Bruins 5th in Eastern Atlantic View All Game Odds Highlights & Analysis Injuries Blues Bruins St. Louis Blues Robert Thomas C Injured-Reserve Dec 15 Lower body injury Brandon [...] Carlo D Day-to-Day Nov 24 Lower body injury Ross Johnston LW Day-to-Day Oct 17 Lower body Torey Krug D Day-to-Day Oct 12 Ankle Dillon Dube C Day-to-Day Oct 09 neck injury Alexey Toropchenko RW Day-to-Day Oct 02 Upper body-left game Tyler Tucker D Day-to-Day Sep 28 Knee Logan Mailloux D Injured-Reserve Sep 27 Upper Body Adam Jecho C Day-to-Day Sep 11 NHL/NHLPA Player Assistance Program View Blues Full Injuries Boston Bruins Hampus Lindholm D Injured-Reserve Dec 13 Upper body [...] injury Nikita Zadorov D Day-to-Day Dec 10 Upper-body injury - left game David Pastrnak RW Day-to-Day Dec 09 Undisclosed injury Elias Lindholm C Day-to-Day Nov 29 Upper body injury - left game James Hagens C Day-to-Day Nov 05 Low back injury - left game Matthew Poitras C Day-to-Day Sep 27 lower body View Bruins Full Injuries View Full Injuries Advertisement Schedules Blues Bruins St. Louis Blues @ WSH 17-13 @ FLA 20-10 @ TBL 18-10 vs NYR 17-14 @ COL 20-9 vs WPG 16-14 L 1 - 2
 ----------------------------------------
 FORRÁS: Boston Bruins Injury Report, Starting Goalies & Schedule | Slam Wager (https://slamwager.com/teams/nhl/boston-bruins)
 TARTALOM:
@@ -1213,102 +1383,190 @@ BOS BOS logo
 
 BOS logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
 ----------------------------------------
-FORRÁS: Bruins vs Blues Prediction, Pick & Line Moves (October 29, 2026) (https://www.probettorsacademy.com/picks/nhl/matchups/boston-bruins-vs-st-louis-blues)
+FORRÁS: St. Louis Blues - Boston Bruins - Dec 17, 2026 | NHL.com (https://www.nhl.com/gamecenter/bos-vs-stl/2026/12/17/2026020551)
 TARTALOM:
-# Boston Bruinsvs St. Louis Blues, NHL Picks
-The Read
+Image 3: STL logo
 
-Bruins' goalie: Jeremy Swayman was a reliable, high-end presence for Boston in the 2025-26 season, carrying the starter's load and performing at a level that kept the Bruins competitive most nights. His performance was solid but not standout, without much shutout work to show for a full season of starts. [...] The gap between the two goalies is real but measured, with Swayman still performing at a high-end level throughout a heavier workload. St. Louis has the stronger goaltending on paper, and the shutout frequency Hofer showed throughout the season reflects a goalie who can keep games tight in lower-scoring situations.
+St. Louis
 
-Team Conditions
+Blues
 
-Schedule rest, recent form, and the current injury report.
+37-33-12
 
-BOSSTL
+7:00 PM EST
 
-Rest
+12/17/2026
 
-Standard preparation, 2 days rest.
+Image 4: BOS logo
 
-Standard preparation, 2 days rest.
+Boston
 
-Form [...] 
+Bruins
 
-2025-26 record 45-27-10 (home 29-11-1, road 16-16-9)
+45-27-10
 
-2025-26 record 37-33-12 (home 20-14-7, road 17-19-5)
+How to WatchTickets
 
-InjuryKey Players
+Players to Watch
 
-None reported
+2025-26 Regular Season
 
-R. Johnston (LW) - OCT 19 · Injured Reserve
+Image 5: STL logo
 
-T. Krug (D) - OCT 13 · Injured Reserve
+Image 6: BOS logo
 
-D. Dube (C) - OCT 10 · Injured Reserve
+Robert Thomas #18 • C
 
-A. Toropchenko (RW) - OCT 5 · Injured Reserve
+64
 
-T. Tucker (D) - SEP 30 · Injured Reserve
+Points
 
-The Read
+100
 
-Bruins' availability: The injury report is quiet, with no meaningful absences flagged ahead of this game.
+David Pastrnak #88 • RW
+
+Robert Thomas #18 • C
+
+25
+
+Goals
+
+39
+
+Morgan Geekie #39 • C
+
+Robert Thomas #18 • C
+
+39
+
+Assists
+
+71
+
+David Pastrnak #88 • RW
+
+Goaltending
+
+2025-26 Regular Season
+
+Image 7: STL logo
+
+37-33-12
+
+W-L-OT
+
+3.10
+
+GAA [...] 
+
+.889
+
+SV%
+
+7
+
+SO
+
+Joel Hofer #30
+
+24-13-5
+
+W-L-OT
+
+2.61
+
+GAA
+
+.910
+
+SV%
+
+6
+
+SO
+
+Jordan Binnington #50
+
+13-20-7
+
+W-L-OT
+
+3.33
+
+GAA
+
+.873
+
+SV%
+
+1
+
+SO
+
+Image 8: BOS logo
+
+45-27-10
+
+W-L-OT
+
+3.01
+
+GAA
+
+.899
+
+SV%
+
+3
+
+SO
+
+Jeremy Swayman #1
+
+31-18-4
+
+W-L-OT
+
+2.71
+
+GAA
+
+.908
+
+SV%
+
+2
+
+SO
+
+#### Roster
+
+2025-26 Regular Season [...] 
+| # | Goalies | GP | W | L | OT | SA | SV | GA | SV% | GAA | TOI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 30 | J. Hofer | 46 | 24 | 13 | 5 | 1250 | 1137 | 114 | .910 | 2.61 | 2624:39 |
+| 50 | J. Binnington | 41 | 13 | 20 | 7 | 1010 | 882 | 128 | .873 | 3.33 | 2307:48 |
 ----------------------------------------
-FORRÁS: Bruins at Blues projected lineups | NHL.com (https://www.nhl.com/news/boston-bruins-st-louis-blues-game-preview-december-9-2025)
+FORRÁS: Jordan Kyrou Trade Rumors: What Teams are Eyeing the St. Louis Blues Winger? (2026) (https://philatelicfederationofpakistan.com/article/jordan-kyrou-trade-rumors-what-teams-are-eyeing-the-st-louis-blues-winger)
 TARTALOM:
-# BRUINS (17-13-0) at BLUES (11-12-7)
-Injured: Charlie McAvoy (upper body), David Pastrnak (undisclosed), Jordan Harris (ankle), Matej Blumel (lower body), Henri Jokiharju (undisclosed), Michael Callahan (lower body)
+# Jordan Kyrou Trade Rumors: What Teams are Eyeing the St. Louis Blues Winger? (2026)
+See Also
 
-Blues projected lines
-
-Jake Neighbours -- Robert Thomas -- Pavel Buchnevich
-
-Dylan Holloway -- Brayden Schenn -- Mathieu Joseph
-
-Pius Suter -- Dalibor Dvorsky -- Nick Bjugstad
-
-Aleksanteri Kaskimaki -- Oskar Sundqvist -- Matt Luff
-
-Philip Broberg -- Colton Parayko
-
-Tyler Tucker -- Justin Faulk [...] Cam Fowler -- Logan Mailloux
-
-Joel Hofer
-
-Jordan Binnington
-
-Scratched: Hugh McGing, Matthew Kessel
-
-Injured: Jordan Kyrou (lower body), Jimmy Snuggerud (wrist), Alexey Toropchenko (leg burns), Nathan Walker (upper body)
-
-Status report [...] 
-
-The Bruins held an optional morning skate. … Pastrnak, a forward, will be a game-time decision, according to coach Marco Sturm. ... McAvoy, a defenseman, was wearing a partial face shield and skated Tuesday morning but will not play. … Kyrou, a forward, is considered week to week, but Blues coach Jim Montgomery said it shouldn’t be longer than that after MRI results Monday. … McGing, a forward, was recalled from Springfield of the American Hockey League on Monday.
+Vezina Trophy Finalists Announced: Sorokin, Swayman, and Vasilevskiy Battle for Goalie GloryOilers vs. Ducks Game 5 Breakdown: Edmonton's Strong Start Keeps Playoff Hopes Alive!Wild vs. Stars Game 5 Breakdown: Minnesota Dominates 5-on-5, Pushes Dallas to the Brink!Boston Bruins Brutal Injury Report: Torn MCL, Punctured Lung & More!
 ----------------------------------------
-FORRÁS: Boston Bruins at St. Louis Blues - Where to Watch, Stream Info, TV Channel, and Live Updates (December 09, 2025) (https://www.fubo.tv/news/nhl/boston-bruins-at-st-louis-blues-where-to-watch-stream-info-tv-channel-and-live-updates-december-09-2025)
+FORRÁS: Bruins vs Blues Prediction 10/29/2026 Today's NHL Picks - Pick Dawgz (https://pickdawgz.com/nhl-picks/bruins-vs-blues-prediction-10-29-2026-todays-nhl-picks)
 TARTALOM:
-# Boston Bruins Team Statistics and Rankings
-## Stat Leaders
-#### Boston Bruins (17-13-0, #3 in division)
+# Bruins vs Blues Prediction 10/29/2026 Today’s NHL Picks
+## Bruins vs Blues Prediction
+On the flip side, the Blues are 2-4 in their last 6 games and have back-to-back home defeats, having being shut out in both of them, so there is huge value with the road dog in this spot. The Bruins have a better offense, ranking 4th in hockey, a better defense, ranking second and a better goaltending, while having an excellent history against the Blues historically and having a completely clear injury report coming into this game. [...] 
+## St. Louis Blues Preview
+Mason McTavish leads the Blues with 10 points, adding a team-high 6 goals, while Dylan Holloway leads the team in assists with 7. Joel Hofer is the starting goalie for the Blues, and he has a 4-3-1 record, with 2.40 GAA and .917 SV%. Jordan Binnington is the backup goalie and he has a 1-3-0 record, with 4.11 GAA and .845 SV%.
 
-Goals Leader: Morgan Geekie, 22G, 10A, 32 PTS  
-Assists Leader: David Pastrnak, 11G, 18A, 29 PTS  
-Points Leader: Morgan Geekie, 22G, 10A, 32 PTS  
-Penalty Minutes Leader: Nikita Zadorov, 64 PIM  
-Goalie: Jeremy Swayman, 12-7-0, 2.7 GAA, 0.0 SV%
+Injury Report: [...] 
+## Boston Bruins Preview
+David Pastrnak leads the Bruins with 18 points, adding a team-high 7 goals and a team-high 11 assists. Jeremy Swayman is the starting goalie for the Bruins, and he has a 7-2-1 record, with 2.19 GAA and .921 SV%. Michael DiPietro is the backup goalie and he has a 2-1-0 record, with 1.69 GAA and .941 SV%.
 
-## St. Louis Blues Injury Report
-
-Nathan Walker – Upper-Body (Out) – The Blues placed F Nathan Walker on injured reserve on Tuesday (Dec. 2) and he will be re-evaluated in eight weeks. [...] Jimmy Snuggerud – Wrist (Out) – The St. Louis Blues placed F Jimmy Snuggerud on injured reserve on Monday (Dec. 1) and will be sidelined for at least six weeks after undergoing wrist surgery.  
-Jordan Kyrou – Lower-Body (Day To Day) – Kyrou did not play in Sunday’s (Dec. 7) game against the Canadiens.  
-Alexey Toropchenko – Leg (Out) – The St. Louis Blues placed F Alexey Toropchenko on injured reserve on Thursday (Dec. 4). [...] 
-
-# Boston Bruins Injury Report
-David Pastrnak – Undisclosed (Day To Day) – Pastrnak told reporters Monday (Dec. 8) that he anticipates returning to action during Boston’s three-game road trip, per Steve Conroy of the Boston Herald.  
-Michael Callahan – Lower Body (Out) – The Boston Bruins placed D Michael Callahan on injured reserve on Thursday (Dec. 4).  
-Henri Jokiharju – Undisclosed (Out) – The Boston Bruins placed D Henri Jokiharju on injured reserve on Saturday (Nov. 29).
+Injury Report: No injuries listed.
 ----------------------------------------
 
 
@@ -1383,9 +1641,101 @@ TARTALOM:
 | 12/5/26 | @ | L4-0 |
 | 12/2/26 | @ | W2-1 |
 ----------------------------------------
-FORRÁS: Calgary Flames at Tampa Bay Lightning - NHL Game Summary - Dec 17, 2026 | USA TODAY (https://sportsdata.usatoday.com/hockey/nhl/summary/2999240)
+FORRÁS: Flames vs Lightning Odds & Live Scores - December 17, 2026 | The Action Network (https://www.actionnetwork.com/nhl-game/flames-lightning-score-odds-december-17-2026/293854)
 TARTALOM:
-Bay Lightning TBL 17-10-4 , 3rd in Atlantic, 5th in Eastern 17-10-4 Summary Stats News Odds Advertisement Game Info Benchmark International Arena Tampa , Florida Coverage ESP+, SPOT, RSNW Standings Flames 6th in Western Pacific Lightning 3rd in Eastern Atlantic View All Game Odds Highlights & Analysis Injuries Flames Lightning Calgary Flames Jonathan Huberdeau LW Injured-Reserve Dec 01 Undisclosed injury Brennan Othmann LW Injured-Reserve Nov 28 Upper body injury Kevin Bahl D Day-to-Day Nov 08 [...] Lower body injury Connor Zary C Injured-Reserve Oct 30 Knee surgery Brennan Othmann LW Injured-Reserve Oct 28 Upper-body injury - left game Devin Cooley G Day-to-Day Oct 28 Lower-body injury - left game Samuel Honzek LW Injured-Reserve Oct 10 lower body injury Jonathan Huberdeau LW Injured-Reserve Sep 10 Hip View Flames Full Injuries Tampa Bay Lightning Emil Lilleberg D Injured-Reserve Dec 05 Lower body injury - left game Anthony Cirelli C Injured-Reserve Dec 02 Undisclosed [...] injury Sam O'Reilly RW Injured-Reserve Dec 02 Undisclosed injury - left game Brandon Hagel LW Day-to-Day Nov 28 Lower body injury Nikita Kucherov RW Injured-Reserve Nov 28 Undisclosed injury - left game Victor Hedman D Day-to-Day Nov 27 Undisclosed injury - left game Erik Cernak D Day-to-Day Nov 25 Ilness Pontus Holmberg RW Day-to-Day Nov 25 Undisclosed injury - left game Conor Geekie C Day-to-Day Nov 17 Undisclosed injury Zemgus Girgensons C Injured-Reserve Nov 17 Upper-body
+# Flames vs. Lightning Odds & Betting Predictions - December 18, 2026
+## Flames vs. Lightning Injury Updates
+### Last 5 Matchups
+
+Calgary Flames logo
+### Flames Injuries
+- Jonathan HuberdeauLW
+Huberdeau is out with undisclosed
+  
+  Out
+- Kevin BahlD
+Bahl is out for season with lower body
+  
+  Out for Season
+- Brennan OthmannLW
+Othmann is out with upper body
+  
+  Out
+
+Tampa Bay Lightning logo
+### Lightning Injuries
+- Nikita KucherovRW
+Kucherov is out with upper body
+  
+  Out
+- Brandon HagelLW
+Hagel is out with lower body
+  
+  Out
+- Anthony CirelliC [...] 
+Cirelli is day-to-day with lower body
+  
+  Day-to-Day
+- Pontus HolmbergRW
+Holmberg is out with lower body
+  
+  Out
+- Emil LillebergD
+Lilleberg is out with lower body
+  
+  Out
+- Conor GeekieC
+Geekie is out with upper body
+  
+  Out
+- Sam O'ReillyRW [...] 
+O'Reilly is out with lower body
+  
+  Out
+
+Team Stats
+
+Flames
+
+Flames logo
+
+Lightning
+
+Lightning logo
+
+2.5
+
+Goals
+
+3.06
+
+3.38
+
+Goals Against
+
+2.65
+
+4.15
+
+Penalties
+
+3.68
+
+27.82
+
+Shots
+
+28.42
+
+21.62
+
+Hits
+
+23.84
+
+## Flames vs. Lightning Odds Comparison
+
+Could not load odds
 ----------------------------------------
 FORRÁS: Tampa Bay Lightning vs. Calgary Flames - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/calgary-flames-vs-tampa-bay-lightning-2026-12-17-18-00)
 TARTALOM:
@@ -1458,131 +1808,69 @@ TB TB logo
 
 TB logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
 ----------------------------------------
-FORRÁS: Projected lineups, starting goalies for today | NHL.com (https://www.nhl.com/news/nhl-lineup-projections-2026-27-season)
+FORRÁS: Calgary Flames at Tampa Bay Lightning - NHL Game Summary - Dec 17, 2026 | USA TODAY (https://sportsdata.usatoday.com/hockey/nhl/summary/2999240)
 TARTALOM:
-# Projected lineups, starting goalies for today
-## PREDATORS (15-8-7) at FLAMES (12-17-2)
-Steven Stamkos -- Ryan O’Reilly -- Mavrik Bourque
-
-Filip Forsberg -- Shane Wright -- Nils Hoglander
-
-Reid Schaefer -- Alexander Kerfoot -- Jonathan Marchessault
-
-Ross Colton -- Jack Drury -- Adam Edstrom
-
-Roman Josi -- Adam Wilsby
-
-Brady Skjei -- Nick Perbix
-
-Nicolas Hague -- Jayden Struble
-
-Juuse Saros
-
-Justus Annunen
-
-Scratched: Nino Niederreiter, Vitali Pinchuk, Daemon Hunt
-
-Injured: None
-
-Flames projected lineup
-
-Joel Farabee -- Morgan Frost -- Matt Coronato [...] Rory Kerins -- Mikael Backlund -- Yegor Sharangovich
-
-Matvei Gridin -- Martin Pospisil -- Ryan Strome
-
-Maxim Tsyplakov -- Jonathan Castagna -- Adam Klapka
-
-Jake Middleton -- Zach Whitecloud
-
-Joel Hanley -- Simon Nemec
-
-Yan Kuznetsov -- Zayne Parekh
-
-Devin Cooley
-
-Dustin Wolf
-
-Scratched: Andreas Englund, Brayden Pachal, Alex Nylander
-
-Injured: Kevin Bahl (lower body), Brennan Othmann (undisclosed), Jonathan Huberdeau (undisclosed)
-
-Status report [...] 
-
-Niederreiter, a forward acquired by Nashville in a trade with the Winnipeg Jets on Friday, participated in an optional morning skate but will not play. “He hasn’t played a lot this year and hasn’t played or skated for about a week here, so we’ll get him going and hopefully get him in,” coach Andrew Brunette said. … Brunette said the Predators have a couple of game-time decisions. … The Flames held an optional morning skate.
+Brennan Othmann LW Injured-Reserve Nov 28 Upper body injury Kevin Bahl D Day-to-Day Nov 08 Lower body injury Connor Zary C Injured-Reserve Oct 30 Knee surgery Brennan Othmann LW Injured-Reserve Oct 28 Upper-body injury - left game Devin Cooley G Day-to-Day Oct 28 Lower-body injury - left game Samuel Honzek LW Injured-Reserve Oct 10 lower body injury Jonathan Huberdeau LW Injured-Reserve Sep 10 Hip View Flames Full Injuries Tampa Bay Lightning Andrei Vasilevskiy G Injured-Reserve Dec 15 [...] Undisclosed injury - left game Emil Lilleberg D Injured-Reserve Dec 05 Lower body injury - left game Anthony Cirelli C Injured-Reserve Dec 02 Undisclosed injury Sam O'Reilly RW Injured-Reserve Dec 02 Undisclosed injury - left game Brandon Hagel LW Day-to-Day Nov 28 Lower body injury Nikita Kucherov RW Injured-Reserve Nov 28 Undisclosed injury - left game Victor Hedman D Day-to-Day Nov 27 Undisclosed injury - left game Erik Cernak D Day-to-Day Nov 25 Ilness Pontus Holmberg RW Day-to-Day [...] Nov 25 Undisclosed injury - left game Conor Geekie C Day-to-Day Nov 17 Undisclosed injury Zemgus Girgensons C Injured-Reserve Nov 17 Upper-body injury - left game Brandon Hagel LW Day-to-Day Nov 15 Undisclosed injury Brayden Point C Day-to-Day Nov 08 Undisclosed injury - left game Zemgus Girgensons C Injured-Reserve Oct 28 Lower-body injury Emil Lilleberg D Injured-Reserve Oct 03 Undisclosed - left game Dominic James C Day-to-Day Sep 28 Broken hand Yanni Gourde C Day-to-Day Sep 28
 ----------------------------------------
-FORRÁS: NHL Status Report: Huberdeau injured in season debut for Flames (https://www.nhl.com/news/nhl-status-report-news-and-notes-december-16-2026)
+FORRÁS: Calgary Flames Stats, Lines, Schedule & Depth Chart 2026-27 | Edgehalla (https://www.edgehalla.com/nhl/teams/calgary-flames)
 TARTALOM:
-1 goalie, who allowed two goals on six shots, was unable to continue because of ailment from earlier in the day. Cooper said it's not expected
+# Calgary Flames
+## Flames at a glance
+Dustin Wolf has started 17 of 33 games with a .879 save percentage; Cooley has 15 starts.
+
+4 players are on the injury report.
+
+## Goalie tonight at PHI
+
+Devin CooleyCGY · Confirmed
+
+Starting goalie updates →
 ----------------------------------------
-FORRÁS: NHL Game Preview: Tampa Bay Lightning at Calgary Flames with Line Combinations 03/22/2026 | Inside The Rink (https://insidetherink.com/nhl-game-preview-tampa-bay-lightning-at-calgary-flames-with-line-combinations-03-22-2026)
+FORRÁS: Lightning bring 3-game win streak into matchup against the Flames | NHL | lancasteronline.com (https://lancasteronline.com/sports/icehockey/nhl/lightning-bring-3-game-win-streak-into-matchup-against-the-flames/article_4b01c006-a9a0-5870-96dc-2c726e0bacfe.html)
 TARTALOM:
-# Players To Watch:
-## Calgary Flames
-Joel Farabee scored the Flames’ lone goal in their loss to the Lightning back on November 26th.
+# Lightning bring 3-game win streak into matchup against the Flames
+## The Tampa Bay Lightning are looking to keep their three-game win streak going when they visit the Calgary Flames
+INJURIES: Flames: Samuel Honzek: out (upper body), Jonathan Huberdeau: out for season (hip), Jake Bean: out (undisclosed), Yan Kuznetsov: day to day (upper-body), Connor Zary: day to day (upper body).
 
-## Injury Report:
+Lightning: Max Crozier: out (abdomen), Dominic James: out (leg), Declan Carlile: out (undisclosed), Victor Hedman: day to day (illness).
 
-### Tampa Bay Lightning
-
-F Dominic James – IR  
-D Maxwell Crozier – IR  
-F Declan Carlile – IR
-
-F Jonathan Huberdeau – IR  
-F Samuel Honzek – IR  
-D Jake Bean – IR  
-D Yan Kuznetsov – DTD
+The Associated Press created this story using technology provided by Data Skrive and data from Sportradar.
 ----------------------------------------
-FORRÁS: Lightning at Flames projected lineups | NHL.com (https://www.nhl.com/news/tampa-bay-lightning-calgary-flames-game-preview-march-22-2026)
+FORRÁS: NHL Starting Goalies, 12 December 2026: Projected Starters (https://www.squawka.com/ca/nhl/starting-goalies)
 TARTALOM:
-# LIGHTNING (43-21-4) at FLAMES (28-34-7)
-Injured: Declan Carlile (undisclosed), Maxwell Crozier (core muscle), Victor Hedman (illness), Dominic James (lower body)
-
-Flames projected lineup
-
-Blake Coleman -- Mikael Backlund -- Joel Farabee
-
-Matvei Gridin -- Morgan Frost -- Matt Coronato
-
-Yegor Sharangovich -- Ryan Strome -- Victor Olofsson
-
-Martin Pospisil -- Tyson Gross -- Adam Klapka
-
-Kevin Bahl -- Zach Whitecloud
-
-Olli Maatta -- Hunter Brzustewicz
-
-Joel Hanley -- Zayne Parekh
-
-Devin Cooley
-
-Dustin Wolf [...] 
-
-Scratched: Ryan Lomberg, John Beecher, Brayden Pachal
-
-Injured: Jake Bean (undisclosed), Samuel Honzek (upper body), Jonathan Huberdeau (hip surgery), Yan Kuznetsov (upper body), Connor Zary (upper body)
-
-Status report [...] 
-
-The Lightning did not hold a morning skate after a 5-2 win at the Edmonton Oilers on Saturday. … Flames coach Ryan Huska said Zary, a forward, is day to day after he was injured in the third period of a 4-1 win against the Florida Panthers on Friday. … Gross, who signed a two-year, two-way contract with Calgary on March 12, will make his NHL debut.
+# How we project a starting goalie
+1. Anyone unavailable comes out. Injured, suspended or otherwise out, taken from the league injury feed and checked by hand.
+2. Back-to-backs go to the partner. If a club played last night and its main starter went, the second night usually falls to the other goalie. [...] 
+# Every NHL team’s goalie situation
+| Team | Leading starter | Starts | Record | GAA / SV% | Partner |
+|---|---|---|---|---|---|
+| Anaheim Ducks | Lukas Dostal | 17/33 | 6-9-1 | 4.05 / .847 | Ville Husso |
+| Boston Bruins | Jeremy Swayman | 22/30 | 12-9-1 | 2.98 / .894 | Michael DiPietro |
+| Buffalo Sabres | Ukko-Pekka Luukkonen | 17/31 | 9-6-3 | 3.22 / .884 | Colten Ellis |
+| Calgary Flames | Dustin Wolf | 17/34 | 7-8-2 | 3.43 / .879 | Devin Cooley |
 ----------------------------------------
-FORRÁS: Tampa Bay Lightning Injury Report Today 2026-27 | SportBusy · SportBusy (https://www.sportbusy.com/injuries/nhl/tampa-bay-lightning)
+FORRÁS: Lightning Lines & Starting Goalie | Tampa Bay Hockey Now (https://sportsnaut.com/nhl/tampa-bay-lightning/lines)
 TARTALOM:
-Tampa Bay Lightning logo
+# Scratches
+- #71 Anthony Cirelli F
+- #86 Nikita Kucherov F
+- Kyle Konin G
+## Injured reserve
+- #23 Sam O'Reilly IR
+- #38 Brandon Hagel IR
+- #94 Conor Geekie IR
+- #29 Pontus Holmberg IR
+- #78 Emil Lilleberg IR
+Full Lightning injury report → [...] 
+# Line changes
+drops to fourth-line right wing, and Lilleberg goes on IR. [...] 
+# Lightning lineup questions
+## Who is scratched for the Lightning?
+Projected scratches: Anthony Cirelli (F), Nikita Kucherov (F), Kyle Konin (G). On injured reserve: Sam O'Reilly, Brandon Hagel, Conor Geekie, Pontus Holmberg, Emil Lilleberg.
 
-# Tampa Bay Lightning Injury Report 2026-27
+### What changed in the Lightning's lineup?
 
-Full Tampa Bay Lightninginjury report for the 2026-27 NHL season. Player status, injury comment, and estimated return dates — updated daily.
-
-## NHL skater and goalie rankings
-
-Standard points and banger scoring (shots, PIM, PPP) for skaters and goalies. [...] 
-## Frequently Asked Questions
-### How does the Tampa Bay Lightning injury report affect fantasy hockey?
-Injuries on the Tampa Bay Lightning directly impact fantasy value — when a top-line forward or starting goalie is out, their backup sees more ice time and becomes a pick-up target. Monitor the Tampa Bay Lightning roster alongside this injury report to identify who fills in. Status can change daily, so check before your lineup locks. [...] 
-
-### How does the Tampa Bay Lightning injury report affect NHL betting lines?
-A key Tampa Bay Lightning player being listed as Out or on IR can shift the puck line, moneyline, and totals. When a starting goalie is ruled out, odds shift significantly. Books adjust lines once official designations are posted. Always verify the latest Tampa Bay Lightning injury report before betting on their games.
+On , Moser moves up to third-pair left defense, Hildeby moves up to No. 1 goalie, Vasilevskiy drops to backup goalie, and Hedman shifts to second-line right wing.
 ----------------------------------------
 
 
@@ -1595,7 +1883,6 @@ MECCS: [NHL] Pittsburgh Penguins vs Los Angeles Kings (UTC: 2026-12-18T00:00Z)
 - [ESPN Injury] Pittsburgh Penguins: Egor Chinakhov (Injured Reserve - Lower Body)
 - [ESPN Injury] Pittsburgh Penguins: Trevor van Riemsdyk (Injured Reserve - Upper Body)
 - [ESPN Injury] Pittsburgh Penguins: Elmer Soderblom (Injured Reserve - Upper Body)
-- [ESPN Injury] Pittsburgh Penguins: Ryan Graves (Injured Reserve - Knee)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/la/los-angeles-kings">Los Angeles Kings</a> (13-16-2, in the Pacific Division) vs. <a href="http://www.espn.com/nhl/team/_/name/pit/pittsburgh-penguins">Pittsburgh Penguins</a> (14-18-2, in the Metropolitan Division)
@@ -1712,6 +1999,61 @@ Alex Turcotte (C): Active / Returning. Turcotte is officially returning to the l
 
 Adrian Kempe (RW): Active. Completely recovered from the illness that caused him to miss time last weekend; he logged a hat trick in his last game.
 ----------------------------------------
+FORRÁS: Pittsburgh Penguins Injury Report (Dec 16): Who's Out (https://predictionengine.app/nhl-injuries/penguins)
+TARTALOM:
+# Pittsburgh PenguinsInjury Report
+## 4 out or IRbefore PIT vs Kings
+- Egor Chinakhov Egor ChinakhovRWIRlower bodyback ~Dec 18Reg. season: 19 GP · 3 G · 4 A · 7 PTS · 15:16 TOI
+- Elmer Soderblom Elmer SoderblomLWIRupper bodyback ~Dec 18Reg. season: 6 GP · 0 G · 1 A · 1 PTS · 11:25 TOI
+- Ryan Graves Ryan GravesDIRkneeback ~Jan 2027Reg. season: 22 GP · 1 G · 0 A · 1 PTS · 15:18 TOI
+- Trevor van Riemsdyk Trevor van RiemsdykDIRupper bodyback ~Dec 17Reg. season: 17 GP · 0 G · 2 A · 2 PTS · 18:38 TOI [...] 
+
+## From the injury report to the picks
+The report tells you who is missing. Our NHLpages show what the models make of each game, and the record shows how those picks have done: every one graded once the game is final, losses included.
+
+Tonight's NHL predictions →NHL shots on goal props →The graded NHL record →
+
+## Next game: Los Angeles Kings@ Pittsburgh Penguins
+
+Thu, Dec 17, 7:00 PM ET
+
+Kings injury report [...] 
+## Questions
+### How many points are the Penguins projected for in 2026-27?
+81.5 points on average across 20,000 simulated seasons, from a 13-18-2 start. That gives the Penguins a 7% chance to make the playoffs and &lt;1% to win the Stanley Cup. The rating behind it uses game results only, never betting lines.
+
+NHL predictionsand
+
+tonight's starting goalies.
+
+Ducks·
+
+Bruins·
+
+Sabres·
+
+Flames·
+
+Hurricanes·
+
+Blackhawks·
+
+Avalanche·
+
+Blue Jackets·
+
+Stars·
+
+Red Wings·
+
+Oilers·
+
+Panthers·
+
+Kings·
+
+Wild·
+----------------------------------------
 FORRÁS: Pittsburgh Penguins vs. Los Angeles Kings - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/los-angeles-kings-vs-pittsburgh-penguins-2026-12-17-18-00)
 TARTALOM:
 # Pittsburgh Penguins vs. Los Angeles Kings - December 17, 2026
@@ -1766,23 +2108,6 @@ TARTALOM:
 # Penguins V. Kings Preview: Nedeljkovic Starts, Lizotte Faces Former Team
 ## Related stories
 As for the Kings, they will face goaltender Alex Nedeljkovic, who has not started a game for the Penguins since the team's 4-1 loss on Dec. 6 against the New York Rangers. They will also be facing a depleted Penguins' blue line without top-four defenseman Marcus Pettersson, who was placed on injured reserve Tuesday with an upper-body injury.
-----------------------------------------
-FORRÁS: NHL Starting Goalies, 12 December 2026: Projected Starters (https://www.squawka.com/ca/nhl/starting-goalies)
-TARTALOM:
-# How we project a starting goalie
-1. Anyone unavailable comes out. Injured, suspended or otherwise out, taken from the league injury feed and checked by hand.
-2. Back-to-backs go to the partner. If a club played last night and its main starter went, the second night usually falls to the other goalie. [...] 
-# Every NHL team’s goalie situation
-| Team | Leading starter | Starts | Record | GAA / SV% | Partner |
-|---|---|---|---|---|---|
-| Florida Panthers | Jacob Markstrom | 19/32 | 13-4-1 | 2.40 / .904 | Akira Schmid |
-| Los Angeles Kings | Darcy Kuemper | 19/29 | 11-7-1 | 3.14 / .890 | Anton Forsberg |
-| Minnesota Wild | Jesper Wallstedt | 27/34 | 18-5-5 | 2.33 / .910 | Filip Gustavsson |
-| Montréal Canadiens | Jacob Fowler | 21/33 | 11-6-4 | 2.55 / .907 | Jakub Dobes | [...] 
-| Ottawa Senators | Linus Ullmark | 20/34 | 17-3-0 | 1.69 / .930 | Samuel Ersson |
-| Philadelphia Flyers | Joseph Woll | 19/34 | 6-11-2 | 3.03 / .892 | D. Vladar injured reserve |
-| Pittsburgh Penguins | Arturs Silovs | 19/32 | 7-11-1 | 3.19 / .879 | Sergei Murashov |
-| San Jose Sharks | Yaroslav Askarov |
 ----------------------------------------
 
 
@@ -1885,9 +2210,16 @@ TARTALOM:
 | D | IR | Dec 15 |
 | RW | IR | Dec 15 |
 ----------------------------------------
-FORRÁS: Capitals news: Washington wins wild Red Wings game with injured goalie (https://clutchpoints.com/nhl/washington-capitals/capitals-news-washington-wins-wild-red-wings-game)
+FORRÁS: Capitals win wild Red Wings game with injured goalie - Yahoo Sports (https://sports.yahoo.com/articles/capitals-win-wild-red-wings-111734599.html)
 TARTALOM:
-The Washington Capitals closed out their longest road trip of the season by grinding out a 4-3 shootout win over the Detroit Red Wings on Thursday night, banking two imperative points despite playing without starting goaltender Logan Thompson and finishing the game with concerns around Charlie Lindgren's health. The victory ended a stretch in which Washington had lost six of its previous seven games and was just its second win in eight outings. [...] Detroit appeared to strike first on an early power play, but the goal was overturned after a successful offside challenge. The Capitals capitalized soon after, as Nic Dowd opened the scoring 6:27 into the first period on Washington's first shot of the night. The tally, his third of the season, materialized after a punishing shift in which he imposed himself physically before slipping a wrist shot past John Gibson from the left circle. Lindgren faced only three shots in the opening period. [...] The Capitals converted on all three of their chances, with goals from Strome, Ryan Leonard, and Dowd. Lindgren faced a barrage of shots, stopping 17 in regulation to match Gibson, but got injured at the end of OT. Washington kept him in the crease through his apparent injury, and his teammates carried him off after Larkin struck the crossbar.
+# Capitals win wild Red Wings game with injured goalie
+The Washington Capitals closed out their longest road trip of the season by grinding out a 4-3 shootout win over the Detroit Red Wings on Thursday night, banking two imperative points despite playing without starting goaltender Logan Thompson and finishing the game with concerns around Charlie Lindgren’s health. The victory ended a stretch in which Washington had lost six of its previous seven games and was just its second win in eight outings.
+
+Advertisement
+
+Advertisement
+
+Advertisement [...] Detroit appeared to strike first on an early power play, but the goal was overturned after a successful offside challenge. The Capitals capitalized soon after, as Nic Dowd opened the scoring 6:27 into the first period on Washington’s first shot of the night. The tally, his third of the season, materialized after a punishing shift in which he imposed himself physically before slipping a wrist shot past John Gibson from the left circle. Lindgren faced only three shots in the opening period. [...] The Capitals converted on all three of their chances, with goals from Strome, Ryan Leonard, and Dowd. Lindgren faced a barrage of shots, stopping 17 in regulation to match Gibson, but got injured at the end of OT. Washington kept him in the crease through his apparent injury, and his teammates carried him off after Larkin struck the crossbar.
 ----------------------------------------
 FORRÁS: Washington Capitals Injury Report, Starting Goalies & Schedule | Slam Wager (https://slamwager.com/teams/nhl/washington-capitals)
 TARTALOM:
@@ -2003,7 +2335,6 @@ MECCS: [NHL] Columbus Blue Jackets vs Seattle Kraken (UTC: 2026-12-18T00:00Z)
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Seattle Kraken: Mackie Samoskevich (Injured Reserve - Upper Body)
 - [ESPN Injury] Seattle Kraken: Berkly Catton (Injured Reserve - Knee)
-- [ESPN Injury] Seattle Kraken: Jared McCann (Injured Reserve - Lower Body)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/sea/seattle-kraken">Seattle Kraken</a> (15-13-4, in the Pacific Division) vs. <a href="http://www.espn.com/nhl/team/_/name/cbj/columbus-blue-jackets">Columbus Blue Jackets</a> (14-17-1, in the Metropolitan Division)
@@ -2048,78 +2379,6 @@ MECCS: [NHL] Columbus Blue Jackets vs Seattle Kraken (UTC: 2026-12-18T00:00Z)
               The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/">Data Skrive</a> and data from <a href="https://www.sportradar.com">Sportradar</a>.
 
 
-FORRÁS: Kraken vs Blue Jackets Odds & Live Scores - December 17, 2026 | The Action Network (https://www.actionnetwork.com/nhl-game/kraken-blue-jackets-score-odds-december-17-2026/293852)
-TARTALOM:
-# Kraken vs. Blue Jackets Odds & Betting Predictions - December 18, 2026
-## Blue Jackets vs. Kraken Injury Updates
-### Last 5 Matchups
-
-Columbus Blue Jackets logo
-### Blue Jackets Injuries
-- Mathieu OlivierRW
-Olivier is out with upper body
-  
-  Out
-
-Seattle Kraken logo
-### Kraken Injuries
-- Jared McCannLW
-McCann is out with lower body
-  
-  Out
-- Mackie SamoskevichRW
-Samoskevich is out with upper body
-  
-  Out
-- Berkly CattonC [...] 
-Catton is out with lower body
-  
-  Out
-
-Team Stats
-
-Kraken
-
-Kraken logo
-
-Blue Jackets
-
-Blue Jackets logo
-
-3.19
-
-Goals
-
-2.57
-
-3.48
-
-Goals Against
-
-2.87
-
-3.61
-
-Penalties
-
-3.37
-
-23.94
-
-Shots
-
-26.73
-
-18.61
-
-Hits
-
-21.03
-
-## Kraken vs. Blue Jackets Odds Comparison
-
-Could not load odds
-----------------------------------------
 FORRÁS: Columbus Blue Jackets tame Seattle Kraken, illness: Takeaways (https://www.dispatch.com/story/sports/nhl/columbus-blue-jackets/2025/11/12/columbus-blue-jackets-tame-seattle-kraken-illness-takeaways/87203523007)
 TARTALOM:
 # Columbus Blue Jackets tame Seattle Kraken, illness: Takeaways
@@ -2136,16 +2395,6 @@ Here are five takeaways: [...]
 The reason, according to FanDuel Sportsnet TV analyst Jody Shelley, was Merzlikins was one of those affected by the flu-like illness spreading throughout the Jackets’ locker room. Merzlikins was available, however, to handle backup duties.
 
 Greaves shined while stopping 22 of 23 shots. His save percentage had dipped to .895 after taking a loss the night before in Edmonton, but that rebounded to .901 to go with a 2.89 goals-against average following the win.
-----------------------------------------
-FORRÁS: Kraken vs. Blue Jackets (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401892951/kraken-blue-jackets)
-TARTALOM:
-# Seattle Kraken @ Columbus Blue Jackets
-## Injury Report
-| Name, Pos | Status | Est. Return Date |
-|---|---|---|
-| RW | IR | Dec 22 |
-| C | IR | May 1 |
-| LW | IR | Jan 2 |
 ----------------------------------------
 FORRÁS: Kraken vs Blue Jackets Prediction, Picks & Odds (Dec 17) (https://wiseguyteam.com/nhl/kraken-vs-blue-jackets-prediction)
 TARTALOM:
@@ -2169,34 +2418,76 @@ SEAMackie Samoskevich (Injured Reserve), Berkly Catton (Injured Reserve), Jared 
 
 Seattle's record looks fine, but a bottom-two expected goals share and three injured forwards point us to the Columbus Blue Jackets on the moneyline at Nationwide Arena.
 ----------------------------------------
-FORRÁS: Seattle Kraken Injury Report, Starting Goalies & Schedule | Slam Wager (https://slamwager.com/teams/nhl/seattle-kraken)
+FORRÁS: Columbus Blue Jackets vs. Seattle Kraken - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/seattle-kraken-vs-columbus-blue-jackets-2026-12-17-18-00)
 TARTALOM:
-NHL · 2026-27
+# Columbus Blue Jackets vs. Seattle Kraken - December 17, 2026
+Kraken logo Blue Jackets logo
 
-# Seattle Kraken
+Nationwide Arena
 
-Injury updates, recent form, schedules and results for Seattle Kraken. Open a game for current Polymarket markets and any published Slam Pick.
+Injuries logoB. Catton-avatar
 
-Today’s matchup
+B. Catton
 
-## Nashville Predators at Seattle Kraken
+J. McCann-avatar
 
-See who’s available for both teams. True Strength looks at who’s playing, who each team has faced, and how they match up. [...] 
+J. McCann
 
-## Kraken injury report
-| Player | Pos | Status |
+M. Samoskevich-avatar
+
+M. Samoskevich
+
+Injuries logoM. Olivier-avatar
+
+M. Olivier
+
+Team Comparison SEA logo CBJ logo
+
+SEA logo
+
+SEA
+
+CBJ
+
+CBJ logo
+
+League Rankings
+
+SEA logo
+
+CBJ CBJ logo
+
+CBJ logo [...] 
+
+Season Leaders SEA logoSEA avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
+
+SEA logo
+
+CBJ CBJ logo
+
+CBJ logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
+----------------------------------------
+FORRÁS: Kraken vs. Blue Jackets (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401892951/kraken-blue-jackets)
+TARTALOM:
+# Seattle Kraken @ Columbus Blue Jackets
+## Team Stats
+### Injury Report
+| Name, Pos | Status | Est. Return Date |
 |---|---|---|
-| Berkly Catton | C | Injured Reserve |
-| Mackie Samoskevich | RW | Injured Reserve | [...] 
-## 2026-27 schedule and results
-| Date | Opponent | Result / time |
+| RW | IR | Dec 22 |
+| C | IR | May 1 | [...] 
+| DATE | OPP | RESULT |
 |---|---|---|
-| Dec 8 | at San Jose Sharks | Lost L 4-5Game page |
-| Dec 10 | vs Washington Capitals | Lost L 3-6Game page |
-| Dec 12 | vs Nashville Predators | 10:00 PM ETGame page |
-| Dec 15 | at Nashville Predators | 8:00 PM ETGame page |
-| Dec 17 | at Columbus Blue Jackets | 7:00 PM ETGame page |
-| Dec 18 | at Pittsburgh Penguins | 7:00 PM ETGame page |
+| 12/12/26 | vs | L3-2 OT |
+| 12/10/26 | vs | L6-3 |
+| 12/8/26 | @ | L5-4 OT |
+| 12/6/26 | vs | W5-3 |
+| 12/4/26 | @ | L7-4 | [...] 
+| 12/13/26 | @ | L2-1 |
+| 12/12/26 | vs | L5-2 |
+| 12/10/26 | vs | W7-4 |
+| 12/7/26 | @ | W3-2 SO |
+| 12/5/26 | @ | W2-1 |
 ----------------------------------------
 FORRÁS: Columbus Blue Jackets Injury Report, Starting Goalies & Schedule | Slam Wager (https://slamwager.com/teams/nhl/columbus-blue-jackets)
 TARTALOM:
@@ -2221,18 +2512,87 @@ See plans
 
 21+ where legal. Sports information only; no outcome is guaranteed. Past results don't promise future ones. Play responsibly. Gambling problem? Call1-800-MY-RESET. Responsible gaming
 ----------------------------------------
-FORRÁS: Columbus Blue Jackets vs. Seattle Kraken - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/seattle-kraken-vs-columbus-blue-jackets-2026-12-17-18-00)
+FORRÁS: Kraken at Blue Jackets: starting goalies, lines and prediction (https://www.fsroundup.com/nhl/game/kraken-at-blue-jackets-2026-12-17)
 TARTALOM:
-Blue Jackets vs. Seattle Kraken - December 17, 2026 SEA Dec 17 @ 07:00pm on ESPN+ CBJ Preview Standings Nationwide Arena Columbus, OH Injuries B. Catton C Lower Body OUT J. McCann LW Lower-Body OUT M. Samoskevich RW Upper Body OUT Injuries M. [...] Olivier RW Upper Body OUT Team Comparison SEA CBJ 14-13-4 SEASON RECORD 14-16-1 L3 TEAM STREAK L2 3-4-3 LAST 10 5-4-1 League Rankings SEA CBJ 14th (3.3) GF/G 28th (2.6) 28th (3.5) GA/G 14th (2.8) 25th (-0.2) DIFF 26th (-0.2) 24th (20.0%) PP% 27th (18.9%) 30th (70.3%) PK% 21st (76.5%) 16th (9.1) PIM/G 10th (8.4) 19th (.880) SV% 12th (.888) 11th (50.8%) FO% 9th (51.8%) Season Leaders SEA CBJ B. Montour 10 G GOALS C. Coyle 10 G B. Montour 18 A ASSISTS Z. Werenski 21 A R. Winterton +9 +/- Z. [...] Werenski +15 C. Stephenson 53.7% FACEOFF WIN % A. Fantilli 53% B. Montour 51 PIM PENALTY MINUTES E. Gudbranson 40 PIM J. Melanson 89 HITS HITS M. Olivier 70 HITS P. Grubauer .892 SV% SAVE % J. Greaves .902 SV%
+Starting goalies: Kraken, Joey Daccord (projected); Blue Jackets, Cam Talbot (projected). Out: Kraken, Berkly Catton (injured reserve), Nikke
 ----------------------------------------
-FORRÁS: NHL Injury Report Today: Who Is Out for Every Game (https://www.scoresandstats.com/blog/nhl-injury-report)
+FORRÁS: Kraken vs. Blue Jackets: Start Time, TV & Preview, Dec. 17, 2026 (https://insidetherink.com/stats/nhl/games/2026-12-17-kraken-at-blue-jackets-2026020556)
 TARTALOM:
-# Goalies on the injury report
-| Team | Goalie | ESPN status | Injury or reason | ESPN return date |
-|---|---|---|---|---|
-| San Jose Sharks | Kyle Keyser | Injured Reserve | Upper Body | Dec 29 |
-| Edmonton Oilers | Frederik Andersen | Injured Reserve | Knee | Jan 30, 2027 |
-| Seattle Kraken | Philipp Grubauer | Injured Reserve | Upper Body | Dec 20 |
+NHL · Game preview & start time
+
+# Seattle Kraken at Columbus Blue Jackets
+
+Kraken14-13-4
+
+Blue Jackets14-16-1
+
+## How they compare
+
+Goals for / game
+
+3.19 (14th)
+
+2.52 (29th)
+
+Goals against / game
+
+3.61 (28th)
+
+3.03 (15th)
+
+Power play
+
+20.0% (24th)
+
+18.9% (27th)
+
+Penalty kill
+
+70.3% (30th)
+
+76.5% (21st)
+
+Faceoffs
+
+50.6% (12th)
+
+51.7% (9th)
+
+First meeting this season. Last 10: SEA 3-4-3, O1; CBJ 5-4-1, L2. [...] 
+
+## Players to watch
+| Last 5 games | SEA | CBJ |
+|---|---|---|
+| Points | Brandon Montour 6 | Charlie Coyle 5 |
+| Goals | Brandon Montour 3 | Charlie Coyle 3 |
+| Assists | Jordan Eberle 3 | Charlie Coyle 2 | [...] 
+
+## From Inside The Rink
+More: Kraken news · Blue Jackets news
+
+## Game info
+
+Date
+
+Thursday, December 17, 2026
+
+Start
+
+Arena
+
+Nationwide Arena, Columbus
+
+TV
+
+CBJHN, Prime Video, CBJNHL, KONG
+
+Team news
+
+Kraken news · Blue Jackets news
+----------------------------------------
+FORRÁS: Kraken vs. Blue Jackets - Live Score - December 17, 2026 | FOX Sports (https://www.foxsports.com/nhl/seattle-kraken-vs-columbus-blue-jackets-dec-17-2026-game-boxscore-45105)
+TARTALOM:
+Eberle 10 Goals 9 Assists 19 Points vs #91 C K. Johnson 10 Goals 17 Assists 27 Points TEAM STATS SEA 3RD WEST, PACIFIC 3.2 GPG 2.4 24.4 SPG 26.9 730 SV 710 5.3 A 4.3 3.5 GAA 3.0 CBJ 6TH EAST, METROPOLITAN TEAM LEADERS SEA Brandon Montour 24 P Kent Johnson 27 Jordan Eberle 10 G Kent Johnson 10 Brandon Montour 16 A Zach Werenski 19 Ryan Winterton 7.0 +/- Zach Werenski 14.0 Nikke Kokko .902 SV% Cam Talbot .908 CBJ PREVIOUS GAMES SEA 12/6 BUF W 5-3 12/4 @ANA L 7-4 12/3 DAL W 4-3 12/1 DAL L 4-2 [...] 11/28 EDM L 3-2 CBJ 12/7 @TB W 3-2 12/5 @NSH W 2-1 12/3 @CAR W 3-2 11/30 @PIT W 5-3 11/27 DET L 2-0 PLAYER NEWS Bobby McMann SEA #74 - C McMann (upper body) was activated from injured reserve Tuesday. Jani Nyman SEA - RW Nyman was demoted to AHL Coachella Valley on Tuesday. Jet Greaves CBJ #73 - G Greaves turned away 35 of 37 shots on net in Monday's 3-2 shootout win over the Lightning. [...] Kent Johnson CBJ #91 - C Johnson recorded an assist, a shot on net and two blocked shots in Monday's 3-2 win over Tampa Bay. He also provided the winner in the shootout. SEA FOLLOW Follow a team and personalize your FOX Sports experience CBJ
 ----------------------------------------
 
 
@@ -2245,10 +2605,10 @@ MECCS: [NHL] New Jersey Devils vs Toronto Maple Leafs (UTC: 2026-12-18T00:30Z)
 - [ESPN Injury] New Jersey Devils: Cody Glass (Injured Reserve - Lower Body)
 - [ESPN Injury] New Jersey Devils: Johnathan Kovacevic (Injured Reserve - Ankle)
 - [ESPN Injury] Toronto Maple Leafs: Chris Tanev (Injured Reserve - Lower Body)
-- [ESPN Injury] Toronto Maple Leafs: Miles Wood (Injured Reserve - Undisclosed)
 - [ESPN Injury] Toronto Maple Leafs: Marshall Rifai (Injured Reserve - Lower Body)
-- [ESPN Injury] Toronto Maple Leafs: Max Domi (Injured Reserve - Back)
 - [ESPN Injury] Toronto Maple Leafs: Cade Webber (Injured Reserve - Elbow)
+- [ESPN Injury] Toronto Maple Leafs: Elvis Merzlikins (Injured Reserve - Shoulder)
+- [ESPN Injury] Toronto Maple Leafs: William Villeneuve (Injured Reserve - Knee)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/tor/toronto-maple-leafs">Toronto Maple Leafs</a> (12-17-6, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/nj/new-jersey-devils">New Jersey Devils</a> (25-9, in the Metropolitan Division)
@@ -2312,6 +2672,38 @@ NJNJ
 | LW | IR | Dec 15 |
 | D | IR-LT | Dec 26 |
 ----------------------------------------
+FORRÁS: Toronto Maple Leafs Injury Report, Starting Goalies & Schedule | Slam Wager (https://slamwager.com/teams/nhl/toronto-maple-leafs)
+TARTALOM:
+NHL · 2026-27
+
+# Toronto Maple Leafs
+
+Injury updates, recent form, schedules and results for Toronto Maple Leafs. Open a game for current Polymarket markets and any published Slam Pick.
+
+Today’s matchup
+
+## Toronto Maple Leafs at Minnesota Wild
+
+See who’s available for both teams. True Strength looks at who’s playing, who each team has faced, and how they match up. [...] 
+
+## Maple Leafs injury report
+| Player | Pos | Status |
+|---|---|---|
+| Cade Webber | D | Injured Reserve |
+| Chris Tanev | D | Injured Reserve |
+| Elvis Merzlikins | G | Injured Reserve |
+| Marshall Rifai | D | Injured Reserve |
+| William Villeneuve | D | Injured Reserve | [...] 
+## 2026-27 schedule and results
+| Date | Opponent | Result / time |
+|---|---|---|
+| Dec 12 | vs Vegas Golden Knights | Won W 4-3Game page |
+| Dec 13 | vs Anaheim Ducks | Lost L 3-4Game page |
+| Dec 15 | at Minnesota Wild | 8:00 PM ETGame page |
+| Dec 17 | at New Jersey Devils | 7:30 PM ETGame page |
+| Dec 19 | vs Tampa Bay Lightning | 7:00 PM ETGame page |
+| Dec 21 | vs Washington Capitals | 2:00 PM ETGame page |
+----------------------------------------
 FORRÁS: New Jersey Devils vs. Toronto Maple Leafs - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/toronto-maple-leafs-vs-new-jersey-devils-2026-12-17-18-00)
 TARTALOM:
 # New Jersey Devils vs. Toronto Maple Leafs - December 17, 2026
@@ -2343,29 +2735,17 @@ M. Wood-avatar
 
 M. Wood
 
-O. Ekman-Larsson-avatar
-
-O. Ekman-Larsson
-
 W. Villeneuve-avatar
 
 W. Villeneuve
 
-Injuries logoE. Rodrigues-avatar
-
-E. Rodrigues
-
-B. Pesce-avatar
+Injuries logoB. Pesce-avatar
 
 B. Pesce
 
 C. Glass-avatar
 
 C. Glass
-
-J. Bratt-avatar [...] 
-
-J. Bratt
 
 J. Kovacevic-avatar
 
@@ -2379,7 +2759,7 @@ TOR
 
 NJ
 
-NJ logo
+NJ logo [...] 
 
 League Rankings
 
@@ -2427,45 +2807,6 @@ Devils: Jonas Siegenthaler: day to day (illness), Pavel Zacha: day to day (upper
 \_\__
 
 The Associated Press created this story using technology provided by Data Skrive and data from Sportradar.
-----------------------------------------
-FORRÁS: Toronto Maple Leafs Injury Report, Starting Goalies & Schedule | Slam Wager (https://slamwager.com/teams/nhl/toronto-maple-leafs)
-TARTALOM:
-NHL · 2026-27
-
-# Toronto Maple Leafs
-
-Toronto Maple Leafsinjury report, probable goalies, schedule and results, updated through the day.
-
-## Next game
-
-at Calgary Flames
-
-Mon, Oct 26, 8:30 PM ET· ESPN+
-
-MLSpreadTotal
-
-Maple Leafs-152-1.5+146O 6.5-115
-
-Flames+126+1.5-180U 6.5-105
-
-Odds: FanDuel. Lines move; check your book.
-
-Full game page: injuries, odds and matchup [...] 
-
-## Maple Leafs injury report
-Current statuses from the league injury report.
-| Player | Pos | Status |
-| --- | --- | --- |
-| Cade WebberUpdated Sep 29 | D | Injured Reserve |
-| Chris TanevUpdated Oct 15 | D | Injured Reserve |
-| Dakota JoshuaUpdated Oct 17 | C | Injured Reserve |
-| Elvis MerzlikinsUpdated Sep 29 | G | Injured Reserve |
-| John TavaresUpdated Oct 17 | C | Injured Reserve | [...] 
-| Marshall RifaiUpdated Oct 22 | D | Injured Reserve |
-| Max DomiUpdated Sep 30 | C | Injured Reserve |
-| Miles WoodUpdated Oct 15 | LW | Injured Reserve |
-| Nick BlankenburgUpdated Oct 23 | D | Injured Reserve |
-| William VilleneuveUpdated Sep 28 | D | Injured Reserve |
 ----------------------------------------
 FORRÁS: Devils fall to Maple Leafs | New Jersey Devils (https://www.nhl.com/devils/news/devils-fall-to-maple-leafs-303072424)
 TARTALOM:
@@ -2599,35 +2940,6 @@ MECCS: [NHL] Edmonton Oilers vs Dallas Stars (UTC: 2026-12-18T01:00Z)
               Stars: <a href="http://www.espn.com/nhl/player/_/id/2976842/radek-faksa">Radek Faksa</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/5161/matt-duchene">Matt Duchene</a>: out (abdomen), <a href="http://www.espn.com/nhl/player/_/id/5080162/lian-bichsel">Lian Bichsel</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/5052/tyler-myers">Tyler Myers</a>: out (low
 
 
-FORRÁS: Stars vs Oilers Prediction, Picks & Odds (Dec 17) | Wise Guy Team (https://wiseguyteam.com/nhl/stars-vs-oilers-prediction)
-TARTALOM:
-# Stars vs Oilers Prediction & Odds (Dec 17)
-Quick answer
-
-Dallas Stars vs Edmonton Oilers starts Thu, Dec 17, 8:00 PM ET at Rogers Place. The Desk's lean: Oilers moneyline, best available price (odds not yet posted). Injury report: EDM Mattias Janmark (Injured Reserve) and 3 more; DAL Kyle Capobianco (Injured Reserve) and 3 more.
-
-From the numbers on this page, compiled by the Wise Guy Desk. Page content last changed December 10, 2026. [...] Stars vs Oilers prediction for Dec 17: the opening line is not posted yet. This page updates when books post a number.
-
-## Stars vs Oilers: injuries and start time right now
-
-Stars injuries
-
-the Stars play another game first (Wed, Dec 9); the report for this game follows it updated 2:24 PM ET
-
-Oilers injuries
-
-the Oilers play another game first (Tue, Dec 8); the report for this game follows it updated 5:49 AM ET
-
-Start
-
-8:00 PM ET, Thu, Dec 17 updated 8:56 PM ET [...] Get it free
-
-## How to watch Dallas Stars vs Edmonton Oilers
-
-### What channel is Dallas Stars vs Edmonton Oilers on?
-
-Dallas Stars at Edmonton Oilers is Thu, Dec 17, 8:00 PM ET at Rogers Place. TV: ESPN+, Prime Video (Local). Listings from ESPN as of Dec 10; local and streaming options vary by market.
-----------------------------------------
 FORRÁS: Stars vs. Oilers (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401892952/stars-oilers)
 TARTALOM:
 # Dallas Stars @ Edmonton Oilers
@@ -2651,6 +2963,10 @@ TARTALOM:
 | 12/5/26 | @ | W5-2 |
 | 12/3/26 | @ | L4-3 |
 | 12/1/26 | @ | W4-2 |
+----------------------------------------
+FORRÁS: Edmonton Oilers lose starting goalie at worst possible time (https://oilonwhyte.com/edmonton-oilers-lose-starting-goalie-worst-possible-time)
+TARTALOM:
+Title: Edmonton Oilers lose starting goalie at worst possible time
 ----------------------------------------
 FORRÁS: Edmonton Oilers vs. Dallas Stars - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/dallas-stars-vs-edmonton-oilers-2026-12-18-3-00)
 TARTALOM:
@@ -2747,53 +3063,30 @@ The LLMs rerun this forecast in the next research round. Sign up free to ask for
 - Jake Oettinger's league-leading shutout form for Dallasrotoballer.comOettinger had his fifth shutout in 18 starts on Nov 22, 2026, and a hot goalie can steal a road game.
 - Oilers injuries at forward and in goal (Hyman, Nugent-Hopkins, Jarry)thehockeynews.comLate-November reports show Hyman with a potentially serious injury, Nugent-Hopkins missing games, and Jarry out through 2026, which thins Edmonton's lineup.
 ----------------------------------------
-FORRÁS: NHL Starting Goalies, 12 December 2026: Projected Starters (https://www.squawka.com/ca/nhl/starting-goalies)
-TARTALOM:
-# Every NHL team’s goalie situation
-| Team | Leading starter | Starts | Record | GAA / SV% | Partner |
-|---|---|---|---|---|---|
-| Columbus Blue Jackets | Cam Talbot | 15/29 | 9-5-1 | 2.53 / .908 | Jet Greaves |
-| Dallas Stars | Jake Oettinger | 23/30 | 17-5-1 | 2.01 / .913 | Casey DeSmith |
-| Detroit Red Wings | John Gibson | 17/31 | 5-10-1 | 3.40 / .861 | Daniil Tarasov |
-| Edmonton Oilers | Devon Levi | 19/34 | 15-4-0 | 2.62 / .902 | Tristan Jarry |
-----------------------------------------
-FORRÁS: Stars vs. Oilers (18 Dec, 2026) Live Score - ESPN (UK) (https://www.espn.co.uk/nhl/game/_/gameId/401892952/stars-oilers)
-TARTALOM:
-# Dallas Stars @ Edmonton Oilers
-## Team Stats
-### Injury Report
-| Name, Pos | Status | Est. Return Date |
-|---|---|---|
-| D | IR-LT | 12 Dec |
-| D | IR | 9 Dec |
-| C | IR-LT | 12 Jan | [...] 
-| C | IR | 17 Dec |
-| LW | OUT | 3 Dec |
-| D | IR-LT | 20 Dec |
-| G | IR-NR | 30 Jan |
-| C | IR | 27 Dec | [...] 
-| DATE | OPP | RESULT |
-|---|---|---|
-| 29/11/26 | @ | W3-2 OT |
-| 28/11/26 | vs | L4-2 |
-| 25/11/26 | vs | L5-3 |
-| 23/11/26 | @ | L5-4 SO |
-| 21/11/26 | @ | L7-4 |
-----------------------------------------
 FORRÁS: Jason Robertson hat trick leads Dallas Stars to 4-3 win over Edmonton Oilers | Lethbridge News Now (https://lethbridgenewsnow.com/2025/03/26/jason-robertson-hat-trick-leads-dallas-stars-to-4-3-win-over-edmonton-oilers)
 TARTALOM:
-# Jason Robertson hat trick leads Dallas Stars to 4-3 win over Edmonton Oilers
-Corey Perry, Adam Henrique and Zach Hyman replied for the Oilers (41-25-5) in a late comeback attempt after starting goalie Stuart Skinner took a Mikko Rantanen knee to the head and was replaced by Calvin Pickard in the third period.
-
-Edmonton was also without captain Connor McDavid and star forward Leon Draisaitl sidelined with injuries. The Oilers were 3-1-1 in their last five games.
+Title: Jason Robertson hat trick leads Dallas Stars to 4-3 win over Edmonton Oilers | Lethbridge News Now
 ----------------------------------------
-FORRÁS: NHL Players News & Latest Updates (https://www.dailyfaceoff.com/hockey-player-news/1446)
+FORRÁS: Stars vs. Oilers - Live Score - December 17, 2026 | FOX Sports (https://www.foxsports.com/nhl/dallas-stars-vs-edmonton-oilers-dec-17-2026-game-boxscore-45110)
 TARTALOM:
-# NHL Hockey Player News
-Kevin Lankinen
-Goalie Start
+Edmonton Oilers: Dec 18, 2026 MATCHUP ODDS Stars and their stingy defense look to slow high-powered Oilers LEADING SCORERS #21 LW J. Robertson 17 Goals 23 Assists 40 Points vs #29 C L. Draisaitl 29 Goals 30 Assists 59 Points TEAM STATS DAL 3RD WEST, CENTRAL 3.1 GPG 3.6 26.5 SPG 25.5 662 SV 846 5.5 A 6.0 2.5 GAA 2.7 EDM 1ST WEST, PACIFIC TEAM LEADERS DAL Mikko Rantanen 41 P Connor McDavid 74 Jason Robertson 17 G Leon Draisaitl 29 Mikko Rantanen 25 A Connor McDavid 53 Jason Robertson 18.0 +/- [...] Connor McDavid 35.0 Jake Oettinger .910 SV% Tristan Jarry .911 EDM PREVIOUS GAMES DAL 12/12 STL W 8-4 12/9 TOR W 3-0 12/5 @VAN W 5-2 12/3 @SEA L 4-3 12/1 @SEA W 4-2 EDM 12/12 @OTT W 1-0 12/10 @BUF W 3-1 12/8 @MIN W 5-1 12/6 @CHI W 4-2 12/3 WSH W 4-2 PLAYER NEWS Jason Robertson DAL #21 - LW Robertson scored a goal on four shots and added an assist in Saturday's 8-4 win over the Blues. [...] Justin Hryckowian DAL #49 - C Hryckowian scored a goal on two shots, added two assists and went plus-4 in Saturday's 8-4 win over the Blues. Devon Levi EDM #27 - G Levi will draw the road start in Saturday's clash against the Senators. Connor Murphy EDM #5 - D Murphy (leg) is expected to play against Ottawa on Saturday, according to Jamie Umbach of the Oilers' official site. DAL FOLLOW Follow a team and personalize your FOX Sports experience EDM
+----------------------------------------
+FORRÁS: Edmonton Oilers finally have injury timeline for Frederik Andersen: report | Daily Hive | Offside (https://trending@dailyhive.com/edmonton/oilers-injury-timeline-frederik-andersen)
+TARTALOM:
+# Edmonton Oilers finally have injury timeline for Frederik Andersen: report
+The Edmonton Oilers may soon have a third goaltender entering the fray.
 
-Oettinger will make his first appearance in goal for the Stars since suffering a lower-body injury on December 15th. Dallas' number-one netminder was in the midst of a cold streak prior to the injury, losing three of his previous four starts and posting an .838 SV% over that stretch. He owns an 11-7-2 record on the season along with a .901 SV% and a 2.93 GAA. He draws a favourable matchup in his first game back with the Stars being -175 on the moneyline.
+It’s been smooth sailing with Devon Levi and Tristan Jarry forming the Oilers’ goaltending tandem early on. Both goalies have been solid for Edmonton, who have cruised to an impressive 17-3-3 record and sit atop the NHL standings through the first 23 games of the season. [...] The Oilers signed veteran Stanley Cup champion Frederik Andersen in free agency last summer to help round out a three-goalie rotation this season. Injuries have prevented the 37-year-old Danish goaltender from suiting up for Edmonton this season, but a new report suggests his return could be coming soon.
+
+TSN’s Pierre LeBrun reported in Tuesday’s edition of Insider Trading that the Oilers are projecting Andersen to be ready as soon as next month. [...] Though he hasn’t been able to play, he has made his presence known around the locker room, particularly with Levi and Jarry. Levi told reporters after his chaotic debut with the Oilers that Andersen helped him reset and get back to playing his game.
+
+Oilers-Levi
+
+Devon Levi has impressed as the Oilers’ starting goalie this season (Perry Nelson/Imagn Images)
+----------------------------------------
+FORRÁS: Oilers news: Tristan Jarry's struggles since trade lead to starting goalie move (https://clutchpoints.com/nhl/edmonton-oilers/oilers-news-tristan-jarry-brutal-struggles-trade-lead-starting-goalie)
+TARTALOM:
+Title: Oilers news: Tristan Jarry's struggles since trade lead to starting goalie move
 ----------------------------------------
 
 
@@ -2879,21 +3172,6 @@ See who’s available for both teams. True Strength looks at who’s playing, wh
 | Dec 29 | at Pittsburgh Penguins | 7:00 PM ET |
 | Dec 31 | at Detroit Red Wings | 2:00 PM ET |
 ----------------------------------------
-FORRÁS: Hurricanes vs Mammoth Prediction, Picks & Odds (Dec 17) (https://wiseguyteam.com/nhl/hurricanes-vs-mammoth-prediction)
-TARTALOM:
-# Players to Watch
-Logan Cooley leads Utah with 36 points over 30 games (1.2 per game), having missed four of the team's 34 games. He is at 1.0 point and 2.4 shots per game over his last five games. In goal, K. Vejmelka started Utah's last two games and Brandon Bussi started three of Carolina's last five. Neither is a confirmed starter for this one. [...] 
-# Who Is Out? Hurricanes Injuries and Mammoth Absences
-On Hurricanes injuries, Nikolaj Ehlers (LW) is listed Day-To-Day, which means his status is uncertain. Utah has three players on Injured Reserve: defensemen Mikhail Sergachev and Maveric Lamoureux, plus forward Michael Carcone. Losing two defensemen against a team that shoots this much is a real problem. Check the final injury designations on Thursday before puck drop. [...] 
-# The Prediction
-Carolina's shot volume should wear down a Utah blue line missing two defensemen, even with the road fatigue. We project Hurricanes 4, Mammoth 2. That is our read on this matchup until a number appears, and the Desk's documented free play for today sits right below if you want to see how we handle a priced card.
-
-### Injury Report
-
-UTAMikhail Sergachev (Injured Reserve), Michael Carcone (Injured Reserve), Maveric Lamoureux (Injured Reserve)
-
-CARNikolaj Ehlers (Day-To-Day)
-----------------------------------------
 FORRÁS: Utah Mammoth vs. Carolina Hurricanes - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/carolina-hurricanes-vs-utah-hockey-club-2026-12-17-20-00)
 TARTALOM:
 # Utah Mammoth vs. Carolina Hurricanes - December 17, 2026
@@ -2938,6 +3216,38 @@ CAR logo
 UTA UTA logo [...] 
 
 UTA logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
+----------------------------------------
+FORRÁS: Utah Mammoth Starting Goalie Tonight: Sebastian Cossa Expected vs Islanders | Edgehalla (https://www.edgehalla.com/nhl/starting-goalies/utah-mammoth)
+TARTALOM:
+# Utah Mammoth Starting Goalie Tonight: Sebastian Cossa (Expected) vs New York Islanders
+## Utah Mammoth's Goalie Status, Next 4 Days
+### History (3)
+  1. · First seen: Ilya Sorokin (Projected)
+  2. · Status changed: Ilya Sorokin (Expected)
+  3. · Status changed: Ilya Sorokin (Confirmed)
+Sebastian CossaExpected
+  
+  Changed from Karel Vejmelka(Dec 14, 3:15 PM ET)
+### History (3)
+  1. · First seen: Karel Vejmelka (Projected)
+  2. · Starter changed: Sebastian Cossa (Projected)
+  3. · Status changed: Sebastian Cossa (Expected)
+- CARAwayPyotr KochetkovProjectedUTAHomeKarel VejmelkaProjected [...] 
+## Utah Mammoth's Start Probability
+| Date | Team | Goalie | Start probability |
+|---|---|---|---|
+| Tue, Dec 15 | UTA vs NYIB2B |  |  |
+| Thu, Dec 17 | UTA vs CAR |  |  | [...] 
+## How to Read Starting Goalie Status
+Confirmed
+
+The team or a reliable beat report has named the starter. Late scratches still happen (warmup injuries, illness), which is why we keep a history and flag any change.
+
+Expected
+
+Strong signals point to one goalie (first off the ice at morning skate, coach hints, the usual rotation) but nothing is official yet.
+
+Projected
 ----------------------------------------
 FORRÁS: Utah Mammoth Reassign Matt Villalta: What's Next for the Goalie? (2026) (https://custommapposter.com/article/utah-mammoth-reassign-matt-villalta-what-s-next-for-the-goalie/12324)
 TARTALOM:
@@ -2995,12 +3305,48 @@ The Utah Mammoth compete in the Central Conference in the NHL.
 FORRÁS: Carolina Hurricanes Starting Goalie Tonight | Projections & Matchup | Edgehalla (https://edgehalla.com/nhl/starting-goalies/carolina-hurricanes)
 TARTALOM:
 # Carolina HurricanesStarting Goalie
+## Carolina Hurricanes' Goalie Status, Next 4 Days
+CARAway
+
+  TBDNo starter listed
+
+  MTLHome
+
+  TBDNo starter listed
+
+## Carolina Hurricanes' Start Probability
+
+Chance each goalie starts, from our start model (rotation, rest, back-to-backs) with LineupExperts status applied. See the whole week in the goalie start planner. [...] 
 ## How to Read Starting Goalie Status
 Confirmed
 :   The team or a reliable beat report has named the starter. Late scratches still happen (warmup injuries, illness), which is why we keep a history and flag any change.
 
 Expected
-:   Strong signals point to one goalie (first off the ice at morning skate, coach hints, the usual rotation) but nothing is official yet.
+:   Strong signals point to one goalie (first off the ice at morning skate, coach hints, the usual rotation) but nothing is official yet. [...] 
+## Browse Other Teams
+New Jersey DevilsNew York Islanders logo
+
+New York IslandersNew York Rangers logo
+
+New York RangersOttawa Senators logo
+
+Ottawa SenatorsPhiladelphia Flyers logo
+
+Philadelphia FlyersPittsburgh Penguins logo
+
+Pittsburgh PenguinsSan Jose Sharks logo
+
+San Jose SharksSeattle Kraken logo
+
+Seattle KrakenSt. Louis Blues logo
+
+St. Louis BluesTampa Bay Lightning logo
+
+Tampa Bay LightningToronto Maple Leafs logo
+
+Toronto Maple LeafsUtah Mammoth logo
+
+Utah MammothVancouver Canucks logo
 ----------------------------------------
 FORRÁS: NHL Game Preview: Carolina Hurricanes at Utah Mammoth with Line Combinations 04/11/2026 | Inside The Rink (https://insidetherink.com/nhl-game-preview-carolina-hurricanes-at-utah-mammoth-with-line-combinations-04-11-2026)
 TARTALOM:
@@ -3039,11 +3385,11 @@ MECCS: [NFL] Los Angeles Chargers vs San Francisco 49ers (UTC: 2026-12-18T01:15Z
 - [ESPN Injury] Los Angeles Chargers: Tre' Harris (Questionable - Back)
 - [ESPN Injury] Los Angeles Chargers: Rashawn Slater (Injured Reserve - Ankle)
 - [ESPN Injury] Los Angeles Chargers: Derwin James Jr. (Injured Reserve - Hamstring)
+- [ESPN Injury] San Francisco 49ers: Dominick Puni (Questionable - Knee)
 - [ESPN Injury] San Francisco 49ers: Dre Greenlaw (Questionable - Neck)
 - [ESPN Injury] San Francisco 49ers: Deommodore Lenoir (Out - Knee - MCL)
 - [ESPN Injury] San Francisco 49ers: Deebo Samuel Sr. (Questionable - Shoulder)
 - [ESPN Injury] San Francisco 49ers: Mike Evans (Questionable - Achilles)
-- [ESPN Injury] San Francisco 49ers: De'Zhaun Stribling (Injured Reserve - Ankle)
 
 [ESPN PREVIEW]:
 INGLEWOOD, Calif. -- — The <a href="https://apnews.com/article/rams-49ers-score-26b4449fd1bdd978403bee9005fcf781"><a href="http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers">San Francisco 49ers</a></a> own the No. 1 seed in the NFC with a one-game lead over the <a href="http://www.espn.com/nfl/team/_/name/chi/chicago-bears">Chicago Bears</a>, putting <a href="https://apnews.com/article/49ers-brock-purdy-1e525e214e3833da9cd73d041b2c5935">MVP favorite <a href="http://www.espn.com/nfl/player/_/id/4361741/brock-purdy">Brock Purdy</a></a> and his teammates in control of their path to earning a first-round bye.
@@ -3076,6 +3422,27 @@ INGLEWOOD, Calif. -- — The <a href="https://apnews.com/article/rams-49ers-scor
               Niners coach 
 
 
+FORRÁS: 49ers vs. Chargers (Dec 17, 2026) Live Score - ESPN (https://www.espn.com/nfl/game?gameId=401873124)
+TARTALOM:
+# San Francisco 49ers @ Los Angeles Chargers
+## Injury Report
+San Francisco 49ers
+| Name | Status | Est. Return |
+|---|---|---|
+|  | InactiveCoach's Decision | Dec 17 |
+|  | InactiveCoach's Decision | Dec 17 |
+|  | InactiveCoach's Decision | Dec 17 |
+|  | InactiveCoach's Decision | Dec 17 |
+|  | InactiveCoach's Decision | Dec 17 | [...] 
+Los Angeles Chargers
+| Name | Status | Est. Return |
+|---|---|---|
+|  | InactiveCoach's Decision | Dec 17 |
+|  | InactiveCoach's Decision | Dec 17 |
+|  | InactiveCoach's Decision | Dec 17 |
+|  | InactiveBack | Dec 17 |
+|  | InactiveKnee - MCL | Dec 17 |
+----------------------------------------
 FORRÁS: San Francisco 49ers vs Los Angeles Chargers Prediction, Thu, 17 Dec | NFL | ProbaLab (https://www.probalabsports.com/nfl/san-francisco-49ers-vs-los-angeles-chargers-prediction-2026-12-17-401873124)
 TARTALOM:
 # San Francisco 49ers vs Los Angeles Chargers prediction
@@ -3103,245 +3470,174 @@ TARTALOM:
 - Travis Burke OT · Questionable · Shoulder (10 Dec, 10:16 am AEDT)
 - Luke Grimm WR · Returning (13 Dec, 10:44 am AEDT)
 ----------------------------------------
-FORRÁS: San Francisco 49ers at Los Angeles Chargers - NFL Game Summary - Dec 17, 2026 | USA TODAY (https://sportsdata.usatoday.com/football/nfl/summary/2978693)
-TARTALOM:
-# Injuries
-## Gracen HaltonDT
-
-  Injured-Reserve
-
-  Nov 10broken left ankle
-* Christian
-## Christian KirkWR
-
-  Injured-Reserve
-
-  Nov 07knee
-* Demarcus
-## Demarcus RobinsonWR
-
-  Injured-Reserve
-
-  Sep 26ankle
-* C.J.
-## C.J. WestDT
-
-  Injured-Reserve
-
-  Sep 23knee surgery
-* De'Zhaun
-## De'Zhaun StriblingWR
-
-  Injured-Reserve
-
-  Sep 19left anklesurgery
-* Jake
-## Jake TongesTE
-
-  Injured-Reserve
-
-  Sep 16knee
-* Alfred
-## Alfred CollinsDT
-
-  Injured-Reserve
-
-  Sep 10torn patellar tendon
-* Sam [...] 
-
-## Sam OkuayinonuDE
-
-  Injured-Reserve
-
-  Sep 05broken right foot
-* Nate
-## Nate HobbsCB
-
-  Injured-Reserve
-
-  Sep 01calf, groin
-* Nick
-## Nick MartinLB
-
-  Injured-Reserve
-
-  Sep 01hamstring
-* Christian
-## Christian KirkWR
-
-  Injured-Reserve (DFR)
-
-  Aug 30calf
-* Austen
-## Austen PleasantsG
-
-  Injured-Reserve (DFR)
-
-  Aug 30knee
-* Brett
-## Brett TothT
-
-  Injured-Reserve
-
-  Aug 30concussion
-* Nick
-## Nick ZakeljG
-
-  Injured-Reserve
-
-  Aug 30undisclosed
-* Patrick [...] 
-## Darrick ForrestS
-
-  Injured-Reserve
-
-  May 28undisclosed
-
-View 49ers Full Injuries
-
-Los Angeles Chargers
-* Branson
-## Branson TaylorG
-
-  Injured-Reserve
-
-  Nov 16ankle
-* Derwin
-## Derwin James Jr.S
-
-  Injured-Reserve
-
-  Oct 31hamstring
-* Alec
-## Alec IngoldRB
-
-  Injured-Reserve
-
-  Oct 15shoulder
-* Trey
-## Trey LanceQB
-
-  Injured-Reserve
-
-  Oct 10groin
-* [![Trevor](
-----------------------------------------
 FORRÁS: Los Angeles Chargers vs. San Francisco 49ers - December 17, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/san-francisco-49ers-vs-los-angeles-chargers-2026-12-17-17-15)
 TARTALOM:
-# Los Angeles Chargers vs. San Francisco 49ers - December 17, 2026
-49ers logo Chargers logo
+rams seattle seahawks Los Angeles Chargers vs. San Francisco 49ers - December 17, 2026 SF Dec 18 @ 01:15am on Amazon Prime Video LAC Preview Standings SoFi Stadium Inglewood, CA Indoors Injuries D. Puni OL Knee QST D. Samuel WR Shoulder QST M. Evans WR Achilles QST U. Stout CB Shoulder QST Injuries T. Burke T Shoulder QST T. Harris WR Back QST D. Henley LB Knee OUT K. Vidal RB Knee OUT Team Comparison SF LAC 12-1 SEASON RECORD 2-11 10-3 RECORD vs. [...] SPREAD 2-10-1 4-1 (A) HOME/AWAY 0-6 (H) W6 TEAM STREAK W1 League Rankings SF LAC 1st (30.5) PTS/G 31st (17.8) 7th (19.8) PTS/G ALLOWED 23rd (26.1) 2nd (389) TOTAL YDS/G 29th (292.8) 8th (252.2) PASS YDS/G 28th (173.5) 4th (136.8) RUSH YDS/G 13th (119.2) 6th (304.9) YDS/G ALLOWED 25th (345.4) 2nd (+9) TO DIFF 28th (-8) Season Leaders SF LAC B. Purdy 3149 YDS PASSING YARDS J. Herbert 2312 YDS B. Purdy 29 TD PASSING TDS J. Herbert 11 TD C. McCaffrey 787 YDS RUSHING YARDS O. Hampton 764 YDS C. [...] McCaffrey 11 TD RUSHING TDS O. Hampton 6 TD G. Kittle 724 YDS RECEIVING YARDS L. McConkey 533 YDS G. Kittle 10 TD RECEIVING TDS L. McConkey 4 TD J. Brown 4 INT INTERCEPTIONS C. Hart 3 INT F. Warner 54 TACKLE TACKLES T. Jefferson 39 TACKLE D. Buckner 6 SACK SACKS K. Mack 5 SACK
+----------------------------------------
+FORRÁS: 2026 Week 15 NFL Games: 49ers Chargers Injury Report - TeamRankings.com (https://www.teamrankings.com/nfl/matchup/49ers-chargers-week-15-2026/injuries)
+TARTALOM:
+# San Francisco at LA Chargers: Injury Report
+Thursday Dec 17, 2026 8:15 pm - Inglewood, CA Odds: San Francisco by 10.5, Total Points: 50.5 [...] 
 
-SoFi Stadium
-
-Injuries logoD. Puni-avatar
-
-D. Puni
-
-D. Samuel-avatar
-
-D. Samuel
-
-M. Evans-avatar
-
-M. Evans
-
-U. Stout-avatar
-
-U. Stout
-
-Injuries logoT. Burke-avatar
-
-T. Burke
-
-T. Harris-avatar
-
-T. Harris
-
-D. Henley-avatar
-
-D. Henley
-
-K. Vidal-avatar
-
-K. Vidal
-
-Team Comparison SF logo LAC logo
-
-SF logo
-
-SF
-
-LAC
-
-LAC logo
-
-League Rankings
-
-SF logo
-
-LAC LAC logo
-
-LAC logo [...] 
-
-Season Leaders SF logoSF avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
-
-SF logo
-
-LAC LAC logo
-
-LAC logoavataravataravataravataravataravataravataravataravataravataravataravataravataravataravataravataravataravatar
+## San Francisco Injuries
+| Name | Pos | Updated | Injury | Status | Details |
+|---|---|---|---|---|---|
+| Mac Jones | QB | 12/15 | Ankle | Limited Participation In Practice |  |
+| Deebo Samuel | WR | 12/15 | Shoulder | Limited Participation In Practice |  |
+| Siran Neal | DB | 12/15 | Knee | Limited Participation In Practice |  |
+| Luke Gifford | LB | 12/15 | Neck | Limited Participation In Practice |  |
+| Upton Stout | CB | 12/15 | Shoulder | Limited Participation In Practice |  | [...] 
+| Mike Evans | WR | 12/15 | Achilles | Limited Participation In Practice |  |
+| Deommodore Lenoir | DB | 12/15 | Knee | Did Not Participate In Practice |  |
+| Dre Greenlaw | LB | 12/15 | Neck | Limited Participation In Practice |  |
+| Dominick Puni | OL | 12/15 | Knee | Limited Participation In Practice |  |
+| Garret Wallow | LB | 12/15 | Ankle | Limited Participation In Practice |  |
 ----------------------------------------
 FORRÁS: 49ers vs Chargers Injury Report — Week 15 · Statz NFL (https://statz.ai/nfl/games/1064/49ers-at-chargers/injuries)
 TARTALOM:
-# 49ers at Chargers: Injury Report
-Updated 3 December 2026
+The San Francisco 49ers visit the Los Angeles Chargers in Week 15 of the 2026 NFL season, on Thursday, December 17 at 8:15 PM ET at SoFi Stadium. Dome · Matrixturf. The 49ers are 12-1 (1st in the NFC West), the Chargers 2-11 (4th in the AFC West). The 49ers went 6-0 down the stretch, the Chargers 2-4.
 
-The San Francisco 49ers visit the Los Angeles Chargers in Week 15 of the 2026 NFL season, on Thursday, December 17 at 8:15 PM ET at SoFi Stadium. Dome · Matrixturf. The 49ers are 10-1 (1st in the NFC West), the Chargers 1-10 (4th in the AFC West). The 49ers went 5-1 down the stretch, the Chargers 1-5. [...] 
-- Los Angeles Chargers stats, schedule and roster
-| Player | Team | Position | Status | Injury |
+The market has SF -11.0 with a total of 50.0. [...] 
+| San Francisco 49ers vs Los Angeles Chargers injury report |  |  |  |  |
 |---|---|---|---|---|
-| Dominick Puni | SF | G | Questionable | Knee |
-| Logan Taylor | LAC | G | Out | Concussion |
-| Mac Jones | SF | QB | Questionable | Ankle |
-| DeForest Buckner | SF | DT | Questionable | Stinger |
-| Brenen Thompson | LAC | WR | Out | Hamstring |
-| Daiyan Henley | LAC | LB | Out | Knee |
-| Derius Davis | LAC | WR | Out | Concussion | [...] 
+| Rodney Shelley | LAC | CB | Injured reserve | Ankle |
+| Isaac Guerendo | SF | RB | Reserve/PUP | Pectoral |
 | Christian Kirk | SF | WR | Injured reserve | Knee |
 | Branson Taylor | LAC | G | Injured reserve | Ankle |
 | Gracen Halton | SF | DT | Injured reserve | Quadricep |
 | Brett Toth | SF | C | Questionable | Concussion |
-| Alec Ingold | LAC | FB | Injured reserve | Shoulder |
+| Alec Ingold | LAC | FB | Injured reserve | Shoulder | [...] 
 | Nick Martin | SF | LB | Injured reserve | Hamstring |
-----------------------------------------
-FORRÁS: Two Key Chargers Players Are off Injury Report for Sunday’s Game vs. Raiders - Athlon (https://athlonsports.com/nfl/two-key-chargers-players-off-injury-report)
-TARTALOM:
-# Chargers’ full injury report for Sunday
-This will be L.A.’s first look at Fernando Mendoza, the promising rookie quarterback for the Raiders. In three games as a starter, he has thrown for a combined 584 yards, four touchdowns and one interception, and it seems like many in the Raiders’ camp believe the long-suffering franchise has finally found a legitimate starting signal-caller.
-
-After Sunday’s game, the Chargers will have a short rest period before they host the mighty San Francisco 49ers on Thursday, Dec. 17.
-----------------------------------------
-FORRÁS: San Francisco 49ers at Los Angeles Chargers Preview: NFL Week 15 Matchup Analysis (December 17, 2026) | LineCrush Blog (https://www.linecrush.com/blog/2026-12-17-nfl-preview-sfo-at-lac)
-TARTALOM:
-# San Francisco 49ers at Los Angeles Chargers Preview: NFL Week 15 Matchup Analysis (December 17, 2026)
-## The Matchup
-Availability still matters. Mike Evans did not practice Thursday and is listed as questionable. His status, along with San Francisco’s broader receiver and offensive-line availability, deserves attention before kickoff. [...] 
-## The Bottom Line
-The clearest game script has San Francisco using its passing efficiency to build an advantage while the Chargers try to generate enough scoring to stay attached. Evans’ status and the 49ers’ line availability could affect how smoothly that develops. [...] Follow the live San Francisco 49ers at Los Angeles Chargers matchup report — it updates as lineups, injuries, and odds develop — and browse the full slate of free game reports. Want more? See today's picks at linecrush.com/picks.
-
-The LineCrush Team
-
-## Related Articles
-
-Read more
-----------------------------------------
-FORRÁS: Los Angeles Chargers vs San Francisco 49ers Odds, Week 3, 2026 | RotoWire (https://www.rotowire.com/betting/nfl/game/chargers-vs-49ers-odds-2026-08-20-2978928)
-TARTALOM:
-Chargers Injury Report Loading Chargers Injuries 49ers Lineup QB Brock Purdy RB Christian McCaffrey WR Mike Evans WR Deebo Samuel WR Keenan Allen TE George Kittle K Eddy Pineiro Inactives None reported yet. Chargers Lineup QB Justin Herbert RB Omarion Hampton WR Ladd McConkey WR Quentin Johnston WR Tre' Harris TE David Njoku K Cameron Dicker Inactives None reported yet.
+| Trevor Penning | LAC | G | Injured reserve | Concussion |
+| Trey Lance | LAC | QB | Injured reserve | Groin |
+| Jake Tonges | SF | TE | Injured reserve | Knee |
+| Alfred Collins | SF | DT | Injured reserve | Knee |
+| Isaiah World | LAC | OT | Out |  |
+| Nick Zakelj | SF | OT | Injured reserve | Undisclosed |
 ----------------------------------------
 FORRÁS: Los Angeles Chargers vs San Francisco 49ers Odds, Week 15, 2026 | RotoWire (https://www.rotowire.com/betting/nfl/game/chargers-vs-49ers-odds-2026-12-17-2978693)
 TARTALOM:
 Sleepers Guillotine Strategy Guide Expert Mock Drafts Who Should I Draft? Fantasy Football Draft Plans Fantasy Football Keeper Rankings Weekly Rankings FanDuel NFL DFS Picks Showdown NFL Picks Staff Picks Chargers vs 49ers Odds, Lines, Spreads & Totals 2026 49ers Chargers Thursday December 17, 2026 at 8:15 PM ET Loading Possible Bets... Player Props Loading Advanced NFL Stats... 49ers Injury Report Loading 49ers Injuries... Chargers Injury Report Loading Chargers Injuries 49ers Lineup QB Brock [...] Purdy RB Christian McCaffrey WR Mike Evans WR Deebo Samuel WR Keenan Allen TE George Kittle K Eddy Pineiro Inactives WR Brandin Cooks WR Jacob Cowing OT Enrique Cruz DE Khalid Kareem CB Ephesians Prysock QB Kurtis Rourke Chargers Lineup QB Justin Herbert RB Omarion Hampton WR Ladd McConkey WR Quentin Johnston WR KeAndre Lambert-Smith TE David Njoku K Cameron Dicker Inactives QB Jake Browning LB Bud Dupree OG Alex Harkey WR Tre' Harris LB Daiyan Henley RB Jaleel McLaughlin RB [...] #2 QB Mac Jones: Good to go Dec 11th Jones (ankle) doesn't have an injury designation for Sunday's game against the Rams, Matt Barrows of The Athletic reports. #8 WR De'Zhaun Stribling: Trending toward Week 16 return to practice Dec 10th San Francisco GM John Lynch said Thursday that Stribling (ankle) is expected to be designated for return from injured reserve in Week 16, David Lombardi of SFStandard.com reports.
+----------------------------------------
+FORRÁS: San Francisco 49ers vs Los Angeles Chargers Odds, Stats & Preview - Dec 17, 2026 (https://oddsindex.com/sports/nfl/game-previews/45274700-san-francisco-49ers-at-los-angeles-chargers)
+TARTALOM:
+Fri, Dec 18, 1:15 AM ET
+
+@
+
+SoFi Stadium
+
+Win probability lands with picks the day before kickoff; live market pricing follows once books post prices.
+
+Picks drop the day before kickoff
+
+The model runs after final injury reports.Until then the story below is the substance, and it updates daily.
+
+Loading events...
+
+The San Francisco 49ers (12-1) visit the Los Angeles Chargers (2-11) at SoFi Stadium. Los Angeles Chargers is 0-6 at home this season.
+
+Passing YardsSF
+
+Brock Purdy
+
+2,932YDS [...] 
+
+231/324, 27 TD, 5 INTQB
+
+Rushing YardsSF
+
+Christian McCaffrey
+
+718YDS
+
+155 CAR, 11 TDRB
+
+Receiving YardsSF
+
+George Kittle
+
+704YDS
+
+52 REC, 9 TDTE
+
+SacksSF
+
+Osa Odighizuwa
+
+5SACKS
+
+DT
+
+TacklesSF
+
+Fred Warner
+
+111TOT
+
+LB
+
+Passing YardsLAC
+
+Justin Herbert
+
+2,040YDS
+
+188/302, 8 TD, 13 INTQB
+
+Rushing YardsLAC
+
+Omarion Hampton
+
+712YDS
+
+176 CAR, 5 TDRB
+
+Receiving YardsLAC
+
+Ladd McConkey
+
+473YDS
+
+30 REC, 3 TDWR
+
+SacksLAC
+
+Khalil Mack
+
+3SACKS
+
+TacklesLAC
+
+Del'Shawn Phillips
+
+71TOT
+----------------------------------------
+FORRÁS: 49ers vs Chargers Projections: Score & Player Stats — Week 15 (https://statz.ai/nfl/games/1064/49ers-at-chargers/projections)
+TARTALOM:
+| San Francisco 49ers vs Los Angeles Chargers injury report |  |  |  |  |
+|---|---|---|---|---|
+| Dominick Puni | SF | G | Questionable | Knee |
+| Upton Stout | SF | CB | Questionable | Shoulder |
+| Garret Wallow | SF | LB | Questionable | Hamstring |
+| Siran Neal | SF | S | Questionable | Knee |
+| Luke Gifford | SF | LB | Questionable | Chest |
+| Deebo Samuel Sr. | SF | WR | Questionable | Shoulder |
+| Mike Evans | SF | WR | Questionable | Achilles | [...] 
+| Rodney Shelley | LAC | CB | Injured reserve | Ankle |
+| Isaac Guerendo | SF | RB | Reserve/PUP | Pectoral |
+| Christian Kirk | SF | WR | Injured reserve | Knee |
+| Branson Taylor | LAC | G | Injured reserve | Ankle |
+| Gracen Halton | SF | DT | Injured reserve | Quadricep |
+| Brett Toth | SF | C | Questionable | Concussion |
+| Alec Ingold | LAC | FB | Injured reserve | Shoulder | [...] 
+| Nick Martin | SF | LB | Injured reserve | Hamstring |
+| Trevor Penning | LAC | G | Injured reserve | Concussion |
+| Trey Lance | LAC | QB | Injured reserve | Groin |
+| Jake Tonges | SF | TE | Injured reserve | Knee |
+| Alfred Collins | SF | DT | Injured reserve | Knee |
+| Isaiah World | LAC | OT | Out |  |
+| Nick Zakelj | SF | OT | Injured reserve | Undisclosed |
 ----------------------------------------
 
 
