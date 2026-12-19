@@ -1,15 +1,12 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-19 20:30 UTC
-FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 12 (Összes hátralévő: 12)
+UTOLSÓ FRISSÍTÉS: 2026-12-19 22:00 UTC
+FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 11 (Összes hátralévő: 11)
 
 ==================================================
 MECCS: [NBA] Charlotte Hornets vs Portland Trail Blazers (UTC: 2026-12-19T23:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Charlotte Hornets: Brandon Miller (Day-To-Day - Head)
 - [ESPN Injury] Charlotte Hornets: Kon Knueppel (Out - Hamstring)
-- [ESPN Injury] Portland Trail Blazers: Yang Hansen (Out - Ankle)
-- [ESPN Injury] Portland Trail Blazers: Jrue Holiday (Out - Shoulder)
 - [ESPN Injury] Portland Trail Blazers: Damian Lillard (Out - Calf)
 - [ESPN Injury] Portland Trail Blazers: Vit Krejci (Out - Ankle)
 - [ESPN Injury] Portland Trail Blazers: Shaedon Sharpe (Out - Knee)
@@ -1547,7 +1544,11 @@ Washington is 11-12 overall and 3-5-0 on the road. The Capitals have gone 5-1-0 
 
 The matchup Saturday is the first meeting of the season between the two teams.
 
-TOP PERFORMERS: Holloway has nine goals and 13 assists for the Blues. Jimmy Snuggerud has six goals and three assists over the last 10 games. [...] INJURIES: Blues: Torey Krug: out for season (ankle), Jimmy Snuggerud: out (upper body), Tyler Tucker: out (knee), Dillon Dube: out (neck), Brandon Carlo: out (lower body).
+TOP PERFORMERS: Holloway has nine goals and 13 assists for the Blues. Jimmy Snuggerud has six goals and three assists over the last 10 games. [...] Alex Tuch has 15 goals and five assists for the Capitals. Ryan Leonard has scored six goals and added six assists over the past 10 games.
+
+LAST 10 GAMES: Blues: 7-2-1, averaging 3.8 goals, 6.5 assists, 3.4 penalties and 8.2 penalty minutes while giving up 3.1 goals per game.
+
+Capitals: 3-7-0, averaging 3.7 goals, six assists, 3.7 penalties and nine penalty minutes while giving up 4.2 goals per game. [...] INJURIES: Blues: Torey Krug: out for season (ankle), Jimmy Snuggerud: out (upper body), Tyler Tucker: out (knee), Dillon Dube: out (neck), Brandon Carlo: out (lower body).
 
 Capitals: Rasmus Sandin: out (knee), Jordan Kyrou: out (upper body).
 
@@ -1571,22 +1572,22 @@ Torey Krug – Ankle (Out For Season) – The Blues placed Krug on season-ending
 Robert Thomas – Lower Body (Day To Day) – Thomas is Questionable for Thursday’s (Dec. 17) game versus the Bruins.  
 Tyler Tucker – Knee (Out) – The Blues said on Thursday (Dec. 10) that Tucker was sent to the minors for conditioning purposes.
 ----------------------------------------
-FORRÁS: Capitals Start Clay Stevenson Against Blues in St. Louis (https://demokratis.co.id/en/capitals-stevenson-start-blues)
+FORRÁS: Blues vs Capitals LIVE, Score Updates, Stats and NHL Play-by-Play - VAVEL USA (https://www.vavel.com/en-us/nhl/2026/12/19/1284503-blues-vs-capitals-live-score-updates-stats-and-nhl-play-by-play.html)
 TARTALOM:
-# Capitals Start Clay Stevenson Against Blues in St. Louis
-Capitals Start Clay Stevenson Against Blues in St. Louis
+# Key positional matchups across the ice at Capital One Arena
+Every line brings speed, size, and heavy shots from the circles.
 
-Washington Capitals will turn to goaltender Clay Stevenson for his first start of the 2026-27 season when they visit the St. Louis Blues at Enterprise Center on November 28. The matchup gives Washington a new option in goal while the Blues aim to extend their strong run of results and maintain their position among the league's improving teams. [...] Washington, meanwhile, carries an 11-12-0 record after losing six of its previous seven games. The Capitals suffered a 3-2 defeat against the Florida Panthers on Friday despite holding a 2-1 advantage with five minutes remaining in regulation.
+ADVERTISEMENT
 
-Head coach Spencer Carbery confirmed Stevenson's selection as an opportunity for the goaltender, who recently returned to Washington's organization after being reclaimed from the Winnipeg Jets. [...] McMichael has recorded 11 points, including three goals and eight assists, in 23 games for St. Louis. Kyrou registered 13 points in his first 14 games with Washington before going without a point in his last seven appearances. The teams are scheduled to meet again in Washington on December 19.
+## Who is out or listed on the injury report for Blues vs Capitals?
 
-Follow demokratis.co.id
+According to the official injury report, the Washington Capitals are without #22 Boone Jenner (Out) and #6 Jakob Chychrun (Injured Reserve), while the St. Louis Blues list #89 Pavel Buchnevich (Day-To-Day) alongside #65 Dillon Dube (Injured Reserve), Tyler Tucker (Injured Reserve), and Torey Krug (Injured Reserve). [...] Those absences pull regular minutes out of both lineups: Washington turns to #25 Jordan Kyrou, #9 Ryan Leonard, #42 Martin Fehervary, and #27 Timothy Liljegren to absorb extra shifts, while St. Louis counts on #77 Connor McMichael, #29 Jonatan Berggren, #17 Cam Fowler, and #6 Philip Broberg to steady the rotation.
 
-Add to preferred sources on Google
+Buchnevich's Day-To-Day status remains the main pregame watch item for St. Louis. [...] We will confirm his availability right here on VAVEL once warm-skate notes and official scratches arrive.
 
-Daisy Floren Daisy Floren
+## How do the Blues and Capitals compare in the standings and season series?
 
-Emily ThompsonAuthor
+Both clubs enter tonight's matchup at Capital One Arena with identical 18-win totals: the Washington Capitals sit at 18-14-0 (9-8-0 at home), while the St. Louis Blues hold an 18-14-4 record (6-8-2 on the road), and Washington leads the 2026 season series 1-0 after beating St. Louis 4-1 on November 29, 2026.
 ----------------------------------------
 
 
@@ -1738,9 +1739,6 @@ Strip out the bookmaker's cut and the market splits this game roughly 51% to 49%
 ----------------------------------------
 FORRÁS: Kings vs. Blue Jackets Time, TV & Live Stream – 12/19/2026 | San Diego Sports 760 (https://1360sports.iheart.com/content/2026-12-19-kings-vs-blue-jackets-time-tv-live-stream-12192026)
 TARTALOM:
-NHL action on Saturday features a matchup in Columbus, Ohio between the Columbus Blue Jackets (15-17-1) and Los Angeles Kings (14-16-2) at Nationwide Arena, starting at 7 p.m. ET on ESPN+. The Blue Jackets rank 14th in the Eastern Conference with 31 points and the Kings are 14th in the Western Conference with 30 points.
-
-Sign up for ESPN+ today to watch 1,000+ out-of-market NHL games, ESPN+ Hockey Night & more. [...] 
 # Kings vs. Blue Jackets Top Players
 - One of Columbus' top offensive options this season is Zachary Kenneth Werenski, who has recorded 30 points in 33 games.
 - Having scored 10 goals and adding 19 assists, Kent Johnson is a top contributor for Columbus through 33 games.
@@ -1757,19 +1755,36 @@ None
 
 Sign up for ESPN+ to watch the Blue Jackets take on Kings.
 ----------------------------------------
-FORRÁS: Kings vs. Blue Jackets (Dec 19, 2026) Pregame - ESPN (https://www.espn.com/nhl/preview?gameId=401892966)
+FORRÁS: Kings take on the Blue Jackets following overtime win - ABC7 Los Angeles (https://abc7.com/post/kings-take-blue-jackets-following-overtime-win/20174419)
 TARTALOM:
-LALACBJCBJ
-
-## Los Angeles Kings @ Columbus Blue Jackets
-
-# Kings take on the Blue Jackets following overtime win
-
 Los Angeles Kings (14-16-2, in the Pacific Division) vs. Columbus Blue Jackets (15-17-1, in the Metropolitan Division)
 
 Columbus, Ohio; Saturday, 7 p.m. EST
 
-BOTTOM LINE: The Columbus Blue Jackets host the Los Angeles Kings after the Kings beat the Pittsburgh Penguins 3-2 in overtime. [...] Kings: 6-4-0, averaging 3.3 goals, 5.7 assists, 4.7 penalties and 14.1 penalty minutes while giving up three goals per game.
+BOTTOM LINE: The Columbus Blue Jackets host the Los Angeles Kings after the Kings beat the Pittsburgh Penguins 3-2 in overtime.
+
+Columbus has a 7-9-1 record in home games and a 15-17-1 record overall. The Blue Jackets have a -21 scoring differential, with 84 total goals scored and 105 allowed. [...] Los Angeles has gone 7-6-2 on the road and 14-16-2 overall. The Kings serve 11.8 penalty minutes per game to rank seventh in the league.
+
+Saturday's game is the first time these teams meet this season.
+
+TOP PERFORMERS: Kent Johnson has 10 goals and 19 assists for the Blue Jackets. Luca Del Bel Belluz has five goals and two assists over the past 10 games.
+
+Artemi Panarin has 13 goals and 21 assists for the Kings. Alex Laferriere has scored six goals with seven assists over the past 10 games. [...] LAST 10 GAMES: Blue Jackets: 6-4-0, averaging 2.8 goals, 4.3 assists, three penalties and 7.2 penalty minutes while giving up 3.1 goals per game.
+
+Kings: 6-4-0, averaging 3.3 goals, 5.7 assists, 4.7 penalties and 14.1 penalty minutes while giving up three goals per game.
+
+INJURIES: Blue Jackets: Mathieu Olivier: out (upper body).
+
+Kings: None listed.
+
+\------
+
+The Associated Press created this story using technology provided by Data Skrive and data from Sportradar.
+----------------------------------------
+FORRÁS: Kings vs. Blue Jackets (Dec 19, 2026) Pregame - ESPN (https://www.espn.com/nhl/preview?gameId=401892966)
+TARTALOM:
+# Kings take on the Blue Jackets following overtime win
+Kings: 6-4-0, averaging 3.3 goals, 5.7 assists, 4.7 penalties and 14.1 penalty minutes while giving up three goals per game.
 
 INJURIES: Blue Jackets: Mathieu Olivier: out (upper body).
 
@@ -1809,11 +1824,6 @@ Who Are the Leading NHL Goalies Right Now?
 Currently, the leading NHL goalies include Andrei Vasilevskiy, Connor Hellebuyck, Igor Shesterkin, Jake Oettinger, and Juuse Saros. They are recognized for their exceptional skills and consistent performance.
 
 What Stats Define a Top NHL Goalie? [...] An NHL starting goalie is the key player in defending against scoring attempts. Their responsibilities include stopping shots, maintaining situational awareness, directing defenders, and managing penalties and game time effectively.
-----------------------------------------
-FORRÁS: Columbus Blue Jackets game vs Los Angeles Kings postponed (https://www.dispatch.com/story/sports/nhl/columbus-blue-jackets/2026/01/26/columbus-blue-jackets-game-vs-los-angeles-kings-postponed/88363078007)
-TARTALOM:
-# Columbus Blue Jackets game vs Los Angeles Kings postponed
-The Blue Jackets, who've won their past two games and five out of six since Rick Bowness took over as head coach, held a morning skate at Nationwide Arena prior to the decision not to play. Bowness said that goalie Elvis Merzlikins was slated to start against the Kings and injured defenseman Denton Mateychuk (upper body) was expected to rejoin the lineup.
 ----------------------------------------
 
 
@@ -1889,27 +1899,6 @@ Ivan Demidov is out with an undisclosed injury and missed the December 14 win. H
 Kaprizov is on injured reserve with a lower-body injury and missed the games against Winnipeg and Toronto. General manager Bill Guerin said on December 12 that he would miss seven to 14 days. Forward Yakov Trenin is on injured reserve and expected to miss 10 to 12 weeks after surgery.
 
 Wallstedt started the December 15 win over Toronto and the November 10 meeting, but no starter has been named for December 19.
-----------------------------------------
-FORRÁS: Wild bring win streak into matchup with the Canadiens - ABC News (https://abcnews.com/Sports/wireStory/wild-bring-win-streak-matchup-canadiens-139057111)
-TARTALOM:
-# Wild bring win streak into matchup with the Canadiens
-Minnesota has a 24-7-6 record overall and a 9-2-3 record on its home ice. The Wild are sixth in the league with 129 total goals (averaging 3.5 per game).
-
-Montreal is 10-4-2 in road games and 17-12-7 overall. The Canadiens have a 7-5-6 record in one-goal games.
-
-Saturday's game is the second time these teams match up this season. The Wild won the last meeting 2-1 in overtime. [...] TOP PERFORMERS: Matthew Boldy has scored 17 goals with 24 assists for the Wild. Quinn Hughes has one goal and eight assists over the past 10 games.
-
-Nicholas Suzuki has 13 goals and 20 assists for the Canadiens. Oliver Kapanen has scored five goals and added two assists over the past 10 games. [...] 
-## This soup was discontinued, Campbell's suggests alternatives for holiday recipes
-LAST 10 GAMES: Wild: 6-3-1, averaging 3.1 goals, 5.4 assists, 2.1 penalties and 4.2 penalty minutes while giving up three goals per game.
-
-Canadiens: 3-4-3, averaging 2.6 goals, 4.4 assists, 4.1 penalties and 9.6 penalty minutes while giving up 2.7 goals per game.
-
-INJURIES: Wild: Kirill Kaprizov: out (lower body), Yakov Trenin: out (lower body).
-
-Canadiens: Kaiden Guhle: out (upper body), Ivan Demidov: out (undisclosed), Chris Kreider: out (leg).
-
-\_\__
 ----------------------------------------
 FORRÁS: Minnesota Wild vs Montréal Canadiens Prediction & Odds (https://www.sportbotai.com/news/minnesota-wild-vs-montreal-canadiens-prediction-2026)
 TARTALOM:
@@ -2029,33 +2018,30 @@ FORRÁS: Montreal Canadiens at Minnesota Wild - NHL Game Summary - Dec 19, 2026 
 TARTALOM:
 Minnesota Wild MIN 22-7-6 , 1st in Central, 2nd in Western 22-7-6 Summary Stats News Odds Advertisement Game Info Grand Casino Arena St. Paul , Minnesota Coverage ESP+, MWHN, RSNE, TVA Standings Canadiens 4th in Eastern Atlantic Wild 1st in Western Central View All Game Odds Highlights & Analysis Injuries Canadiens Wild Montreal Canadiens Kaiden Guhle D Day-to-Day Dec 11 Upper body injury Ivan Demidov RW Injured-Reserve Dec 06 Undisclosed injury Zack Bolduc RW Injured-Reserve Nov 30 Undisclosed [...] G Day-to-Day Oct 07 Undisclosed injury Ivan Demidov RW Day-to-Day Oct 06 Lower-body injury Oliver Kapanen C Injured-Reserve Sep 28 lower body Kaiden Guhle D Injured-Reserve Sep 14 Offseason surgery View Canadiens Full Injuries Minnesota Wild Kirill Kaprizov LW Day-to-Day Dec 12 Lower-body injury Nick Foligno LW Injured-Reserve Dec 11 Personal reasons Yakov Trenin C Day-to-Day Dec 05 Lower body injury Danila Yurov RW Day-to-Day Nov 29 Upper-body injury Quinn Hughes D Day-to-Day Nov 23 Upper-body [...] injury Olli Maatta D Day-to-Day Nov 16 Upper body injury Jared Spurgeon D Day-to-Day Oct 28 Undisclosed injury - left game Jared Spurgeon D Injured-Reserve Oct 13 Upper body Nick Foligno LW Day-to-Day Oct 09 upper body injury Marcus Foligno LW Injured-Reserve Oct 06 Upper body injury-left game Filip Gustavsson G Day-to-Day Sep 28 Hip Brock Faber D Day-to-Day Sep 27 Upper Body View Wild Full Injuries View Full Injuries Advertisement Schedules Canadiens Wild Montreal Canadiens @
 ----------------------------------------
-FORRÁS: (2-2-26) Wild Vs Canadiens: Line Combinations (https://thehockeynews.com/nhl/minnesota-wild/latest-news/2-2-26-wild-vs-canadiens-line-combinations)
+FORRÁS: Canadiens vs Wild LIVE, Score Updates, Stats and NHL Play-by-Play - VAVEL USA (https://www.vavel.com/en-us/nhl/2026/12/19/1284504-canadiens-vs-wild-live-score-updates-stats-and-nhl-play-by-play.html)
 TARTALOM:
-# Wild Projected Lines
-## Related stories
-Injured: Jonas Brodin (lower-body), Marcus Foligno (sick), Jepser Wallstedt (sick).
+# Key positional matchups at Grand Casino Arena tonight
+ADVERTISEMENT
 
-# Canadiens Projected Lines
+## Who is out or listed on the injury report for Canadiens vs Wild?
 
-Cole Caufield - Nick Suzuki - Kirby Dach
+Five players are officially ruled out on the injury report ahead of puck drop: Kirill Kaprizov (#97, LW) and Yakov Trenin (#13, C) are on Injured Reserve for the Minnesota Wild, while Ivan Demidov (#93, RW, Out), Kaiden Guhle (#21, D, Injured Reserve), and Chris Kreider (#22, LW, Injured Reserve) are unavailable for the Montreal Canadiens. [...] Louis adjusts without Guhle on the left side of defense and without Kreider and Demidov on the wings, opening ice time for Alexandre Texier (#85), Zack Bolduc (#76), Oliver Kapanen (#91), and Adam Engstrom (#42).
 
-Juraj Slafkovsky - Oliver Kapanen - Ivan Demidov
+Depth across all four lines matters even more with both rosters missing top-six talent. [...] 
+# Minnesota Wild home dominance and recent December surge
+The Wild answered with a 3-1 win over the Winnipeg Jets on December 12, followed by a 3-2 overtime decision against the Toronto Maple Leafs on December 16 and another 3-2 triumph over the Anaheim Ducks on December 19. Even with Kirill Kaprizov (#97) sidelined on Injured Reserve, Minnesota kept finding scoring through Matt Boldy (#12), Joel Eriksson Ek (#14), and Ryan Hartman (#38) while tightening up defensively around Brock Faber (#7) and Jonas Brodin (#25).
+----------------------------------------
+FORRÁS: Injury Report | Minnesota Wild (https://www.nhl.com/wild/team/injury-report)
+TARTALOM:
+Stay up to date on the Minnesota Wild's latest injuries, player statuses and return timelines throughout the 2026-27 season.
 
-Joe Veleno - Jake Evans - Zachary Bolduc
+View Additional Injury Updates [...] 
 
-Josh Anderson - Phillip Danault - Brendan Gallagher
-
-Defense:
-
-Mike Matheson - Kaiden Guhle
-
-Lane Hutson - Noah Dobson
-
-Arber Xhekaj - Alexandre Carrier
-
-Starting Goaltender: Jakub Dobes
-
-Scratched: Sammy Blais, Jayden Struble.
+# 2026-27 Injury Report
+| PLAYER | INJURY | DATE OF INJURY | GAMES MISSED | RETURN |
+|---|---|---|---|---|
+| F Yakov Trenin | Lower Body | 12/05/26 | 4 | Injured Reserve |
+| Kirill Kaprizov | Lower Body | 12/12/26 | 2 | Injured Reserve |
 ----------------------------------------
 
 
@@ -2160,40 +2146,6 @@ Myers is day to day with a lower-body injury, and coach Glen Gulutzan said he co
 ### Who is starting in goal for the Stars vs Jets game?
 
 Neither team has named a starter for Sunday. Oettinger started for Dallas and Skinner for Winnipeg on Tuesday.
-----------------------------------------
-FORRÁS: Winnipeg Jets vs Dallas Stars Prediction & Odds (https://www.sportbotai.com/news/winnipeg-jets-vs-dallas-stars-prediction-2026)
-TARTALOM:
-# Winnipeg Jets vs Dallas Stars Prediction & Preview (Dec 19, 2026)
-## Points leaders and goalies
-Stars
-- Jason Robertson18 G, 24 A in 33 GP
-- Mikko Rantanen17 G, 25 A in 33 GP
-- Wyatt Johnston13 G, 21 A in 31 GP
-- GoalieJake Oettinger18-6-1, 2.13 GAA, .908 SV% in 26 GP
-- GoalieCasey DeSmith2-5-1, 3.18 GAA, .871 SV% in 9 GP
-Jets
-- Kyle Connor25 G, 19 A in 36 GP
-- Mark Scheifele13 G, 28 A in 36 GP
-- Cole Perfetti11 G, 16 A in 36 GP
-- GoalieStuart Skinner10-7-5, 3.12 GAA, .891 SV% in 23 GP
-- GoalieNico Daws6-4-0, 2.51 GAA, .916 SV% in 11 GP [...] 
-
-## Injury report
-Stars
-- Radek FaksaInjured Reserve · listed Dec 7
-- Matt DucheneInjured Reserve · listed Dec 7
-- Lian BichselInjured Reserve · listed Dec 7
-- Tyler MyersDay-To-Day · listed Dec 18
-Jets
-- Dylan DeMeloInjured Reserve · listed Dec 10
-- Nick BjugstadInjured Reserve · listed Oct 23 [...] 
-## Questions
-### Who is favoured, the Jets or the Stars?
-The market makes the Dallas Stars the favourite at -143, a 56.6% chance once the bookmaker margin is removed; the Winnipeg Jets are +121 (43.4%).
-
-### Who is injured for this game?
-
-Stars: Radek Faksa (Injured Reserve), Matt Duchene (Injured Reserve), Lian Bichsel (Injured Reserve), Tyler Myers (Day-To-Day). Jets: Dylan DeMelo (Injured Reserve), Nick Bjugstad (Injured Reserve). Source: ESPN injury report.
 ----------------------------------------
 FORRÁS: Winnipeg Jets vs. Dallas Stars - December 19, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/dallas-stars-vs-winnipeg-jets-2026-12-20-2-00)
 TARTALOM:
@@ -2338,6 +2290,25 @@ Game day: all games on Dec 20.
 
 How the game changed, told through the numbers.
 ----------------------------------------
+FORRÁS: Stars vs Jets LIVE, Score Updates, Stats and NHL Play-by-Play - VAVEL USA (https://www.vavel.com/en-us/nhl/2026/12/19/1284505-stars-vs-jets-live-score-updates-stats-and-nhl-play-by-play.html)
+TARTALOM:
+# Key positional matchups on the ice at Canada Life Centre
+ADVERTISEMENT
+
+## Who is out or listed on the injury report for Stars vs Jets?
+
+Dallas lists four players on the official injury report, #6 Lian Bichsel, #12 Radek Faksa, and #95 Matt Duchene on Injured Reserve plus defenseman Tyler Myers as Day-To-Day, while Winnipeg has defenseman #2 Dylan DeMelo and center #72 Nick Bjugstad on Injured Reserve.
+
+Those absences test the blue-line and center depth on both benches ahead of puck drop. [...] Across the hall, Scott Arniel navigates the loss of DeMelo on the right side of his defense and Bjugstad at center, opening roster spots for #38 Mario Ferraro, #77 Tyrel Bauer, #36 Morgan Barron, and #61 Viggo Bjorck.
+
+Official pregame scratches and starting combinations will be confirmed by both clubs right before the 7:00 PM EST puck drop. [...] 
+# Welcome to VAVEL live coverage of Stars vs Jets
+Right here on VAVEL we have pregame notes, roster updates, and full play-by-play once the opening faceoff is won. Winnipeg enters at 17-14-5 behind #81 Kyle Connor and #55 Mark Scheifele, while Dallas arrives at 20-11-2 led by #21 Jason Robertson, #96 Mikko Rantanen, and goaltender Jake Oettinger; with the season series tied 1-1 after two wild meetings earlier this fall, stay with us on VAVEL as we count down to official lineups.
+
+ADVERTISEMENT
+
+VAVEL Logo
+----------------------------------------
 FORRÁS: Dallas Stars Stats, Lines, Schedule & Depth Chart 2026-27 | Edgehalla (https://www.edgehalla.com/nhl/teams/dallas-stars)
 TARTALOM:
 # Dallas Stars
@@ -2385,8 +2356,8 @@ MECCS: [NHL] Vancouver Canucks vs San Jose Sharks (UTC: 2026-12-20T03:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Vancouver Canucks: Elias Pettersson (Out - Upper Body)
 - [ESPN Injury] Vancouver Canucks: Jake DeBrusk (Injured Reserve - Upper Body)
+- [ESPN Injury] Vancouver Canucks: Elias Pettersson (Out - Upper Body)
 - [ESPN Injury] Vancouver Canucks: Zeev Buium (Injured Reserve - Lower Body)
 - [ESPN Injury] Vancouver Canucks: Filip Chytil (Injured Reserve - Upper Body)
 - [ESPN Injury] Vancouver Canucks: Guillaume Brisebois (Injured Reserve - Undisclosed)
@@ -2578,385 +2549,6 @@ SJ logo
 
 
 ==================================================
-MECCS: [NFL] Philadelphia Eagles vs Seattle Seahawks (UTC: 2026-12-19T22:00Z)
-==================================================
-
---- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Philadelphia Eagles: Kelee Ringo (Out - Hamstring)
-- [ESPN Injury] Philadelphia Eagles: Riq Woolen (Out - Quadriceps)
-- [ESPN Injury] Philadelphia Eagles: Darius Cooper (Out - Knee)
-- [ESPN Injury] Philadelphia Eagles: Mac McWilliams (Questionable - Ankle)
-- [ESPN Injury] Philadelphia Eagles: Dallas Goedert (Out - Shoulder)
-- [ESPN Injury] Seattle Seahawks: Nehemiah Pritchett (Out - Hamstring)
-- [ESPN Injury] Seattle Seahawks: Jarran Reed (Questionable - Toe)
-- [ESPN Injury] Seattle Seahawks: DeMarcus Lawrence (Out - Shoulder)
-- [ESPN Injury] Seattle Seahawks: Ty Okada (Out - Knee)
-- [ESPN Injury] Seattle Seahawks: Zach Charbonnet (Questionable - Knee)
-
-[ESPN PREVIEW]:
-PHILADELPHIA -- — The NFL has improbably turned its regular-season schedule release each spring into one of the most anticipated days of the sports calendar.
-
-
-              The rivalries! The holiday games! Monday Night Football!
-
-
-              Yes, a game like the one scheduled for Saturday in Philadelphia hovered near the top of the so-called most anticipated games of the season.
-
-
-              Eagles. Seahawks. A December showdown between the last two Super Bowl champions.
-
-
-              What's not to like?
-
-
-              Well, this matchup is another reason to ignore the phony hype and to show patience and wait until the week or so before the actual game to try to muster any excitement for what's on the schedule.
-
-
-              Because this one has all the electricity of a dead socket.
-
-
-              The Eagles' season has long been over; the only matters of concern down the stretch are draft position and the fate of coach Nick Sirianni. The Eagles (4-9) are coming off their <a href="https://apnews.com/article/eagles-colts-shutout-sirianni-7d85cdac77be84fb309a7bcd3be3fc26">first shutout loss since 2017</a> and will be mathematically eliminated from the playoffs with a loss.
-
-
-              Sirianni is on the hot seat, as is beleaguered offensive coordinator <a href="http://www.espn.com/nfl/player/_/id/2517017/sean-mannion">Sean Mannion</a>. Vic Fangio, the veteran defensive coordinator who has contemplated retirement, also isn't expected back next season. Sirianni said he's tried to keep the focus over the final weeks on winning a game, more than his concerns about his job.
-
-
-              “There’s not a lot of discussions about anything else,” Sirianni said. “I’d be happy to talk about that with any guy that ends up coming talking to me about it. Am I actively pursuing it? To be honest with you, no.”
-
-
-              And while the Eagles are playing out the string, Seattle is playing for something considerably more meaningful. The Seahawks (8-5) aren't quite locked in for a playoff spot and another run at a Super Bowl.
-
-
-              With four regular-season games remaining and the Seahawks in a tight race for the final NFC wild-card spot, losing as a double-digit road favorite might be a death knell in their run toward the postseason.
-
-
-              Possible? Sure.
-
-
-              But take a look at what Seattle accomplished last week in a <a href="https://apnews.com/article/giants-seahawks-score-badaed8e1f81b95cd91539382b22f80d"
-
-
-FORRÁS: Seattle Seahawks at Philadelphia Eagles - December 19th, 2026 - Lincoln Financial Field | Pro-Football-Reference.com (https://www.pro-football-reference.com/boxscores/202612190phi.htm)
-TARTALOM:
-# Seattle Seahawks at Philadelphia Eagles - December 19th, 2026 - Lincoln Financial Field
-## Team Ranks
-| Philadelphia Eagles Week 15 Injury Report Table |  |  |  |  |
-|---|---|---|---|---|
-| Player | Pos | Practice Status | Status | Details |
-| Jihaad Campbell | LB | Limited |  | Knee |
-| Jalen Carter | DL | Limited |  | Neck |
-| Michael Carter II | S | Full |  | Abdomen |
-| Darius Cooper | WR | DNP |  | Knee |
-| Jake Elliott | K | Full |  | Abdomen |
-| Marcus Epps | S | Full |  | Foot |
-| Dallas Goedert | TE | Limited |  | Shoulder |
-| Jonathan Jones | DB | Limited |  | Ankle | [...] 
-| Drew Kendall | C | DNP |  | Knee |
-| Smael Mondon | LB | Full |  | Ankle |
-| Kenny Moore | CB | Full |  | Foot |
-| Moro Ojomo | DE | Full |  | Elbow |
-| Kelee Ringo | DB | DNP |  | Hamstring |
-| DeVonta Smith | WR | Full |  | Glute |
-| Jeremiah Trotter Jr. | LB | Limited |  | Concussion |
-| Riq Woolen | CB | DNP |  | Quad |
-| Byron Young | DL | Full |  | Knee | [...] 
-| Seattle Seahawks Week 15 Injury Report Table |  |  |  |  |
-|---|---|---|---|---|
-| Quenton Nelson | OG | DNP |  | Knee |
-| Patrick O'Connell | LB | Full |  | Toe |
-| Ty Okada | SS | DNP |  | Knee |
-| Nehemiah Pritchett | CB | DNP |  | Hamstring |
-| Jarran Reed | DT | Full |  | Toe |
-| Rashid Shaheed | WR | Full |  | Ankle |
-| Jaxon Smith-Njigba | WR | Full |  | Rest |
-----------------------------------------
-FORRÁS: Philadelphia Eagles | Official Site of the Philadelphia Eagles (https://www.philadelphiaeagles.com)
-TARTALOM:
-# Philadelphia Eagles / Official Site of the Philadelphia Eagles
-## FEATURED CONTENT
-### Microsoft Legend of the Week: Big Play Slay
-news
-
-### Seahawks vs. Eagles Injury Report
-
-Dec 17, 2026
-
-Tight end Dallas Goedert won't make his return Saturday against the Seahawks.
-
-news
-
-### How to watch, stream, and listen | Seahawks vs. Eagles
-
-Dec 15, 2026
-
-See how to watch and listen to the Eagles' Week 15 matchup against the Seattle Seahawks on Saturday, December 19th at 5:00 PM EST.
-
-## PRESS CONFERENCES
-
-video
-
-### Eagles Players Press Conferences: December 17, 2026
-
-Dec 17, 2026 [...] 
-### Nick Sirianni Press Conference: December 17, 2026
-Head Coach Nick Sirianni discusses the Seahawks' defense and offense, WR Jaxon Smith-Njigba, the Eagles' tight end usage, TE Zach Ertz, and more.
-
-video
-
-### Sean Mannion Press Conference: December 16, 2026
-
-Dec 16, 2026
-
-Offensive Coordinator Sean Mannion discusses what went wrong against the Colts in the 27-0 loss on Sunday, getting the ball to WR DeVonta Smith, T Jordan Mailata, Head Coach Nick Sirianni, and more.
-
-video
-
-### Eagles Players Press Conferences: December 15, 2026
-
-Dec 15, 2026 [...] T Jordan Mailata discusses moving on from a shutout loss, young players stepping up, the Seahawks' defense, and more. Also hear from OLB Keyshawn James-Newby (2:44) and TE Eli Stowers (3:34).
-
-Footage used courtesy of NBC Sports Philadelphia/NBC10
-
-## HIGHLIGHTS
-
-video
-
-### Highlight: Saquon Barkley finds a crease in Colts' defense for a 21-yard gain
-
-Dec 13, 2026
-
-Eagles running back Saquon Barkley takes a toss for a 21-yard carry to the left side in the second quarter.
-
-video
-----------------------------------------
-FORRÁS: Eagles Players Press Conferences: December 15, 2026 (https://www.philadelphiaeagles.com/video/eagles-players-press-conferences-december-15-2026)
-TARTALOM:
-# Eagles Players Press Conferences: December 15, 2026
-## Eagles Players Press Conferences: December 17, 2026
-CB Quinyon Mitchell discusses facing Seahawks receiver Jaxon Smith-Njigba, the best receivers he has played against. Also hear from TE Zach Ertz (3:46) on his role in the offense, potentially breaking Harold Carmichael's receptions record with the Eagles, what he sees from TE Eli Stowers, and more.
-
-NOW PLAYING  
-\
-video
-
-### Nick Sirianni Press Conference: December 17, 2026
-
-Dec 17, 2026 [...] Head Coach Nick Sirianni discusses the Seahawks' defense and offense, WR Jaxon Smith-Njigba, the Eagles' tight end usage, TE Zach Ertz, and more.
-
-NOW PLAYING  
-\
-video
-
-### Sean Mannion Press Conference: December 16, 2026
-
-Dec 16, 2026
-
-Offensive Coordinator Sean Mannion discusses what went wrong against the Colts in the 27-0 loss on Sunday, getting the ball to WR DeVonta Smith, T Jordan Mailata, Head Coach Nick Sirianni, and more.
-
-NOW PLAYING  
-\
-video [...] 
-
-## Joe Milton Press Conference: December 15, 2026
-Dec 15, 2026
-
-QB Joe Milton discusses the Seahawks' defense, watching film from the loss to the Colts, talking to Tom Brady, learning NFL defenses, and more.
-
-NOW PLAYING  
-\
-video
-
-### Vic Fangio Press Conference: December 15, 2026
-
-Dec 15, 2026
-
-Defensive Coordinator Vic Fangio discusses losing OLB Jonathan Greenard and OLB Jalyx Hunt to Injured Reserve, OLB Mason Reiger, DB Cooper DeJean, evaluating the pass rush, his future, and more
-----------------------------------------
-FORRÁS: Eagles Players Press Conferences: December 17, 2026 (https://www.philadelphiaeagles.com/video/eagles-players-press-conferences-december-17-2026)
-TARTALOM:
-# Eagles Players Press Conferences: December 17, 2026
-Dec 17, 2026
-
-CB Quinyon Mitchell discusses facing Seahawks receiver Jaxon Smith-Njigba and the best receivers he has played against. Also hear from TE Zach Ertz (3:46) on his role in the offense, potentially breaking Harold Carmichael's receptions record with the Eagles, what he sees from TE Eli Stowers, and more.
-
-NOW PLAYING  
-\
-video
-
-### Nick Sirianni Press Conference: December 17, 2026
-
-Dec 17, 2026 [...] 
-## Eagles Players Press Conferences: December 15, 2026
-Dec 15, 2026
-
-T Jordan Mailata discusses moving on from a shutout loss, young players stepping up, the Seahawks' defense, and more. Also hear from OLB Keyshawn James-Newby (2:44) and TE Eli Stowers (3:34).
-
-Footage used courtesy of NBC Sports Philadelphia/NBC10
-
-NOW PLAYING  
-\
-video
-
-### Joe Milton Press Conference: December 15, 2026
-
-Dec 15, 2026 [...] QB Joe Milton discusses the Seahawks' defense, watching film from the loss to the Colts, talking to Tom Brady, learning NFL defenses, and more.
-
-NOW PLAYING  
-\
-video
-
-### Vic Fangio Press Conference: December 15, 2026
-
-Dec 15, 2026
-
-Defensive Coordinator Vic Fangio discusses losing OLB Jonathan Greenard and OLB Jalyx Hunt to Injured Reserve, OLB Mason Reiger, DB Cooper DeJean, evaluating the pass rush, his future, and more
-
-NOW PLAYING  
-\
-video
-----------------------------------------
-FORRÁS: Philadelphia Eagles Roster (https://www.philadelphiaeagles.com/team/players-roster)
-TARTALOM:
-# Philadelphia Eagles Roster
-## ROSTER
-### Seahawks vs. Eagles Injury Report
-| Active |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|
-| Player | \# | Pos | HT | WT | Age | Exp | College |
-| Saquon Barkley | 26 | RB | 6-0 | 233 | 29 | 9 | Penn State |
-| Markel Bell | 72 | T | 6-9 | 346 | 22 | R | Miami |
-| Tank Bigsby | 8 | RB | 5-11 | 215 | 24 | 4 | Auburn |
-| Grant Calcaterra | 81 | TE | 6-4 | 240 | 28 | 5 | SMU |
-| Chance Campbell | 59 | LB | 6-2 | 232 | 27 | 4 | Mississippi | [...] 
-| Cooper DeJean | 33 | DB | 6-0 | 198 | 23 | 3 | Iowa |
-| Landon Dickerson | 69 | G | 6-6 | 332 | 28 | 6 | Alabama |
-| Arnold Ebiketie | 17 | OLB | 6-3 | 256 | 27 | 5 | Penn State |
-| Jake Elliott | 4 | K | 5-9 | 167 | 31 | 10 | Memphis |
-| A.J. Epenesa | 57 | OLB | 6-6 | 280 | 28 | 7 | Iowa |
-| Marcus Epps | 29 | S | 6-0 | 198 | 30 | 8 | Wyoming |
-| Zach Ertz | 86 | TE | 6-5 | 250 | 36 | 14 | Stanford | [...] 
-| Smael Mondon Jr. | 42 | LB | 6-2 | 224 | 23 | 2 | Georgia |
-| Elijah Moore | 19 | WR | 5-10 | 178 | 26 | 6 | Mississippi |
-| Kenny Moore II | 23 | DB | 5-10 | 190 | 31 | 10 | Valdosta State |
-| Micah Morris | 76 | G | 6-5 | 334 | 23 | R | Georgia |
-| Andrew Mukuba | 24 | S | 5-11 | 186 | 24 | 2 | Texas |
-| Johnny Mundt | 83 | TE | 6-4 | 245 | 32 | 9 | Oregon |
-----------------------------------------
-FORRÁS: Philadelphia Eagles vs. Seattle Seahawks - December 19, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/seattle-seahawks-vs-philadelphia-eagles-2026-12-19-17-00)
-TARTALOM:
-# Philadelphia Eagles vs. Seattle Seahawks - December 19, 2026
-Seahawks logo Eagles logo
-
-Lincoln Financial Field
-
-Injuries logoM. Dickson-avatar
-
-M. Dickson
-
-Q. Nelson-avatar
-
-Q. Nelson
-
-J. Reed-avatar
-
-J. Reed
-
-A. Lucas-avatar
-
-A. Lucas
-
-N. Pritchett-avatar
-
-N. Pritchett
-
-Injuries logoK. Moore-avatar
-
-K. Moore
-
-T. Bigsby-avatar
-
-T. Bigsby
-
-D. Goedert-avatar
-
-D. Goedert
-
-J. Jones-avatar
-
-J. Jones
-
-J. Trotter-avatar
-
-J. Trotter
-
-K. Ringo-avatar
-
-K. Ringo
-
-R. Woolen-avatar
-
-R. Woolen
-----------------------------------------
-FORRÁS: Joe Milton Press Conference: December 15, 2026 (https://www.philadelphiaeagles.com/video/joe-milton-press-conference-december-15-2026-eagles)
-TARTALOM:
-# Joe Milton Press Conference: December 15, 2026
-QB Joe Milton discusses the Seahawks' defense, watching film from the loss to the Colts, talking to Tom Brady, learning NFL defenses, and more.
-
-NOW PLAYING  
-\
-video
-
-### Eagles Players Press Conferences: December 15, 2026
-
-Dec 15, 2026
-
-T Jordan Mailata discusses moving on from a shutout loss, young players stepping up, the Seahawks' defense, and more. Also hear from OLB Keyshawn James-Newby (2:44) and TE Eli Stowers (3:34).
-
-Footage used courtesy of NBC Sports Philadelphia/NBC10
-----------------------------------------
-FORRÁS: Nick Sirianni Press Conference: December 15, 2026 (https://www.philadelphiaeagles.com/video/nick-sirianni-press-conference-december-15-2026-eagles)
-TARTALOM:
-# Nick Sirianni Press Conference: December 15, 2026
-## Eagles Players Press Conferences: December 15, 2026
-T Jordan Mailata discusses moving on from a shutout loss, young players stepping up, the Seahawks' defense, and more. Also hear from OLB Keyshawn James-Newby (2:44) and TE Eli Stowers (3:34).
-
-Footage used courtesy of NBC Sports Philadelphia/NBC10
-
-NOW PLAYING  
-\
-video
-
-### Joe Milton Press Conference: December 15, 2026
-
-Dec 15, 2026
-
-QB Joe Milton discusses the Seahawks' defense, watching film from the loss to the Colts, talking to Tom Brady, learning NFL defenses, and more. [...] 
-## Eagles Players Press Conferences: December 6, 2026
-Footage used courtesy of NBC Sports Philadelphia/NBC10.
-
-NOW PLAYING  
-\
-video
-
-### Eagles Players Press Conferences: December 4, 2026
-
-Dec 04, 2026
-
-WR DeVonta Smith discusses his career game against the Cowboys on Thanksgiving, his chemistry with QB Joe Milton, playing through injury, and more. Also hear from RB Saquon Barkley.
-
-Footage used courtesy of NBC Sports Philadelphia/NBC10.
-
-NOW PLAYING  
-\
-video
-
-### Nick Sirianni Press Conference: December 4, 2026
-
-Dec 04, 2026
-----------------------------------------
-
-
-==================================================
 MECCS: [NFL] Buffalo Bills vs Chicago Bears (UTC: 2026-12-20T01:20Z)
 ==================================================
 
@@ -2966,10 +2558,10 @@ MECCS: [NFL] Buffalo Bills vs Chicago Bears (UTC: 2026-12-20T01:20Z)
 - [ESPN Injury] Buffalo Bills: Joshua Palmer (Injured Reserve - Hamstring)
 - [ESPN Injury] Buffalo Bills: Dee Alford (Injured Reserve - Forearm)
 - [ESPN Injury] Buffalo Bills: Ar'maj Reed-Adams (Injured Reserve - Back)
+- [ESPN Injury] Chicago Bears: Ozzy Trapilo (Injured Reserve - Foot)
+- [ESPN Injury] Chicago Bears: Hayden Large (Questionable - Abdomen)
 - [ESPN Injury] Chicago Bears: Coby Bryant (Injured Reserve - Knee)
 - [ESPN Injury] Chicago Bears: Cam Lewis (Out - Ankle)
-- [ESPN Injury] Chicago Bears: Ozzy Trapilo (Out - Foot)
-- [ESPN Injury] Chicago Bears: Hayden Large (Injured Reserve - Abdomen)
 - [ESPN Injury] Chicago Bears: Clark Phillips III (Out - Knee)
 
 [ESPN PREVIEW]:
