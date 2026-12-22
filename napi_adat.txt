@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-22 14:11 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-22 20:30 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 14 (Összes hátralévő: 14)
 
 ==================================================
@@ -6,7 +6,6 @@ MECCS: [NBA] Washington Wizards vs Toronto Raptors (UTC: 2026-12-23T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Washington Wizards: Will Riley (Day-To-Day - Toe)
 - [ESPN Injury] Washington Wizards: Tre Johnson (Day-To-Day - Knee)
 - [ESPN Injury] Washington Wizards: Tristan Vukcevic (Out - Hip)
 - [ESPN Injury] Washington Wizards: Justin Champagnie (Out - Foot)
@@ -55,25 +54,8 @@ MECCS: [NBA] Washington Wizards vs Toronto Raptors (UTC: 2026-12-23T00:00Z)
 
 FORRÁS: Toronto Raptors Depth Chart and Starting Lineup 2026-27 (https://statz.ai/nba/teams/toronto-raptors/depth-chart)
 TARTALOM:
-Toronto Raptors
-
 # Toronto Raptors depth chart and starting lineup 2026-27
-
-Updated Dec 19 at 5:50 PM ET.
-
-Toronto Raptors logo Atlantic · 4th
-
-+0.3Net pts
-
-19thOffense
-
-14thDefense
-
-29.00xTitle odds
-
-NextATue 7:00 PM ET
-
-WAS Wizards [...] 
+WAS Wizards
 
 The Toronto Raptors expected starting lineup at the Washington Wizards on Tuesday 22 December 2026 is Immanuel Quickley (G), Jakob Poeltl (C), RJ Barrett (F-G), Allen Graves (F) and Jamal Shead (G). First off the bench: Ja'Kobe Walter, Collin Murray-Boyles, Jamison Battle and Alijah Martin. Out: Trayce Jackson-Davis, Kawhi Leonard, Scottie Barnes and Jaden Bradley. The five comes from recent starts, minus anyone ruled out; minutes are projected for the game. [...] 
 ## Team Outlook
@@ -172,27 +154,22 @@ The Toronto Raptors vs Washington Wizards prediction points to the Raptors, pric
 ----------------------------------------
 FORRÁS: Washington Wizards vs. Toronto Raptors - December 22, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/toronto-raptors-vs-washington-wizards-2026-12-22-19-00)
 TARTALOM:
-Wizards vs. Toronto Raptors - December 22, 2026 TOR Dec 23 @ 05:30am on MNMT WAS Preview Standings Capital One Arena Washington, DC Injuries J. Poeltl C Oblique DTD K. Leonard SF Knee OUT S. Barnes PF Knee OUT T. Jackson-Davis C Ankle OUT Injuries T. Johnson SG Knee DTD J. Champagnie SF Foot OUT T. Vukcevic C Hip OUT J. Watkins SG Knee OFS Team Comparison TOR WAS 12-16 SEASON RECORD 10-19 12-16 RECORD vs. [...] Young 1.1 SPG C. Murray-Boyles 1.4 BPG BLOCKS A. Davis 1.5 BPG
+Wizards vs. Toronto Raptors - December 22, 2026 TOR Dec 23 @ 05:30am on MNMT WAS Preview Standings Capital One Arena Washington, DC Injuries J. Poeltl C Oblique DTD K. Leonard SF Knee OUT S. Barnes PF Knee OUT T. Jackson-Davis C Ankle OUT Injuries T. Johnson SG Knee DTD J. Champagnie SF Foot OUT T. Vukcevic C Hip OUT J. Watkins SG Knee OFS Team Comparison TOR WAS 12-16 SEASON RECORD 10-19 12-16 RECORD vs.
+----------------------------------------
+FORRÁS: Wizards Injury Report Today: Who Is Out vs Cavaliers (https://statz.ai/nba/teams/washington-wizards/injuries)
+TARTALOM:
+# Washington Wizards injury report and the Cavaliers injuries
+## Washington Wizards injury report
+Injury/Illness - Right Foot Surgery (2026-12-22, TOR@WAS). Prior reporting (2026-10-28): Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic. The forward underwent surgery Wednesday to address a fractured foot, and the Wizards hope Champagnie will be ready to return at some time around the All-Star break in February. The likes of Bilal Coulibaly, Tre Johnson and Bub Carrington will all be asked to help pick up the slack for the foreseeable future. [...] Expected back 25 Feb
+- Tre Johnson
+Injury/Illness - Right Knee Contusion / Bone Bruise (2026-12-22, TOR@WAS). Prior reporting (2026-12-21): Johnson (knee) is listed as questionable for Tuesday's game against the Raptors. Johnson sat our Sunday's loss to the Nets due to a right knee contusion, and he's now iffy for Tuesday's home tilt. If he's unable to play, his next chance to do so will come Wednesday against the Cavaliers.
+- Will Riley [...] 
+Injury/Illness - Right Toe Soreness (2026-12-22, TOR@WAS). Prior reporting (2026-12-21): Riley (toe) is listed as questionable for Tuesday's game against the Raptors. Riley is dealing with toe soreness and could miss his first game due to injury this season. If the second-year forward is unable to play, Khris Middleton and Bilal Coulibaly would be candidates for increased playing time.
 ----------------------------------------
 FORRÁS: Wizards vs Raptors Prediction, Picks & Odds (Dec 22) (https://wiseguyteam.com/nba/wizards-vs-raptors-prediction)
 TARTALOM:
 # Who Is Out for the Raptors and Wizards?
 Toronto lists four names on its ESPN report from December 15. Kawhi Leonard and Trayce Jackson-Davis are not playing. Collin Murray-Boyles and RJ Barrett are day-to-day, meaning their status is uncertain. Washington lists three names, all out: Tristan Vukcevic, Justin Champagnie and Jamir Watkins. Final designations come on game day, Tuesday, December 22, before tip-off.
-----------------------------------------
-FORRÁS: Wizards vs Raptors Preview: Washington faces Toronto in DC - Yahoo Sports (https://sports.yahoo.com/nba/articles/wizards-vs-raptors-preview-washington-220000412.html)
-TARTALOM:
-# Wizards vs Raptors Preview: Washington faces Toronto in DC
-When: Tuesday, December 20th at 7:00 p.m. ET
-
-How to watch: Monumental Sports Network, League Pass
-
-Where: Capital One Arena, Washington, DC
-
-Raptors: Jakob Poeltl – Questionable (Oblique), Scottie Barnes – Questionable (Knee), Kawhi Leonard – Out (Knee), Trayce Jackson-Davis – Questionable (Ankle)
-
-Wizards: Jamir Watkins – Out (Knee), Tristan Vukcevic – Out (Hip), Tre Johnson – Out (Knee), Justin Champagnie – Out (Foot) [...] The Wizards return home after a quick trip to Brooklyn, to host back to back home games against two teams just a few games ahead of them in the standings. Tuesday's matchup will be against the banged up Toronto Raptors. The Raptors have been bit badly by the injury bug.
-
-Despite missing some key players like former All-Stars Scottie Barnes and Kawhi Leonard, Toronto has found a way to pull off two in a row, including a win on Sunday against the Houston Rockets. [...] The Raptors are a very physical team, who gave the Wizards fits their first matchup in the season, but Toronto has been weakened by injuries throughout the season thus far, so the team that the Wizards will face on Tuesday night, will not look anything like what Washington faced in the teams' first two matchups.
 ----------------------------------------
 
 
@@ -206,6 +183,7 @@ MECCS: [NBA] Oklahoma City Thunder vs Detroit Pistons (UTC: 2026-12-23T01:00Z)
 - [ESPN Injury] Oklahoma City Thunder: Ajay Mitchell (Out - Knee)
 - [ESPN Injury] Oklahoma City Thunder: Jalen Williams (Out - Leg)
 - [ESPN Injury] Oklahoma City Thunder: Thomas Sorber (Out - Knee)
+- [ESPN Injury] Detroit Pistons: John Collins (Day-To-Day - Hamstring)
 - [ESPN Injury] Detroit Pistons: Jalen Duren (Out - Hamstring)
 - [ESPN Injury] Detroit Pistons: Cade Cunningham (Out - Knee)
 - [ESPN Injury] Detroit Pistons: Taurean Prince (Out - Knee)
@@ -244,22 +222,6 @@ MECCS: [NBA] Oklahoma City Thunder vs Detroit Pistons (UTC: 2026-12-23T01:00Z)
               INJURIES: Thunder: <a href="http://www.espn.com/nba/player/_/id/4683692/cason-wallace">Cason Wallace</a>: out (shoulder), <a href="http://www.espn.com/nba/player/_/id/5061603/thomas-sorber">Thomas Sorber</a>: out (knee), <a href="http://www.espn.com/nba/player/_/id/4900671/ajay-mitchell">Ajay Mitchell</a>: out for season (knee), <a href="http://www.espn.com/nba/player/_/id/4433255/chet-holmgren">Chet Holmgren</a>: out (knee), <a href="http://www.espn.
 
 
-FORRÁS: Oklahoma City Thunder Starting Lineup Today: Projected Starters & Bench - Statsbench (https://blog.statsbench.com/nba/teams/oklahoma-city-thunder/starting-lineup)
-TARTALOM:
-Detroit Pistons
-
-## Oklahoma City Thunder starting lineup vs Detroit Pistons
-
-Oklahoma City Thunder projected starters for the game at home against the Detroit Pistons, Tue, Dec 22, 8:00 PM ET: Shai Gilgeous-Alexander (PG), Jared McCain (SG), Kenrich Williams (SF), Isaiah Hartenstein (C), Aday Mara (C). No lineup is posted for the next game yet, so this five is the first healthy player at each position on the depth chart. It is replaced by the projected, then confirmed, lineup on game day. [...] 
-| Pos | Starter | MIN | PTS | REB | AST | Line today |
-|---|---|---|---|---|---|---|
-| PG | Shai Gilgeous-Alexander | 34.2 | 31.7 | 4.2 | 5.6 | – |
-| SG | Jared McCain | 29.6 | 17.4 | 2.8 | 1.6 | – |
-| SF | Kenrich Williams | 24.3 | 9.4 | 4.3 | 1.9 | – |
-| C | Isaiah Hartenstein | 27.1 | 7.5 | 11.7 | 4.0 | – |
-| C | Aday Mara | 24.7 | 12.1 | 8.5 | 2.1 | – | [...] 
-Out: Cason Wallace (Labrum), Jalen Williams, Chet Holmgren (Patellar tendon), Thomas Sorber (Knee), Ajay Mitchell (Acl).
-----------------------------------------
 FORRÁS: Pistons vs Thunder Starting Lineups and Depth Charts, Dec 22 (https://statz.ai/nba/games/oklahoma-city-thunder-vs-detroit-pistons-2026-12-22/preview/lineups)
 TARTALOM:
 PistonsDetroit Pistons
@@ -338,14 +300,6 @@ No. Cunningham is listed out with a knee injury. Detroit will also be without ce
 
 ## Which Thunder players are missing Tuesday's game?
 Five: Jalen Williams (leg), Jaylin Williams (back), Alex Caruso (ankle), Ajay Mitchell (knee) and Thomas Sorber (knee) are all listed out. Shai Gilgeous-Alexander isn't on the injury report and leads Oklahoma City with 30.7 points per game.
-----------------------------------------
-FORRÁS: Oklahoma City Thunder News, Schedule, Stats and Roster - USA TODAY Sports (https://sportsdata.usatoday.com/basketball/nba/teams/oklahoma-city-thunder/25)
-TARTALOM:
-The Detroit Pistons will be without Jalen Duren when they visit the Oklahoma City Thunder on Tuesday, Dec. 22 (8 p.m., TV20/NBC).
-
-Justin Martinez: Here is the injury report for OKC's home game against Detroit tomorrow: Alex Caruso (left ankle sprain) remains out, while Jaylin
-
-Will OKC Thunder guard Alex Caruso play in a home game against the Detroit Pistons at 7 p.m. Tuesday? His injury status has been updated.
 ----------------------------------------
 FORRÁS: Oklahoma City Thunder vs. Detroit Pistons - December 22, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/detroit-pistons-vs-oklahoma-city-thunder-2026-12-22-19-00)
 TARTALOM:
@@ -468,6 +422,29 @@ This is the first of two meetings between the teams this season. They meet again
 ## Probable lineups
 Oklahoma City are expected to start Shai Gilgeous-Alexander, Jared McCain, Bennett Stirtz, Kenrich Williams and Isaiah Hartenstein, based on the group that faced Atlanta after Mitchell's injury. Both coaches may adjust, and Jaylin Williams's availability could alter the Thunder rotation.
 ----------------------------------------
+FORRÁS: Full injury report for Tuesday's Pistons vs. Thunder matchup - Yahoo Sports (https://sports.yahoo.com/nba/articles/full-injury-report-tuesdays-pistons-140054599.html)
+TARTALOM:
+# Full injury report for Tuesday's Pistons vs. Thunder matchup
+The Thunder (15-13) moved on with their NBA life in a 120-110 win over the Atlanta Hawks on Sunday. Shai Gilgeous-Alexander was surgical with an efficient 34 points and six assists. Jared McCain pitched in with a sizzling 25 points.
+
+Meanwhile, the Pistons (16-12) dropped a heartbreaker in a 118-115 loss to the Boston Celtics on Sunday. Daniss Jenkins had 23 points and four assists. Ausar Thompson tallied 12 points, eight rebounds and seven assists. [...] The Thunder remain without several top players. Jalen Williams (ankle surgery) is out. Cason Wallace (shoulder surgery) is out. Chet Holmgren (knee injury recovery) is out. Ajay Mitchell (torn ACL, MCL) is out. Alex Caruso (ankle sprain) is out. Jaylin Williams (back spasms) is questionable. Thomas Sorber (knee surgery) is out. [...] Same for the Pistons. Cade Cunningham (knee tendinopathy) is out. Jalen Duren (hamstring injury management) is out. Taurean Prince (knee arthroscopy) is out. Isaac Jones (G League two-way) is out. Ugonna Onyenso (G League two-way) is out.
+
+Tipoff from Oklahoma City is set for 7 p.m. CT.
+
+This article originally appeared on OKC Thunder Wire: Full injury report for Tuesday's Pistons vs. Thunder matchup
+----------------------------------------
+FORRÁS: Pistons vs. Thunder: Where to Watch, TV Channel and Time (Dec. 22) (https://www.fubo.tv/news/nba/detroit-pistons-vs-oklahoma-city-thunder-where-to-watch-december-22-2026)
+TARTALOM:
+# Oklahoma City Thunder Injury Report
+Thomas Sorber – Knee (Out) – The Thunder said on Tuesday (Nov. 17) that Sorber underwent an arthroscopic knee procedure to address inflammation at the patellofemoral joint in his right knee, and he’s expected to return to on-court activities in 6-8 weeks, per Steve McGehee of News 9  
+Ajay Mitchell – Knee (Out For Season) – The Thunder reported on Saturday (Dec. 19) that Mitchell will miss the rest of the season due to an ACL tear in his left knee. [...] Chet Holmgren – Knee (Out) – The Thunder said that Holmgren underwent a biological treatment on Friday (Oct. 30) to address a small patellar tendon tear and will miss at least 8-10 weeks, per Nick Crain of Slam.  
+Jaylin Williams – Back (Day To Day) – Williams did not play in Sunday’s (Dec. 20) game against Atlanta.  
+Alex Caruso – Ankle (Out) – Caruso is Out for Friday’s (Dec. 18) game against the Hornets. [...] 
+# Detroit Pistons Injury Report
+Taurean Prince – Knee (Out) – The Pistons said on Tuesday (Nov. 24) that Prince underwent right knee surgery and will be re-evaluated in four weeks, per Eric Vincent of ClutchPoints.com.  
+Cade Cunningham – Knee (Out) – The Pistons said on Thursday (Dec. 10) that Cunningham will miss at least 2 more weeks.  
+Jalen Duren – Hamstring (Day To Day) – Duren did not play in Sunday’s (Dec. 20) game against the Celtics.
+----------------------------------------
 
 
 ==================================================
@@ -475,11 +452,11 @@ MECCS: [NBA] Golden State Warriors vs Dallas Mavericks (UTC: 2026-12-23T03:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Golden State Warriors: Al Horford (Out - Back)
+- [ESPN Injury] Golden State Warriors: Draymond Green (Out - Abdomen)
+- [ESPN Injury] Golden State Warriors: Stephen Curry (Out - Elbow)
 - [ESPN Injury] Golden State Warriors: Gary Payton II (Day-To-Day - Ankle)
 - [ESPN Injury] Golden State Warriors: De'Anthony Melton (Out - Knee)
-- [ESPN Injury] Golden State Warriors: Al Horford (Day-To-Day - Back)
-- [ESPN Injury] Golden State Warriors: Draymond Green (Day-To-Day - Abdomen)
-- [ESPN Injury] Golden State Warriors: Moses Moody (Out - Knee)
 - [ESPN Injury] Dallas Mavericks: Naji Marshall (Day-To-Day - Shoulder)
 - [ESPN Injury] Dallas Mavericks: Jett Howard (Out - Knee)
 - [ESPN Injury] Dallas Mavericks: Sergio de Larrea (Out - Knee)
@@ -523,27 +500,6 @@ MECCS: [NBA] Golden State Warriors vs Dallas Mavericks (UTC: 2026-12-23T03:30Z)
               INJURIES: Warriors: <a href="http://www.espn.com/nba/player/_/id/4432171/moses-moody">Moses Moody</a>: out (knee), <a href="http://www.espn.com/nba/player/_
 
 
-FORRÁS: Warriors Injury Report Today: Who Is Out vs Mavericks (https://statz.ai/nba/teams/golden-state-warriors/injuries)
-TARTALOM:
-# Golden State Warriors injury report and the Mavericks injuries
-Their next game is against the Dallas Mavericks on Tuesday 22 December 2026, who list 6 players: Dereck Lively II (Out, expected back 22 Dec), Tarik Biberovic (Out, expected back 22 Dec), Sergio De Larrea (Out, expected back 22 Dec), Jett Howard (Out, expected back 22 Dec), P.J. Washington (Out, expected back 26 Dec) and Kyrie Irving (Day-to-Day, expected back 22 Dec). The report was last updated Sunday 20 December at 2:10 PM ET.
-
-Updated Sun, Dec 20 2:10 PM ET [...] 
-## Dallas Mavericks injury report
-- Dereck Lively II
-Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks. Lively underwent right foot surgery last December and hasn't seen game action since. The big man appears to be making some progress, though he'll need more time to ramp up.
-  
-  Expected back 22 Dec
-- Tarik Biberovic [...] 
-Biberovic (heel) has been ruled out for Saturday's game against Chicago. Biberovic was originally marked doubtful for Saturday's contest, indicating that he's making progress in his recovery from right heel bursitis, but he will ultimately miss another game.
-  
-  Expected back 22 Dec
-- Sergio De Larrea
-De Larrea (knee) won't play Saturday versus the Bulls. De Larrea hasn't played since Oct. 26. His next chance to suit up will come Tuesday in Golden State.
-  
-  Expected back 22 Dec
-- Jett Howard
-----------------------------------------
 FORRÁS: Dallas Mavericks Injury Report 2026-27: Who Is Out vs Warriors (https://statz.ai/nba/teams/dallas-mavericks/injuries)
 TARTALOM:
 # Dallas Mavericks injury report and the Warriors injuries
@@ -583,37 +539,6 @@ All six players listed Out, with expected return dates
 | Jett Howard | Out | 22 Dec |
 | Kyrie Irving | Out | 22 Dec |
 | P.J. Washington | Out | 26 Dec |
-----------------------------------------
-FORRÁS: Mavericks vs. Warriors Prediction, Odds & Props (Dec 22) | OPTIMAL (https://www.optimal-bet.com/nba/games/7d320674-2107-411a-bf24-71dd801a8f96/mavericks-at-warriors-2026-12-22)
-TARTALOM:
-# Mavericks vs. Warriors
-## Injury report
-### Dallas Mavericks
-- Dereck Lively IICOUT
-- Jett HowardGOUT
-- Kyrie IrvingGOUT
-- PJ WashingtonFOUT
-- Sergio de LarreaGOUT
-### Golden State Warriors
-- Jimmy ButlerFOUT
-- Kristaps PorzingisFOUT
-- Moses MoodyFOUT
-- De'Anthony MeltonGQ
-- Draymond GreenFQ
-- Gui SantosFQ
-- Stephen CurryGQ
-## Player props
-
-Open a player for lines, projections and game logs
-
-No props posted yet
-
-### Golden State Warriors
-
-No props posted yet [...] 
-## Mavericks vs. Warriors questions
-### Who is injured for Mavericks vs. Warriors?
-Mavericks: Dereck Lively II (out), Jett Howard (out), Kyrie Irving (out), PJ Washington (out), Sergio de Larrea (out). Warriors: Jimmy Butler (out), Kristaps Porzingis (out), Moses Moody (out), De'Anthony Melton (questionable), Draymond Green (questionable), Gui Santos (questionable), Stephen Curry (questionable).
 ----------------------------------------
 FORRÁS: Dallas Mavericks Injury Report Today: Who's Out | FTA (https://fantasyteamadvice.com/nba/teams/dallas-mavericks/injury-report)
 TARTALOM:
@@ -712,58 +637,34 @@ J. Butler
 
 K. Porziņģis-avatar
 ----------------------------------------
-FORRÁS: Mavericks vs Warriors Odds, Player Props & Lines (Dec 22) | IntelliPickz (https://intellipickz.com/nba/games/dallas-mavericks-vs-golden-state-warriors-2026-12-22)
+FORRÁS: Dallas Mavericks Team Info and News | NBA.com (https://www.nba.com/team/1610612742/dallas-mavericks)
 TARTALOM:
-# Warriorsvs Mavericks
-## Injuries 11
-- Out
-De'Anthony Melton
-  
-  GS· SG
-  
-  Knee: Melton will miss a third consecutive game due to left knee soreness. Without him, Gary Payton and Brandon Williams are expected to receive more minutes in the backcourt.
--  Out
-Dereck Lively II
-  
-  DAL· C
-  
-  Foot: Lively underwent right foot surgery last December and hasn't seen game action since. The big man appears to be making some progress, though he'll need more time to ramp up.
-- Out [...] 
-Jett Howard
-  
-  DAL· SF
-  
-  Knee: Howard will miss a third consecutive contest at the NBA level due to a sprained right knee. His next chance to play will come Tuesday at Golden State.
--  Out
-Jimmy Butler
-  
-  GS· SF
-  
-  Knee: This is a promising development for the veteran forward, who underwent ALC surgery in February of 2026. The Warriors stated that another update on Butler's recovery will be provided in January, at which point a timetable for his return could begin to come into focus. [...] Kyrie Irving
-  
-  DAL· PG
-  
-  Knee: Irving will miss a second consecutive contest due to left knee injury management, and his next opportunity to play will come Tuesday at Golden State. With the veteran guard unavailable, Walter Clayton, Marcus Sasser and Naji Marshall are candidates for increased playing time, while Cooper Flagg figures to take on increased playmaking duties.
-  
-  
+12/22/2026, 12:38 AM
 
-## Standings
+Questionable for Tuesday
 
-DAL
+Marshall hasn't missed a game since Oct. 30, though his appearance on the injury report could threaten that against Golden State. If he's unable to suit up, Walter Clayton, Santi Aldama and Max Christie could all see an uptick in opportunities off the bench.
+----------------------------------------
+FORRÁS: Mavericks vs. Warriors Injury Report: 7 Players Ruled Out - AOL (https://www.aol.com/articles/mavericks-vs-warriors-injury-report-130808000.html)
+TARTALOM:
+# Mavericks vs. Warriors Injury Report: 7 Players Ruled Out
+Advertisement
 
-4th West Southwest
+For the Mavericks, Jett Howard (right knee sprain), Kyrie Irving (left knee injury management), Dereck Lively II (right foot surgery) and P.J. Washington (left fourth finger sprain) are out. Tarik Biberovic (right heel bursitis) is doubtful, while Tobi Lawal and Naji Marshall (right shoulder stinger) are questionable, Sergio de Larrea (right knee sprain) is probable and Caleb Martin (right thumb splint) is available. [...] The Warriors are ruling out Jimmy Butler III (right ACL repair/surgery), Moses Moody (left patellar tendon repair/surgery) and Kristaps Porzingis (not with team). They are also listing Stephen Curry (right elbow injury management), Draymond Green (left abdominal injury management), Al Horford (bilateral low back injury management), De’Anthony Melton (left knee injury management) and Gary Payton II (left ankle sprain) as questionable. [...] This story was originally published by Athlon on Dec 22, 2026, where it first appeared in the NBA section. Add Athlon as a Favorite on Google by clicking here.
+----------------------------------------
+FORRÁS: Mavericks vs. Warriors: Where to Watch, TV Channel and Time (Dec. 22) (https://www.fubo.tv/news/nba/dallas-mavericks-vs-golden-state-warriors-where-to-watch-december-22-2026)
+TARTALOM:
+# Golden State Warriors Injury Report
+Draymond Green – Abdomen (Out) – Green is OUT for Sunday’s (Dec. 20) game against the Bucks.  
+Jimmy Butler III – Knee (Out) – The Warriors said on Friday (Oct. 16) that Butler could return sometime between January and February as he continues recovering from a torn right ACL, per Anthony Slater of ESPN.  
+De’Anthony Melton – Knee (Out) – Melton is OUT for Sunday’s (Dec. 20) game against the Bucks. [...] 
 
-16-11
-
-6.5 GB
-
-GS
-
-2nd West Pacific
-
-15-13
-
-7.0 GB
+# Dallas Mavericks Injury Report
+P.J. Washington – Finger (Out) – The Mavericks said on Wednesday (Dec. 16) that Washington will miss at least one week, per Mike Curtis of The Dallas Morning News.  
+Tarik Biberovic – Heel (Day To Day) – Biberovic did not play on Saturday’s (Dec. 19) game against the Bulls.  
+Kyrie Irving – Knee (Day To Day) – Irving did not play on Saturday’s (Dec. 19) game against the Bulls. [...] Sergio De Larrea – Knee (Day To Day) – De Larrea did not play on Saturday’s (Dec. 19) game against the Bulls.  
+Jett Howard – Knee (Day To Day) – Howard did not play on Saturday’s (Dec. 19) game against the Bulls.  
+Dereck Lively II – Foot (Out) – The Mavericks said on Monday (Dec. 7) that Lively II has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.
 ----------------------------------------
 
 
@@ -772,12 +673,13 @@ MECCS: [NHL] Tampa Bay Lightning vs St. Louis Blues (UTC: 2026-12-23T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Tampa Bay Lightning: Andrei Vasilevskiy (Day-To-Day - Upper Body)
+- [ESPN Injury] Tampa Bay Lightning: Brandon Hagel (Injured Reserve - Lower Body)
 - [ESPN Injury] Tampa Bay Lightning: Yanni Gourde (Out - Lower Body)
 - [ESPN Injury] Tampa Bay Lightning: Emil Lilleberg (Injured Reserve - Lower Body)
-- [ESPN Injury] Tampa Bay Lightning: Brandon Hagel (Injured Reserve - Lower Body)
 - [ESPN Injury] Tampa Bay Lightning: Pontus Holmberg (Injured Reserve - Lower Body)
+- [ESPN Injury] Tampa Bay Lightning: Conor Geekie (Injured Reserve - Shoulder)
 - [ESPN Injury] St. Louis Blues: Dillon Dube (Injured Reserve - Neck)
+- [ESPN Injury] St. Louis Blues: Torey Krug (Injured Reserve - Ankle)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/stl/st-louis-blues">St. Louis Blues</a> (20-14-4, in the Central Division) vs. <a href="http://www.espn.com/nhl/team/_/name/tb/tampa-bay-lightning">Tampa Bay Lightning</a> (20-12-4, in the Atlantic Division)
@@ -820,14 +722,6 @@ FORRÁS: Blues vs Lightning: Start Time & Matchup (Dec 22, 2026) · Hockey.com (
 TARTALOM:
 # St. Louis Bluesat Tampa Bay Lightning, 2026-12-22
 ## Blues head to Tampa with 17 goals in three straight road wins
-### STLBlues
-16
-
-Joel HoferConfirmed start
-
-Eduardo Encina of the Tampa Bay Times reported Joel Hofer will start against Tampa Bay. Lou Korac of The Hockey News had listed Hofer as the likely starter.
-
-17 [...] 
 ### TBLLightning
 - NHL.com reported Andrei Vasilevskiy was day to day with an upper-body injury after missing his third straight game Sunday. Coach Jon Cooper left open the possibility of a return against St. Louis.
 - Brandon Hagel missed his 11th straight game Sunday with a lower-body injury, according to NHL.com.
@@ -904,6 +798,27 @@ Game day: all games on Dec 22.
 
 How the game changed, told through the numbers.
 ----------------------------------------
+FORRÁS: NHL Injury Report Today: Who Is Out for Every Game (https://www.scoresandstats.com/blog/nhl-injury-report)
+TARTALOM:
+# Goalies on the injury report
+| Team | Goalie | ESPN status | Injury or reason | ESPN return date |
+|---|---|---|---|---|
+| Toronto Maple Leafs | Elvis Merzlikins | Injured Reserve | Shoulder | Apr 3, 2027 |
+| Philadelphia Flyers | Dan Vladar | Injured Reserve | Lower Body | Jan 3, 2027 |
+| Vancouver Canucks | Thatcher Demko | Injured Reserve | Hip | Dec 21 |
+| Tampa Bay Lightning | Andrei Vasilevskiy | Day-To-Day | Upper Body | Dec 22 |
+| New York Islanders | Ilya Sorokin | Day-To-Day | Undisclosed | Dec 22 | [...] 
+# St. Louis Blues at Tampa Bay Lightning, Tue Dec 22, 7:00 p.m. ET
+The game is at Benchmark International Arena. DraftKings had not posted a line at this read.
+| Team | Player | Position | ESPN status | Injury or reason | ESPN return date |
+|---|---|---|---|---|---|
+| Lightning | Yanni Gourde | Center | Out | Lower Body | Dec 28 |
+| Lightning | Andrei Vasilevskiy | Goaltender | Day-To-Day | Upper Body | Dec 22 |
+| Lightning | Brandon Hagel | Left Wing | Injured Reserve | Lower Body | Dec 22 | [...] 
+| Lightning | Conor Geekie | Center | Injured Reserve | Shoulder | Mar 30, 2027 |
+| Lightning | Emil Lilleberg | Defense | Injured Reserve | Lower Body | Jan 26, 2027 |
+| Lightning | Pontus Holmberg | Right Wing | Injured Reserve | Lower Body | Dec 26 |
+----------------------------------------
 FORRÁS: Blues vs Lightning Prediction, Odds & Lineups (Dec. 22, 2026) - OG.com (https://og.com/learn/blues-vs-lightning-prediction-december-22-2026)
 TARTALOM:
 # St. Louis Blues vs Tampa Bay Lightning prediction and lineups (Dec. 22, 2026)
@@ -927,10 +842,17 @@ Vasilevskiy left the December 15 game against the Penguins after one period with
 
 Three questions shape the rematch.
 ----------------------------------------
-FORRÁS: Lightning vs Blues Prediction, Picks & Odds (Dec 22) (https://wiseguyteam.com/nhl/lightning-vs-blues-2026-12-22-prediction)
+FORRÁS: Blues eye road sweep as they visit slumping Lightning - CBS Sports (https://www.cbssports.com/nhl/news/blues-eye-road-sweep-as-they-visit-slumping-lightning)
 TARTALOM:
-# Who Is Out for the Lightning and Blues?
-Nikita Kucherov and goalie Andrei Vasilevskiy are day-to-day, a short-term status that could go either way. Vasilevskiy started the last five, but that does not confirm him here. St. Louis lists four: Dillon Dube, Torey Krug and Tyler Tucker on injured reserve and out, plus Thomas day-to-day. Binnington started two of the Blues' last five.
+Of all the positions affected by injuries in the Tampa Bay Lightning's troubling season of bad health, an ailment finally weaved its way past the forwards, dodged the blue line and reached the last line of defense: goaltending.
+
+With or without star goaltender Andrei Vasilevskiy manning the crease, the Lightning will host the St. Louis Blues in the final regular-season matchup between the clubs on Tuesday. [...] Because of Vasilevskiy's injury or illness that caused him to leave the Lightning's 6-2 loss after one period in Pittsburgh on Dec. 15, the organization called up Sogaard from Syracuse of the American Hockey League for a single-game start in Detroit on Sunday. He was sent back to the AHL club after the game.
+
+However, for the 11th time in 14 games, Tampa Bay netted two tallies or fewer in the 4-1 loss to the Red Wings. Coach Jon Cooper's squad fell to 5-7-2 in that stretch. [...] Robert Thomas and Colton Parayko also scored for the Blues, who moved to 3-0-0 on their road trip.
+
+The teams combined for six straight power-play goals as St. Louis improved to 6-3-0 against the Atlantic Division.
+
+Goalie Jordan Binnington started against the Lightning in their first meeting, while Joel Hofer was in goal against the Panthers. Montgomery decided to flip flop that in the back-to-back matches in the Sunshine State.
 ----------------------------------------
 FORRÁS: Tampa Bay Lightning vs St Louis Blues Prediction & Odds (https://www.sportbotai.com/news/tampa-bay-lightning-vs-st-louis-blues-prediction-2026)
 TARTALOM:
@@ -987,14 +909,16 @@ Jimmy Snuggerud [...]
 ## The details
 Tampa Bay also lost 4-0 to the Ottawa Senators the previous Saturday, 3-2 in a shootout to the Columbus Blue Jackets on Monday, and 5-1 to the Boston Bruins on Thursday. The team has scored two goals or fewer in nine straight games. Nikita Kucherov and Brandon Hagel are sidelined with injuries. The Blues allowed a season-high eight goals in an 8-4 loss to the Dallas Stars on Saturday, and Jim Montgomery faces a decision on Sunday's starting goaltender. [...] Joel Hofer allowed seven goals before being replaced by Jordan Binnington. Dennis Hildeby, the Lightning's backup goalie, could start Sunday's game in the second game of the back-to-back set, though the Lightning have not confirmed it. St. Louis has a 12-5-1 home record. Robert Thomas, the team's leading scorer with six goals and 29 assists, did not play Saturday and is listed as day-to-day with a lower-body injury.
 ----------------------------------------
-FORRÁS: Nuts & Bolts: St. Louis bound | Tampa Bay Lightning (https://www.nhl.com/lightning/news/nuts-bolts-st-louis-bound-dec-13-2026)
+FORRÁS: Blues vs. Lightning (Dec 22, 2026) Pregame - ESPN (https://www.espn.com/nhl/preview/_/gameId/401892983)
 TARTALOM:
-Sunday's Matchup  
-The Tampa Bay Lightning open their two-game season series against the St. Louis Blues with an 8 p.m. ET visit to the Enterprise Center on Sunday...The teams will meet again on Dec. 22 in Tampa...Tampa Bay is 20-26-9 all-time against the Blues, including 5-17-4 on the road...Nikita Kucherov is the franchise’s career scoring leader against St. [...] Louis, scoring 8-15—23 in 20 games, and the next active Bolt is Victor Hedman with 3-12—15 in 25 games...Goalie Andrei Vasilevskiy is 9-4-2 with a .929 save percentage when facing the Blues, and Dennis Hildeby awaits his first career start against the team...The Lightning went 1-0-1 against the Blues in 2025-26, winning 4-1 on Dec. 22 at home before falling 3-2 in a shootout on Jan. 16 in St.
-----------------------------------------
-FORRÁS: Preview: Blues at Lightning | NHL.com (https://www.nhl.com/news/st-louis-blues-tampa-bay-lightning-game-preview-284970040)
-TARTALOM:
-No. 1 goaltender Ben Bishop will be out for 3-4 weeks with a lower-body injury, and forwards Vladislav Namestnikov (illness) and Cedric Paquette (lower body) are doubtful for Thursday. Goaltender Andrei Vasilevskiy, 7-4-1 with a 2.41 goals-against average and .923 save percentage in 14 games (12 starts), will start. "It's getting a little ridiculous," Lightning forward Alex Killorn said. "But we have to play through and continue to fight.
+# St. Louis brings 3-game win streak into matchup against Tampa Bay
+Blues: 6-3-1, averaging 3.8 goals, 6.1 assists, 4.3 penalties and 13.2 penalty minutes while giving up 3.4 goals per game.
+
+INJURIES: Lightning: Andrei Vasilevskiy: out (undisclosed), Yanni Gourde: out (undisclosed), Emil Lilleberg: out (lower-body), Brandon Hagel: out (lower body), Conor Geekie: out (upper body), Pontus Holmberg: out (lower body).
+
+Blues: Torey Krug: out for season (ankle), Dillon Dube: out (neck).
+
+\------
 ----------------------------------------
 
 
@@ -1003,7 +927,7 @@ MECCS: [NHL] New York Islanders vs Boston Bruins (UTC: 2026-12-23T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] New York Islanders: Ilya Sorokin (Day-To-Day - Lower Body)
+- [ESPN Injury] New York Islanders: Ilya Sorokin (Out - Lower Body)
 - [ESPN Injury] New York Islanders: Bo Horvat (Injured Reserve - Lower Body)
 - [ESPN Injury] New York Islanders: Mitchell Chaffee (Out - Lower Body)
 - [ESPN Injury] New York Islanders: Ryan Pulock (Injured Reserve - Shoulder)
@@ -1121,7 +1045,7 @@ TARTALOM:
 # Boston Bruins@New York Islanders
 On the injury report for this matchup — Boston Bruins: Charlie Mcavoy (Day-To-Day), Will Borgen (Out), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve); New York Islanders: Bo Horvat (Day-To-Day), Mitchell Chaffee (Day-To-Day), Ryan Pulock (Out), Anthony Duclair (Injured Reserve), Kyle Palmieri (Injured Reserve). Follow this NHL game live on SportBusy for real-time scores, odds updates, and full box score coverage.
 ----------------------------------------
-FORRÁS: Bruins vs. Islanders (Dec 22, 2026) Pregame - ESPN (https://www.espn.com/nhl/preview?gameId=401892984)
+FORRÁS: Bruins vs. Islanders (Dec 22, 2026) Pregame - ESPN (https://www.espn.com/nhl/preview/_/gameId/401892984)
 TARTALOM:
 # Boston brings losing streak into matchup with New York
 INJURIES: Islanders: Anthony Duclair: out (lower body), Bo Horvat: out (lower-body), Kyle Palmieri: out for season (lower body), Ryan Pulock: out (shoulder), Mitchell Chaffee: out (lower body), Alexander Romanov: out (acl).
@@ -1193,8 +1117,10 @@ MECCS: [NHL] New York Rangers vs New Jersey Devils (UTC: 2026-12-23T00:00Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] New York Rangers: Eeli Tolvanen (Injured Reserve - Lower Body)
+- [ESPN Injury] New York Rangers: Oliver Bjorkstrand (Injured Reserve - Upper Body)
 - [ESPN Injury] New York Rangers: Alberts Smits (Injured Reserve - Upper Body)
-- [ESPN Injury] New York Rangers: Aidan Thompson (Injured Reserve - Undisclosed)
+- [ESPN Injury] New York Rangers: Joe Veleno (Injured Reserve - Lower Body)
+- [ESPN Injury] New York Rangers: Igor Shesterkin (Injured Reserve - Knee)
 - [ESPN Injury] New Jersey Devils: Brett Pesce (Injured Reserve - Neck)
 - [ESPN Injury] New Jersey Devils: Johnathan Kovacevic (Injured Reserve - Ankle)
 
@@ -1397,6 +1323,20 @@ Oliver Bjorkstrand: Out (Upper Body)
 
 Sign up for ESPN+ to watch the Devils play Rangers.
 ----------------------------------------
+FORRÁS: NHL Game Preview: New Jersey Devils at New York Rangers with Line Combinations 12/22/2026 | Inside The Rink (https://insidetherink.com/nhl-game-preview-new-jersey-devils-at-new-york-rangers-with-line-combinations-12-22-2026)
+TARTALOM:
+# New York Rangers News & Notes
+Alexis Lafreniere forced overtime Sunday, tying the game 3-3 at 18:15 of the third period with the Rangers’ goalie pulled. Matthew Schaefer then won it 1:47 into the extra period with his second goal of the night. Islanders starter Ilya Sorokin had stopped 21 of 23 Rangers shots before leaving with 12:30 left in regulation with an undisclosed injury. New York has scored 103 goals and allowed 117 through 37 games, a minus-14 differential, and is 4-4-2 over its last 10. [...] Goaltender Igor Shesterkin has been on long-term injured reserve since Oct. 11.
+
+## New Jersey Devils Projected Lines
+
+Full New Jersey Devils lines, ice time and changes › [...] 
+# Players To Watch
+## J.T. Miller — New York Rangers
+J.T. Miller had an assist and three shots last time out, and his 2026-27 season numbers suggest more is coming. His 55.3% Corsi-for at 5v5 is the best among the Rangers’ heavy-minute skaters on a team at 48.1% of 5v5 unblocked shot attempts, yet he has 9 goals on 12.2 expected goals, 3.2 below ITR’s model. He looks due.
+## Injury Report
+- New Jersey Devils
+----------------------------------------
 FORRÁS: Rangers injury report & starting goalie, Dec 18 (https://lambonotincluded.com/nhl/teams/new-york-rangers)
 TARTALOM:
 # New York Rangersinjury report and starting goalie
@@ -1421,20 +1361,6 @@ Home against the Nashville Predators on Fri, Dec 18 at 7:00 PM ET on ESPN+, Scri
 - Igor Shesterkin (NYR, G) is on injured reserve after right knee surgery. Estimated return: Wed, Sep 15, 2027.
 - Aidan Thompson (NYR, C) is on injured reserve. Estimated return: Thu, Dec 31.
 ----------------------------------------
-FORRÁS: New York Rangers Stats, Lines, Schedule & Depth Chart 2026-27 | Edgehalla (https://edgehalla.com/nhl/teams/new-york-rangers)
-TARTALOM:
-# New York Rangers
-## Rangers at a glance
-Dylan Garand has started 18 of 33 games with a .901 save percentage; Korpisalo has 9 starts.
-
-9 players are on the injury report.
-
-## Goalie tonight at NJD
-
-Joonas KorpisaloNYR · Expected
-
-Starting goalie updates →
-----------------------------------------
 
 
 ==================================================
@@ -1442,13 +1368,13 @@ MECCS: [NHL] Pittsburgh Penguins vs Buffalo Sabres (UTC: 2026-12-23T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Pittsburgh Penguins: Evgeni Malkin (Day-To-Day - Upper Body)
+- [ESPN Injury] Pittsburgh Penguins: Samuel Girard (Out - Lower Body)
+- [ESPN Injury] Pittsburgh Penguins: Evgeni Malkin (Out - Upper Body)
 - [ESPN Injury] Pittsburgh Penguins: Rickard Rakell (Injured Reserve - Upper Body)
 - [ESPN Injury] Pittsburgh Penguins: Blake Lizotte (Injured Reserve - Lower Body)
 - [ESPN Injury] Pittsburgh Penguins: Owen Pickering (Out - Shoulder)
-- [ESPN Injury] Pittsburgh Penguins: Egor Chinakhov (Injured Reserve - Lower Body)
-- [ESPN Injury] Buffalo Sabres: Beck Malenstyn (Day-To-Day - Illness)
 - [ESPN Injury] Buffalo Sabres: Jiri Kulich (Out - Lower Body)
+- [ESPN Injury] Buffalo Sabres: Ukko-Pekka Luukkonen (Out - Lower Body)
 - [ESPN Injury] Buffalo Sabres: Jason Zucker (Injured Reserve - Upper Body)
 - [ESPN Injury] Buffalo Sabres: Mattias Samuelsson (Injured Reserve - Lower Body)
 - [ESPN Injury] Buffalo Sabres: Noah Ostlund (Injured Reserve - Lower Body)
@@ -1532,6 +1458,37 @@ No props posted yet
 
 No props posted yet
 ----------------------------------------
+FORRÁS: Sabres at Penguins projected lineups | NHL.com (https://www.nhl.com/news/buffalo-sabres-pittsburgh-penguins-game-preview-december-22-2026)
+TARTALOM:
+# SABRES (18-13-5) at PENGUINS (15-18-3)
+Injured: Ukko-Pekka Luukkonen (lower body), Jiri Kulich (lower body), Jason Zucker (upper body), Mattias Samuelsson (lower body), Noah Ostlund (lower body), Matt Grzelcyk (lower body)
+
+Penguins projected lineup
+
+Tommy Novak -- Sidney Crosby -- Bryan Rust
+
+Rutger McGroarty -- Ben Kindel -- Ville Koivunen
+
+Elmer Soderblom -- Hendrix Lapierre -- Nick Robertson
+
+Connor Dewar -- Bill Zonnon -- Atley Calvert
+
+Spencer Stastney -- Erik Karlsson
+
+Nick Blankenburg -- Kaedan Korczak [...] Declan Carlile -- Kris Letang
+
+Sergei Murashov
+
+Arturs Silovs
+
+Scratched: None
+
+Injured: Evgeni Malkin (upper body), Samuel Girard (undisclosed), Rickard Rakell (upper body), Ryan Graves (knee), Egor Chinakhov (lower body), Trevor van Riemsdyk (upper body), Blake Lizotte (lower body)
+
+Status report
+
+Luukkonen, a goalie, and Kulich, a forward, each is day to day; neither took part in the Sabres morning skate. ... [...] Polin could make his Buffalo debut after being recalled from Rochester of the American Hockey League on Sunday. ... Malkin will miss his second straight game despite taking full contact in practice Monday; the forward remains day to day. ... Girard, a defenseman, is day to day after being injured during practice Monday. ... Blankenburg will debut for the Penguins after being claimed off waivers from the Toronto Maple Leafs on Saturday.
+----------------------------------------
 FORRÁS: Buffalo Sabres centre Jiri Kulich uncertain for Pittsburgh with lower-body injury · Hockey.com (https://www.hockey.com/news/buffalo-sabres-centre-jiri-kulich-uncertain-for-pittsburgh-with-gxs613)
 TARTALOM:
 # Buffalo Sabres centre Jiri Kulich uncertain for Pittsburgh with lower-body injury
@@ -1576,6 +1533,61 @@ Penguins [...]
 ## Questions
 ### Who is injured for this game?
 Sabres: Jiri Kulich (Out), Jason Zucker (Injured Reserve), Mattias Samuelsson (Injured Reserve), Noah Ostlund (Injured Reserve), Matt Grzelcyk (Injured Reserve), Beck Malenstyn (Day-To-Day). Penguins: Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve), Trevor van Riemsdyk (Injured Reserve), Ryan Graves (Injured Reserve). Source: ESPN injury report.
+----------------------------------------
+FORRÁS: Buffalo Sabres vs. Pittsburgh Penguins - Lineups, Injury Updates, And Game Notes - Yahoo Sports (https://sports.yahoo.com/nhl/articles/buffalo-sabres-vs-pittsburgh-penguins-171705625.html)
+TARTALOM:
+# Buffalo Sabres vs. Pittsburgh Penguins - Lineups, Injury Updates, And Game Notes
+Video Player Cover
+
+Have the Sabres found their offensive mojo or do they still need to find some offense?
+
+Game 37 - 12/22/26 - 7:00 pm at PPG Paints Arena in Pittsburgh, PA
+
+Buffalo – 18-13-5 | - 41 points – 5th place in the Atlantic Division
+
+Pittsburgh – 15-18-3 | - 33 points – 8th place in the Metropolitan Division
+
+Special Teams
+
+Buffalo
+
+Power Play – 14.4% (31st)
+
+Penalty Kill – 74.5% (27th)
+
+Pittsburgh
+
+Power Play – 17.3% (27th)
+
+Penalty Kill - 79.1% (14th)
+
+Top Scorers [...] 
+
+Tage Thompson: 36 GP, 21 G, 19 A, 40 PTS
+
+Zach Benson: 34 GP, 12 G, 26 A, 38 PTS
+
+Jack Quinn: 36 GP, 18 G, 16 A, 34 PTS
+
+Erik Karlsson: 36 GP, 6 G, 26 A, 32 PTS
+
+Evgeni Malkin: 31 GP, 11 G, 20 A, 31 PTS
+
+Sidney Crosby: 36 GP, 11 G, 14 A, 25 PTS
+
+Starting Goalies
+
+Buffalo – Colten Ellis (6-4-1, 3.21 GAA, .876 Sv %)
+
+Pittsburgh – Sergei Murashov (6-7-2, 3.04 GAA, .897 Sv %)
+
+Other Sabres Stories
+
+Mrtka Looking To Take The Next Step Towards The NHL [...] Notes
+
+A win tonight would extend Buffalo's longest winning streak of the season to six games. A win would give the Sabres their first winning streak of at least six games since their eight-game streak from Feb. 25 to March 10, 2026.
+
+Tage Thompson has registered eight points (4+4) in his last six games, including at least a point in three straight. A point tonight would give Thompson his third point streak of at least four games this season.
 ----------------------------------------
 FORRÁS: Penguins host the Sabres following Karlsson's 2-goal performance | AP News (https://apnews.com/article/pittsburgh-penguins-erik-karlsson-buffalo-sabres-evgeni-malkin-seattle-kraken-87f09488c9eb42c19f9e59239169cafd)
 TARTALOM:
@@ -1641,35 +1653,6 @@ League Rankings
 
 BUF logo
 ----------------------------------------
-FORRÁS: Buffalo Sabres News, Videos, Schedules, Roster, Stats - Yahoo Sports (http://sports.yahoo.com/nhl/teams/buf)
-TARTALOM:
-Pittsburgh Penguins Jiri Kulich with a Goal vs. Pittsburgh Penguins NHL Highlights Ad Playing Paused Now Playing Alex Lyon with a Goalie Save vs. Pittsburgh Penguins Alex Lyon with a Goalie Save vs. Pittsburgh Penguins NHL Highlights Ad Playing Paused Now Playing Injury Sends Ostlund To IR; Benson Out vs. Penguins Injury Sends Ostlund To IR; Benson Out vs. Penguins The Hockey News - Buffalo Sabres Ad Playing Paused Now Playing Buffalo Sabres vs. [...] Pittsburgh Penguins - Lineups, Injury Updates, And Game Notes Injury Sends Ostlund To IR; Benson Out vs. Penguins Sabres Under-The-Radar Prospect Is Shining In The AHL Right Now Noah Ostlund Noah Ostlund C - BUF - #86 IR 2026 - 2027 season 25 GP 5 G 10 A -3 +/- 47 SOG Luukkonen's Rough Game After Brutal Performance Against Penguins, It's Clearer Than Ever – Sabres Can't Depend On Luukkonen The Buffalo Sabres are trying to get back into the Stanley Cup playoff picture. [...] But in a loss to the sad-sack Pittsburgh Penguins Friday, the stark, unfortunate reality is more obvious than ever – the Sabres can no longer rely on goalie Ukko-Pekka Luukkonen to be their starting goalie. Adam Proteau Sabres’ Ukko-Pekka Luukkonen Is Reclaiming His Starting Role Ukko-Pekka Luukkonen started the season with some rust.
-----------------------------------------
-FORRÁS: Sabres vs. Penguins (Dec 22, 2026) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401892986/sabres-penguins)
-TARTALOM:
-# Buffalo Sabres @ Pittsburgh Penguins
-## Team Stats
-### Injury Report
-| Name, Pos | Status | Est. Return Date |
-|---|---|---|
-| LW | Day-To-Day | Dec 22 |
-| C | OUT | Dec 26 |
-| LW | IR | Jan 9 |
-| D | IR | Jan 4 |
-| C | IR | Dec 26 | [...] 
-| C | Day-To-Day | Dec 22 |
-| RW | IR | Dec 29 |
-| C | IR | Dec 29 |
-| D | OUT | Sep 15 |
-| RW | IR | Dec 29 | [...] 
-| DATE | OPP | RESULT |
-|---|---|---|
-| 12/20/26 | vs | W5-2 |
-| 12/18/26 | vs | W4-3 OT |
-| 12/15/26 | vs | W4-3 OT |
-| 12/14/26 | @ | W4-3 OT |
-| 12/12/26 | vs | W3-2 OT |
-----------------------------------------
 
 
 ==================================================
@@ -1679,7 +1662,6 @@ MECCS: [NHL] Columbus Blue Jackets vs Montreal Canadiens (UTC: 2026-12-23T00:00Z
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Montreal Canadiens: Ivan Demidov (Out - Undisclosed)
 - [ESPN Injury] Montreal Canadiens: Kaiden Guhle (Injured Reserve - Upper Body)
-- [ESPN Injury] Montreal Canadiens: Chris Kreider (Injured Reserve - Lower Body)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/mtl/montreal-canadiens">Montreal Canadiens</a> (18-12-7, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/cbj/columbus-blue-jackets">Columbus Blue Jackets</a> (17-17-1, in the Metropolitan Division)
@@ -1730,11 +1712,7 @@ MECCS: [NHL] Columbus Blue Jackets vs Montreal Canadiens (UTC: 2026-12-23T00:00Z
 FORRÁS: Blue Jackets play the Canadiens following Fantilli's 2-goal showing | AP News (https://apnews.com/article/adam-fantilli-columbus-blue-jackets-montreal-canadiens-minnesota-wild-ddfceb3fe021495a955188da7aa591cf)
 TARTALOM:
 # Blue Jackets play the Canadiens following Fantilli’s 2-goal showing
-TOP PERFORMERS: Zachary Kenneth Werenski has scored eight goals with 20 assists for the Blue Jackets. Kent Johnson has two goals and six assists over the last 10 games.
-
-Cole Caufield has 12 goals and 10 assists for the Canadiens. Oliver Kapanen has four goals over the last 10 games.
-
-LAST 10 GAMES: Blue Jackets: 7-2-1, averaging 3.1 goals, 4.7 assists, 3.4 penalties and 7.7 penalty minutes while giving up 2.4 goals per game. [...] Canadiens: 1-7-2, averaging 1.8 goals, three assists, 4.5 penalties and 12.3 penalty minutes while giving up 3.2 goals per game.
+Canadiens: 1-7-2, averaging 1.8 goals, three assists, 4.5 penalties and 12.3 penalty minutes while giving up 3.2 goals per game.
 
 INJURIES: Blue Jackets: Mathieu Olivier: out (upper body).
 
@@ -1743,6 +1721,19 @@ Canadiens: David Reinbacher: day to day (illness), Kaiden Guhle: day to day (upp
 \_\__
 
 The Associated Press created this story using technology provided by Data Skrive and data from Sportradar.
+----------------------------------------
+FORRÁS: Canadiens vs. Blue Jackets: Where to Watch, TV Channel and Time (Dec. 22) (https://www.fubo.tv/news/nhl/montreal-canadiens-vs-columbus-blue-jackets-where-to-watch-december-22-2026)
+TARTALOM:
+# What to Watch For
+Injuries open the door for others. Mathieu Olivier is out for Columbus, while Kaiden Guhle and Chris Kreider are out for Montreal. That gives more room to players such as Oliver Kapanen, who has 7 goals and 5 assists, and Zachary Bolduc, who has 8 goals. For Columbus, Cole Sillinger has 7 goals and 6 assists.
+
+## Columbus Blue Jackets Injury Report
+
+Mathieu Olivier – Upper Body (Out) – The Columbus Blue Jackets said on Thursday (Nov. 26) that Olivier is week-to-week with an upper-body injury. [...] 
+
+# Montreal Canadiens Injury Report
+Kaiden Guhle – Upper Body (Out) – The Canadiens said on Thursday (Dec. 17) that Guhle will travel with the team for their upcoming three-game road trip, per Stu Cowan of The Montreal Gazette.  
+Ivan Demidov – Undisclosed (Out) – The Canadiens said on Thursday (Dec. 17) that Demidov will travel with the team for their upcoming three-game road trip, per Stu Cowan of The Montreal Gazette. [...] Chris Kreider – Leg (Out) – The Canadiens said on Thursday (Dec. 17) that Kreider will travel with the team for their upcoming three-game road trip, per Stu Cowan of The Montreal Gazette.
 ----------------------------------------
 FORRÁS: Canadiens vs. Blue Jackets Prediction, Odds & Props (Dec 22) | OPTIMAL (https://www.optimal-bet.com/nhl/games/d16edabb-38b5-47aa-ac91-5118bfcf1777/canadiens-at-blue-jackets-2026-12-22)
 TARTALOM:
@@ -1861,32 +1852,21 @@ CBJ CBJ logo
 
 CBJ logo
 ----------------------------------------
-FORRÁS: Montreal Canadiens vs Columbus Blue Jackets Prediction, Picks & Odds | 12 Dec 2026 (https://www.sportsgambler.com/betting-tips/ice-hockey/montreal-canadiens-vs-columbus-blue-jackets-prediction-odds-2026-12-12)
+FORRÁS: NHL Game Preview: Montréal Canadiens at Columbus Blue Jackets with Line Combinations 12/22/2026 | Inside The Rink (https://insidetherink.com/nhl-game-preview-montreal-canadiens-at-columbus-blue-jackets-with-line-combinations-12-22-2026)
 TARTALOM:
-# Montreal Canadiens vs Columbus Blue Jackets Prediction, Picks & Odds / 12 Dec 2026
-## Montreal Canadiens vs Columbus Blue Jackets Preview
-### Starting Goalies
-Montreal Canadiens – Last 10 Games
-
-1 win, 7 losses and 2 overtime losses, averaging 1.8 goals from 28.5 shots on goal, with a 15.8% powerplay efficiency. The Habs have been giving up 3.4 goals from 23.5 shots, averaging 4.6 penalties with a penalty-killing efficiency of 82.6%. [...] Nick Suzuki is the top points scorer with 8 points, 3 goals and 5 assists, with Juraj Slafkovsky recording 7 points, 3 goals and 4 assists, in the past 10 games. Goalie Jacob Fowler have a 3.28 goal against average with a .868 save percentage.
-
-Columbus Blue Jackets – Last 10 Games [...] The Blue Jackets have 7 wins, 2 losses and 1 overtime loss, averaging 3.1 goals from 25.8 shots on goal, with a 16.1% powerplay efficiency. They have conceded 2.4 goals from 28.9 shots, averaging 3.4 penalties per game with a penalty-killing efficiency of 85.3%.
-
-The top points scorer is Zach Werenski with 12 points, 5 goals and 7 assists, while Matthew Knies is next in line after registering 9 points, 4 goals and 5 assists. Goalie Cam Talbot have a 2.32 GAA with a .908 SV%.
+# Players To Watch
+## Adam Fantilli — Columbus Blue Jackets
+Adam Fantilli scored twice on three shots last game. In the 2026-27 season he has 12 goals on 11.5 expected goals in ITR’s model, so his scoring looks earned rather than lucky. Notably, none of his 13 high-danger chances has gone in, so his goals have come from chances elsewhere; a shots-on-goal prop fits that profile.
+## Injury Report
+- Montréal Canadiens [...] - Ivan Demidov (RW) — Out, Undisclosed, expected back Saturday, Dec. 26
+  - Kaiden Guhle (D) — Injured Reserve, Upper Body
+  - Chris Kreider (LW) — Injured Reserve, Lower Body
+- Columbus Blue Jackets:
+- Kaiden Guhle (RW) — Injured Reserve, Upper Body
 ----------------------------------------
 FORRÁS: Canadiens vs Blue Jackets Odds | RotoWire (https://www.rotowire.com/betting/nhl/game/blue-jackets-vs-canadiens-odds-2026-12-22-2999391)
 TARTALOM:
 Odds Canadiens Blue Jackets Tuesday December 22, 2026 at 7:00 PM ET There are no bets available at the moment. Canadiens Injury Report Loading Canadiens Injuries... Blue Jackets Injury Report Loading Blue Jackets Injuries Canadiens Lineup G Jacob Fowler POWER PLAY #1 C Dylan Larkin LW Cole Caufield RW Juraj Slafkovsky LD Lane Hutson RD Nick Suzuki POWER PLAY #2 C Oliver Kapanen LW Zachary Bolduc RW Alexandre Texier LD Alex Newhook RD Noah Dobson Blue Jackets Lineup G Jet Greaves POWER PLAY #1 C
-----------------------------------------
-FORRÁS: Blue Jackets vs. Canadiens (Dec 29, 2026) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401893019/blue-jackets-canadiens)
-TARTALOM:
-# Columbus Blue Jackets @ Montreal Canadiens
-## Injury Report
-| Name, Pos | Status | Est. Return Date |
-|---|---|---|
-| RW | Day-To-Day | Dec 18 |
-| D | IR | Dec 22 |
-| LW | IR-LT | Jan 2 |
 ----------------------------------------
 
 
@@ -1895,14 +1875,14 @@ MECCS: [NHL] Detroit Red Wings vs Toronto Maple Leafs (UTC: 2026-12-23T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Detroit Red Wings: Ben Chiarot (Day-To-Day - Upper Body)
+- [ESPN Injury] Detroit Red Wings: Ben Chiarot (Out - Upper Body)
 - [ESPN Injury] Detroit Red Wings: Sam Montembeault (Injured Reserve - Lower Body)
 - [ESPN Injury] Detroit Red Wings: Mason Appleton (Injured Reserve - Undisclosed)
 - [ESPN Injury] Toronto Maple Leafs: Chris Tanev (Injured Reserve - Lower Body)
+- [ESPN Injury] Toronto Maple Leafs: Miles Wood (Injured Reserve - Undisclosed)
 - [ESPN Injury] Toronto Maple Leafs: Marshall Rifai (Injured Reserve - Lower Body)
+- [ESPN Injury] Toronto Maple Leafs: Max Domi (Injured Reserve - Back)
 - [ESPN Injury] Toronto Maple Leafs: Cade Webber (Injured Reserve - Elbow)
-- [ESPN Injury] Toronto Maple Leafs: Elvis Merzlikins (Injured Reserve - Shoulder)
-- [ESPN Injury] Toronto Maple Leafs: William Villeneuve (Injured Reserve - Knee)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/tor/toronto-maple-leafs">Toronto Maple Leafs</a> (12-20-6, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/det/detroit-red-wings">Detroit Red Wings</a> (13-18-5, in the Atlantic Division)
@@ -1944,6 +1924,87 @@ MECCS: [NHL] Detroit Red Wings vs Toronto Maple Leafs (UTC: 2026-12-23T00:00Z)
               Maple Leafs: <a href="http://www.espn.com/nhl/player/_/id/5592/chris-tanev">Chris Tanev</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/4781709/cade-webber">Cade Webber</a>: out (elbow), <a href="http://www.espn.com/nhl/player/_/id/3151038/elvis-merzlikins">Elvis Merzlikins</a>: out (shoulder), Max Domi: out (back), <a href="http://www.espn.com/nhl/player/_/id
 
 
+FORRÁS: Maple Leafs at Red Wings: Note, Lines, Goalies, How to Watch - Yahoo Sports (https://sports.yahoo.com/nhl/articles/maple-leafs-red-wings-note-145419135.html)
+TARTALOM:
+# Maple Leafs at Red Wings: Note, Lines, Goalies, How to Watch
+Detroit Red Wings vs. Toronto Maple Leafs logos for the December 22, 2026 game, Red Wings projected lines
+
+The Detroit Red Wings (13-18-5) are home tonight to face the Atlantic Division rival Toronto Maple Leafs. The Red Wings have won three of their last four and have earned points in five of their last six games. Meanwhile, the Maple Leafs have lost five in a row and eight of their last nine.
+
+Where: Little Caesars Arena
+
+When: 7 p.m.
+
+TV/Radio: DSN /97.1 FM [...] Injury: Mason Appleton (undisclosed) won't play; Defenseman Ben Chiarot (undisclosed) questionable for today's game
+
+Alex DeBrincat — Andrew Finnie — Michael Brandsegg-Nygard
+
+Lucas Raymond— Andrew Copp — Viktor Arvidsson
+
+JT Compher — Kirby Dach – Keegan Kolesar
+
+Marco Kasper-Nate Danielson — Carter Mazur
+
+Albert Johansson— Moritz Seider
+
+Simon Edvinsson — Justin Faulk
+
+Anton Johansson — William Wallinder
+
+Michal Postava (Daniil Tarasov back up)
+
+Subs: John Gibson, Michael Rasmussen [...] Injuries: Max Domi (undisclosed), long-term IR; Marshall Rifai (lower body) one week; Chris Tanev (lower body) has missed 11 games but is now day-to-day. He is practicing.
+
+Jack Roslovic — Auston Matthews — Kirill Marchenko
+
+Nick Paul — John Tavares — Easton Cowan
+
+Gavin McKenna — Colton Sissons — William Nylander
+
+Brandon Duhaime — Teddy Blueger — Dakota Joshua
+
+Jake McCabe — Darren Raddysh
+
+Morgan Rielly — Troy Stecher
+
+Oliver Ekman-Larsson — Ben Danford
+----------------------------------------
+FORRÁS: Toronto Maple Leafs Injury Report (Dec 22): Who's Out (https://predictionengine.app/nhl-injuries/maple-leafs)
+TARTALOM:
+# Toronto Maple LeafsInjury Report
+Updated Tue, Dec 22, 11:20 AMET
+## 7 out or IRbefore TOR @ Red Wings
+- Elvis Merzlikins Elvis MerzlikinsGLTIRshoulderback ~Apr 2027
+- Max Domi Max DomiCLTIRbackback ~Sep 2027
+- Miles Wood Miles WoodLWLTIRundisclosedback ~Dec 30Reg. season: 54 GP · 8 G · 6 A · 14 PTS · 11:51 TOI
+- Cade Webber Cade WebberDIRelbowback ~Dec 26 [...] 
+## Maple Leafs injuries in context
+The Maple Leafs have seven players out on ESPN's injury report as of Dec 22 (four on injured reserve and three on long-term injured reserve), above the NHL median of 2.5, tied for the longest list in the NHL. In goal, Elvis Merzlikins (shoulder) is unavailable. William Villeneuve (knee), Elvis Merzlikins (shoulder) and Cade Webber (elbow) share the oldest entries, with no new ESPN note since Sep 29. [...] 
+## Next game: Toronto Maple Leafs@ Detroit Red Wings
+Tue, Dec 22, 7:00 PM ET
+
+Red Wings injury report
+
+Records, head to head, lineups and our pick for this gameGame page →
+
+Maple Leafs +120 / Red Wings -149The model has a side on this game.Unlock it with a subscription →
+
+## Maple Leafs2026-27outlook · 12-20-6, 30 pts
+
+From 20,000simulated seasons on a rating built from game results only.Every team's Stanley Cup odds →
+----------------------------------------
+FORRÁS: Maple Leafs vs. Red Wings: Where to Watch, TV Channel and Time (Dec. 22) (https://www.fubo.tv/news/nhl/toronto-maple-leafs-vs-detroit-red-wings-where-to-watch-december-22-2026)
+TARTALOM:
+# Detroit Red Wings Injury Report
+Ben Chiarot – Upper Body (Day To Day) – Chiarot is considered questionable heading into Tuesday’s (Dec. 22) matchup with Toronto, according to Ansar Khan of MLive.com  
+Mason Appleton – Undisclosed (Out) – The Detroit Red Wings placed F Mason Appleton on injured reserve on Friday (Dec. 4).  
+Samuel Montembeault – Lower-Body (Out) – The Detroit Red Wings said on Thursday (Dec. 17) that Montembeault was sent to the minors for conditioning. [...] 
+
+# Toronto Maple Leafs Injury Report
+Chris Tanev – Lower Body (Out) – The Maple Leafs reported on Saturday (Dec. 19) that Tanev is listed as day to day due to a lower body injury.  
+Cade Webber – Elbow (Out) – The Toronto Maple Leafs sent Webber to the minors on a conditioning loan on Saturday (Oct. 17). [...] William Villeneuve – Knee (Out) – The Toronto Maple Leafs placed D William Villeneuve on injured reserve and is recovering from knee surgery,.  
+Marshall Rifai – Lower Body (Out) – The Toronto Maple Leafs placed D Marshall Rifai on injured reserve on Thursday (Oct. 22) and is week-to-week.
+----------------------------------------
 FORRÁS: NHL Injury Report Today: Who Is Out for Every Game (https://www.scoresandstats.com/blog/nhl-injury-report)
 TARTALOM:
 # Goalies on the injury report
@@ -2036,37 +2097,6 @@ TARTALOM:
 | G | IR | Dec 31 |
 | C | IR | Dec 28 |
 ----------------------------------------
-FORRÁS: Red Wings visit the Maple Leafs in Atlantic Division action | FOX Sports (https://www.foxsports.com/articles/nhl/red-wings-visit-the-maple-leafs-in-atlantic-division-action)
-TARTALOM:
-# Red Wings visit the Maple Leafs in Atlantic Division action
-TOP PERFORMERS: Auston Matthews has 37 goals and 41 assists for the Maple Leafs. Calle Jarnkrok has four goals and three assists over the last 10 games.
-
-Dominik Kubalik has 20 goals and 23 assists for the Red Wings. David Perron has four goals and five assists over the past 10 games.
-
-LAST 10 GAMES: Maple Leafs: 5-3-2, averaging 3.2 goals, 5.4 assists, 3.3 penalties and 6.9 penalty minutes while giving up 2.8 goals per game. [...] Red Wings: 4-6-0, averaging 2.6 goals, 4.7 assists, 4.2 penalties and 8.5 penalty minutes while giving up 3.5 goals per game.
-
-INJURIES: Maple Leafs: Victor Mete: out (lower body), Erik Gustafsson: day to day (personal), Nicholas Robertson: out for season (shoulder), Noel Acciari: day to day (undisclosed), Ryan O'Reilly: out (finger), Bobby McMann: out (knee), Jake Muzzin: out for season (spine). [...] Red Wings: Filip Zadina: day to day (lower body), Michael Rasmussen: out (lower body), Mark Pysyk: out (achilles), Ville Husso: day to day (lower body), Robby Fabbri: out for season (lower body).
-
-\_\__
-
-The Associated Press created this story using technology provided by Data Skrive and data from Sportradar.
-
-National Hockey League
-
-National Hockey League
-
-Toronto Maple Leafs
-
-Toronto Maple Leafs
-
-Detroit Red Wings
-
-Detroit Red Wings
-
-Toronto Maple Leafs
-
-Toronto Maple Leafs
-----------------------------------------
 FORRÁS: Red Wings injury report & starting goalie, Dec 18 (https://lambonotincluded.com/nhl/teams/detroit-red-wings)
 TARTALOM:
 # Detroit Red Wingsinjury report and starting goalie
@@ -2115,104 +2145,6 @@ From ESPN probable goalies and DraftKings confirmations.All NHL goalies.
 - G Michal Postava #35
 - G Daniil Tarasov #80
 ----------------------------------------
-FORRÁS: Red Wings give Marco Kasper top-six minutes on wing after injury · Hockey.com (https://www.hockey.com/news/red-wings-give-marco-kasper-top-six-minutes-on-wing-after-injury-3tro71)
-TARTALOM:
-# Red Wings give Marco Kasper top-six minutes on wing after injury
-Kasper missed 17 games after getting hurt on opening night. He played 15:06 in his return against St. Louis on Tuesday and 14:12 against Florida on Thursday, when he scored his first goal of the season.
-
-After Friday’s practice, Kasper told the Red Wings’ website that he built up to playing again by skating and conditioning after the injury healed. Detroit selected him eighth overall in the 2022 NHL Draft.
-
-## Who's in, who's out
-
-Next: Tue., Dec. 22 vs. Maple Leafs [...] In goal: Michal Postava (Confirmed)Reported by Helene St. James
-
-Every club's lines and goalies
-- TORMaple Leafs at Red WingsDET
-Tue, Dec 22 · ·
-  
-  Game preview
-  
-  Who wins?
-  
-  A free pick in Pick'em. Change it until the game starts.
-----------------------------------------
-FORRÁS: Detroit Red Wings vs. Toronto Maple Leafs - December 22, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/toronto-maple-leafs-vs-detroit-red-wings-2026-12-22-18-30)
-TARTALOM:
-# Detroit Red Wings vs. Toronto Maple Leafs - December 22, 2026
-Maple Leafs logo Red Wings logo
-
-Little Caesars Arena
-
-Injuries logoC. Tanev-avatar
-
-C. Tanev
-
-C. Webber-avatar
-
-C. Webber
-
-E. Merzlikins-avatar
-
-E. Merzlikins
-
-M. Domi-avatar
-
-M. Domi
-
-M. Rifai-avatar
-
-M. Rifai
-
-M. Wood-avatar
-
-M. Wood
-
-W. Villeneuve-avatar
-
-W. Villeneuve
-
-Injuries logoJ. Gibson-avatar
-
-J. Gibson
-
-M. Appleton-avatar
-
-M. Appleton
-
-M. Rasmussen-avatar
-
-M. Rasmussen
-
-S. Montembeault-avatar
-
-S. Montembeault [...] 
-
-Team Comparison TOR logo DET logo
-
-TOR logo
-
-TOR
-
-DET
-
-DET logo
-
-League Rankings
-
-TOR logo
-
-DET DET logo
-
-DET logo
-
-Season Leaders TOR logoTOR avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
-
-TOR logo
-
-DET DET logo
-
-DET logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
-----------------------------------------
 
 
 ==================================================
@@ -2220,10 +2152,11 @@ MECCS: [NHL] Nashville Predators vs Winnipeg Jets (UTC: 2026-12-23T01:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Winnipeg Jets: Elias Salomonsson (Day-To-Day - Undisclosed)
-- [ESPN Injury] Winnipeg Jets: Kyle Connor (Day-To-Day - Undisclosed)
+- [ESPN Injury] Winnipeg Jets: Tyrel Bauer (Injured Reserve - Personal)
+- [ESPN Injury] Winnipeg Jets: Elias Salomonsson (Out - Lower Body)
 - [ESPN Injury] Winnipeg Jets: Nico Daws (Out - Undisclosed)
 - [ESPN Injury] Winnipeg Jets: Dylan DeMelo (Injured Reserve - Lower Body)
+- [ESPN Injury] Winnipeg Jets: Nick Bjugstad (Injured Reserve - Pectoral)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/wpg/winnipeg-jets">Winnipeg Jets</a> (18-15-5, in the Central Division) vs. <a href="http://www.espn.com/nhl/team/_/name/nsh/nashville-predators">Nashville Predators</a> (19-10-7, in the Central Division)
@@ -2525,32 +2458,17 @@ WPG logo
 
 NSH NSH logo
 
-NSH logo [...] 
-
-Season Leaders WPG logoWPG avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
-
-WPG logo
-
-NSH NSH logo
-
-NSH logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
+NSH logo
 ----------------------------------------
-FORRÁS: Jets vs. Predators: Where to Watch, TV Channel and Time (Dec. 22) (https://www.fubo.tv/news/nhl/winnipeg-jets-vs-nashville-predators-where-to-watch-december-22-2026)
+FORRÁS: NHL Starting Goalies - December 22, 2026 — SportsPredict (https://sportspredictapp.com/blog/nhl-starting-goalies)
 TARTALOM:
-# Winnipeg Jets at Nashville Predators Game Information
-Nashville’s December has been uneven. The Predators have collected seven points from seven games this month, and home losses to Columbus and Seattle included an 8-2 defeat to the Kraken. The penalty kill has held up, though. Nashville has allowed only 9 power-play goals, the fewest in the NHL, which matters against a Winnipeg team with scoring options. Filip Forsberg leads the Predators with 41 points (13 goals, 28 assists), and Steven Stamkos has 19 goals and 21 assists for 40 points. [...] 
-# What to Watch For
-Nashville has plenty of playmakers beyond its top two. Ryan O’Reilly has 36 points, and Roman Josi has 8 goals and 30 assists for 38. Jonathan Marchessault has 10 goals, and Mavrik Bourque has 4 goals and 14 assists for 18 points.
-
-## Nashville Predators Injury Report
-
-No injuries reported
-
-## Winnipeg Jets Injury Report
-
-Nick Bjugstad – Pectoral (Out) – The Jets placed F Nick Bjugstad on long-term injured reserve on Friday (Oct. 9). [...] Kyle Connor – Undisclosed (Day To Day) – Connor did not return to Sunday’s (Dec. 20) game against the Stars.  
-Elias Salomonsson – Undisclosed (Day To Day) – Salomonsson did not return to Sunday’s (Dec. 20) game against the Stars.  
-Dylan DeMelo – Lower Body (Out) – DeMelo returned to the ice for Thursday’s (Dec. 10) morning skate, but head coach Scott Arniel said that the defenseman is still ‘a ways away’ from returning to game action, per Ken Wiebe of The Winnipeg Free Press.
+# NHL Starting Goalies - December 22, 2026
+## Starting Goalies for December 22, 2026
+### Winnipeg Jets at Nashville Predators - 8:00 PM ET
+| Team | Goalie | Status | Season SV% | Season GAA | Recent SV% | Recent GAA | Opponent Shots/G | Saves Line | Best Over Price |
+|---|---|---|---|---|---|---|---|---|---|
+| Winnipeg Jets | Stuart Skinner | -- | .893 | 3.12 | -- | -- | 27.3 | -- | -- |
+| Nashville Predators | Juuse Saros | Confirmed | .908 | 2.62 | -- | -- | 26.8 | -- | -- |
 ----------------------------------------
 
 
@@ -2559,12 +2477,11 @@ MECCS: [NHL] Dallas Stars vs Calgary Flames (UTC: 2026-12-23T01:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Dallas Stars: Tyler Myers (Day-To-Day - Lower Body)
-- [ESPN Injury] Dallas Stars: Mikko Rantanen (Injured Reserve - Hand)
 - [ESPN Injury] Dallas Stars: Tyler Seguin (Injured Reserve - Lower Body)
+- [ESPN Injury] Dallas Stars: Mikko Rantanen (Injured Reserve - Hand)
 - [ESPN Injury] Dallas Stars: Radek Faksa (Injured Reserve - Lower Body)
 - [ESPN Injury] Dallas Stars: Matt Duchene (Injured Reserve - Abdomen)
-- [ESPN Injury] Calgary Flames: Zayne Parekh (Day-To-Day - Upper Body)
+- [ESPN Injury] Calgary Flames: Zayne Parekh (Out - Upper Body)
 - [ESPN Injury] Calgary Flames: Brennan Othmann (Injured Reserve - Upper Body)
 - [ESPN Injury] Calgary Flames: Kevin Bahl (Injured Reserve - Achilles)
 
@@ -2657,7 +2574,10 @@ No props posted yet
 
 ### Dallas Stars
 
-No props posted yet
+No props posted yet [...] 
+## Flames vs. Stars questions
+### Who is injured for Flames vs. Stars?
+Stars: Lian Bichsel (injured reserve), Matt Duchene (injured reserve), Radek Faksa (injured reserve), Tyler Myers (out), Tyler Seguin (injured reserve), Mikko Rantanen (day-to-day), Nils Lundkvist (day-to-day).
 ----------------------------------------
 FORRÁS: Calgary Flames at Dallas Stars December 22, 2026 - Dec 22, 2026 | NHL · SportBusy (https://www.sportbusy.com/games/nhl/14173933-calgary-flames-at-dallas-stars-2026-12-22)
 TARTALOM:
@@ -2845,6 +2765,7 @@ MECCS: [NHL] Minnesota Wild vs Los Angeles Kings (UTC: 2026-12-23T01:00Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Minnesota Wild: Yakov Trenin (Injured Reserve - Lower Body)
+- [ESPN Injury] Los Angeles Kings: Kevin Fiala (Out - Personal)
 - [ESPN Injury] Los Angeles Kings: Darcy Kuemper (Injured Reserve - Lower Body)
 
 [ESPN PREVIEW]:
@@ -3084,46 +3005,6 @@ TARTALOM:
 | 12/11/26 | @ | L5-2 |
 | 12/9/26 | vs | W6-3 |
 ----------------------------------------
-FORRÁS: Kings vs. Wild: Start Time, TV & Preview, Dec. 22, 2026 (https://insidetherink.com/stats/nhl/games/2026-12-22-kings-at-wild-2026020598)
-TARTALOM:
-# Los Angeles Kings at Minnesota Wild
-## Career numbers against each other
-### Wild vs. Kings
-| Wild vs. Kings: career numbers |  |  |  |  |  |
-|---|---|---|---|---|---|
-| Skater | GP | G | A | P | TOI |
-| Kirill Kaprizov L | 23 | 11 | 9 | 20 | 20:11 |
-| Matt Boldy L | 13 | 5 | 4 | 9 | 19:54 |
-| Quinn Hughes D | 22 | 3 | 17 | 20 | 25:10 |
-| Joel Eriksson Ek C | 28 | 11 | 4 | 15 | 17:29 |
-| Goalie | GP | W-L-OT | SV% | GAA | SO |
-| Jesper Wallstedt | 3 | 2-0-1 | .905 | 3.17 | 0 | [...] 
-Each player's career against the other club, from the NHL: each team's top four scorers this season and the goalie with the most starts, where they have faced the other team.
-
-## From Inside The Rink
-
-More: Kings news · Wild news
-
-## Game info
-
-Date
-
-Tuesday, December 22, 2026
-
-Start
-
-Arena
-
-Grand Casino Arena, St. Paul
-
-TV
-
-ESPN+, HULU, Disney+
-
-Team news
-
-Kings news · Wild news
-----------------------------------------
 FORRÁS: NHL Injury Report Today: Who Is Out for Every Game (https://www.scoresandstats.com/blog/nhl-injury-report)
 TARTALOM:
 # Goalies on the injury report
@@ -3135,6 +3016,22 @@ TARTALOM:
 | Los Angeles Kings | Darcy Kuemper | Injured Reserve | Lower Body | Dec 26 |
 | San Jose Sharks | Yaroslav Askarov | Injured Reserve | Hand | Dec 28 |
 ----------------------------------------
+FORRÁS: NHL Game Preview: Los Angeles Kings at Minnesota Wild with Line Combinations 12/22/2026 | Inside The Rink (https://insidetherink.com/nhl-game-preview-los-angeles-kings-at-minnesota-wild-with-line-combinations-12-22-2026)
+TARTALOM:
+# Minnesota Wild News & Notes
+Minnesota went 3-for-3 on the power play for its third straight win. Kirill Kaprizov returned from a lower-body injury Saturday, though Montreal beat the Wild.
+
+## Los Angeles Kings Projected Lines
+
+Full Los Angeles Kings lines, ice time and changes › [...] 
+# Players To Watch
+## Joel Eriksson Ek — Minnesota Wild
+Joel Eriksson Ek leads the Wild’s listed skaters with 39 high-danger chances in the 2026-27 season and has scored on none of them. ITR’s expected-goals model has him at 19.5 expected goals against 14 actual, 5.5 short. His 55.2% Corsi-for at 5v5 says the process is sound. For fantasy managers, he looks like a buy-low candidate due a bounce.
+## Injury Report
+- Los Angeles Kings [...] - Darcy Kuemper (G) — Injured Reserve, Lower Body, expected back Saturday, Dec. 26
+- Minnesota Wild
+  - Yakov Trenin (C) — Injured Reserve, Lower Body, expected back Saturday, Feb. 20
+----------------------------------------
 
 
 ==================================================
@@ -3142,7 +3039,6 @@ MECCS: [NHL] Anaheim Ducks vs Vegas Golden Knights (UTC: 2026-12-23T02:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Anaheim Ducks: Ryan Poehling (Day-To-Day - Upper Body)
 - [ESPN Injury] Anaheim Ducks: Jeff Malott (Injured Reserve - Lower Body)
 - [ESPN Injury] Anaheim Ducks: Troy Terry (Out - Lower Body)
 - [ESPN Injury] Anaheim Ducks: Tim Washe (Injured Reserve - Hamstring)
@@ -3284,6 +3180,27 @@ Game day: all games on Dec 22.
 
 How the game changed, told through the numbers.
 ----------------------------------------
+FORRÁS: Golden Knights vs. Ducks Time, TV & Live Stream – 12/22/2026 | AM 570 LA Sports (https://am570lasports.iheart.com/content/2026-12-22-golden-knights-vs-ducks-time-tv-live-stream-12222026)
+TARTALOM:
+# Golden Knights vs. Ducks Injury Report
+#### Golden Knights
+
+Victor Olofsson: Day-To-Day (Undisclosed),
+
+Brett Howden: Out (Arm)
+
+#### Ducks
+
+Jeff Malott: Out (Lower Body),
+
+Ryan Poehling: Day-To-Day (Upper Body),
+
+Tim Washe: Out (Hamstring),
+
+Troy Terry: Out (Lower Body)
+
+Sign up for HBO Max to watch the Golden Knights play Ducks.
+----------------------------------------
 FORRÁS: Golden Knights vs. Ducks Time, TV & Live Stream – 12/22/2026 | San Diego Sports 760 (https://1360sports.iheart.com/content/2026-12-22-golden-knights-vs-ducks-time-tv-live-stream-12222026)
 TARTALOM:
 # Golden Knights vs. Ducks Injury Report
@@ -3304,6 +3221,25 @@ Ryan Poehling: Day-To-Day (Upper Body),
 Troy Terry: Out (Lower Body)
 
 Sign up for HBO Max to watch the Golden Knights take on Ducks.
+----------------------------------------
+FORRÁS: Vegas visits Anaheim after Marner's 2-goal game - ABC News (https://abcnews.com/Sports/wireStory/vegas-visits-anaheim-after-marners-2-goal-game-139114790)
+TARTALOM:
+# Vegas visits Anaheim after Marner's 2-goal game
+BOTTOM LINE: The Vegas Golden Knights visit the Anaheim Ducks after Mitchell Marner's two-goal game against the Carolina Hurricanes in the Golden Knights' 4-1 win.
+
+Anaheim is 9-6-1 against the Pacific Division and 17-18-3 overall. The Ducks are fourth in NHL play with 137 total goals (averaging 3.6 per game).
+
+Vegas is 20-8-9 overall and 5-3-2 against the Pacific Division. The Golden Knights have a 3-2-4 record in games they have more penalties than their opponent. [...] Tuesday's game is the second meeting between these teams this season. The Ducks won the last meeting 4-3.
+
+TOP PERFORMERS: Mikael Granlund has scored 10 goals with 28 assists for the Ducks. Cutter Gauthier has five goals and four assists over the past 10 games.
+
+Mark Stone has 14 goals and 17 assists for the Golden Knights. William Karlsson has six goals and two assists over the last 10 games. [...] 
+## Congress overrides Trump veto of 2nd Epstein Files Transparency Act
+LAST 10 GAMES: Ducks: 5-3-2, averaging 3.4 goals, 5.7 assists, 3.3 penalties and 8.3 penalty minutes while giving up 3.5 goals per game.
+
+Golden Knights: 5-1-4, averaging 3.7 goals, 6.5 assists, 3.6 penalties and 8.3 penalty minutes while giving up 2.6 goals per game.
+
+INJURIES: Ducks: Jeff Malott: out (lower body), Tim Washe: out (hamstring), Ryan Poehling: day to day (upper body), Troy Terry: out (lower body).
 ----------------------------------------
 FORRÁS: Anaheim Ducks vs. Vegas Golden Knights - December 22, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/vegas-golden-knights-vs-anaheim-ducks-2026-12-22-21-00)
 TARTALOM:
@@ -3411,34 +3347,18 @@ Jack Eichel Cutter Gauthier Mark Stone Cutter Gauthier Mitch Marner Jackson LaCo
 
 Goals, assists, penalties and the boxscore appear here at puck drop and update while the game is on.
 ----------------------------------------
-FORRÁS: Anaheim Ducks goalie Lukas Dostal sidelined for two to three weeks with upper-body injury - Yahoo Sports (https://sports.yahoo.com/articles/anaheim-ducks-goalie-lukas-dostal-221714083.html)
+FORRÁS: NHL Game Preview: Vegas Golden Knights at Anaheim Ducks with Line Combinations 12/22/2026 | Inside The Rink (https://insidetherink.com/nhl-game-preview-vegas-golden-knights-at-anaheim-ducks-with-line-combinations-12-22-2026)
 TARTALOM:
-Story byAssociated Press [...] 
-
-# Anaheim Ducks goalie Lukas Dostal sidelined for two to three weeks with upper-body injury
-- Story byAssociated Press
-- Anaheim Ducks goalie Lukas Dostal sidelined for two to three weeks with upper-body injury [...] 
-## Golden Knights Ducks Hockey
-2 / 3
-
-## Mammoth Ducks Hockey
-
-Anaheim Ducks defenseman Radko Gudas, right, celebrates with teammate goaltender Lukas Dostal after defeating the Utah Mammoth in an NHL hockey game Monday, Nov. 17, 2025, in Anaheim, Calif. (AP Photo/Gregory Bull)
-
-(ASSOCIATED PRESS)
-
-3 / 3
-----------------------------------------
-FORRÁS: Petr Mrazek, Anaheim Ducks, G - News, Stats, Bio - CBS Sports (https://www.cbssports.com/nhl/players/1769721/petr-mrazek)
-TARTALOM:
-# Top Petr Mrazek News
-Mrazek underwent season-ending hip surgery Tuesday.
-  
-  Mrazek's campaign with the Ducks ends with a 3-5-0 record, a 4.07 GAA and an .858 save percentage in 10 appearances. Given his lengthy injury history and the severity of a hip surgery, the 34-year-old goalie may not be ready to play at the start of the 2026-27 campaign. He'll likely also face reduced demand during free agency since he'll be coming off an injury and has seen his performance decline in recent years.
-----------------------------------------
-FORRÁS: Vegas Golden Knights vs. Anaheim Ducks Live Updates, Score, and Play-by-play - December 22, 2026 - CBS Sports (https://www.cbssports.com/nhl/gametracker/live/NHL_20261222_LV@ANA)
-TARTALOM:
-not listed, please contact your TV provider. All Providers Xfinity More live games and exclusives Log Out Connect TV Provider More live games & exclusives Log Out Connect LV Vegas LV Golden Knights TNT Wed Dec 23 2:30 AM ANA Anaheim ANA Ducks Expert Picks Expert Picks Tweets LV Golden Knights ANA Ducks 1 2 3 T Vegas LV -- - - - Anaheim ANA -- - - - Honda Center Anaheim, CA TEAM STATS Golden Knights 3.31 GF AVG 2.85 GA AVG 29.40 Power Play Ducks 3.63 GF AVG 3.68 GA AVG 33.30 Power Play INJURIES [...] INJURIES PLAYERS INJURY EXPECTED RETURN Alex Pietrangelo ( D ) Hip 06-30-2027 Expected to be out until at least Jul 1 Brett Howden ( C ) Arm 01-06-2027 Expected to be out until at least Jan 7 Victor Olofsson ( LW ) Undisclosed 12-20-2026 Expected to be out until at least Dec 21 INJURIES PLAYERS INJURY EXPECTED RETURN Troy Terry ( RW ) Lower Body 12-26-2026 Expected to be out until at least Dec 27 Jeff Malott ( LW ) Lower Body 12-26-2026 Expected to be out until at least Dec [...] 27 Tim Washe ( C ) Hamstring 12-26-2026 Expected to be out until at least Dec 27 Expert Picks Subscriber Content All times are US/Eastern. Around the Web Promoted by Taboola Hide All Games NHL Scores Live
+# Players To Watch
+## Cutter Gauthier — Anaheim Ducks
+Cutter Gauthier has 29 goals in the 2026-27 season, but ITR’s expected-goals model credits him with 15.9, a gap of 13.1. Only 6 of those goals came from his 21 high-danger chances. His finishing is running far ahead of the chances he gets, and that kind of run usually cools, so anyone backing his goal props should expect some regression.
+## Injury Report
+- Vegas Golden Knights [...] - Brett Howden (C) — Injured Reserve, Arm, expected back Thursday, Jan. 7
+- Anaheim Ducks
+  - Ryan Poehling (C) — Day-To-Day, Upper Body
+  - Jeff Malott (LW) — Injured Reserve, Lower Body, expected back Sunday, Dec. 27
+  - Troy Terry (RW) — Out, Lower Body, expected back Sunday, Dec. 27
+  - Tim Washe (C) — Injured Reserve, Hamstring, expected back Sunday, Dec. 27
 ----------------------------------------
 
 
@@ -3667,18 +3587,6 @@ Kokko was making his second consecutive start after being called up from the Coa
 
 For San Jose, the victory demonstrated its ability to capitalize on offensive opportunities and maintain pressure late in games. For Seattle, protecting leads and sustaining defensive consistency will remain key areas of focus heading into the rematch.
 ----------------------------------------
-FORRÁS: Sharks Rally Past Kraken 5–4 in Overtime After Third-Period Comeback (https://thehockeynews.com/nhl/seattle-kraken/game-day/sharks-rally-past-kraken-5-4-in-overtime-after-third-period-comeback)
-TARTALOM:
-# Sharks Rally Past Kraken 5–4 in Overtime After Third-Period Comeback
-## First Period: Kraken Strike Early
-Imagn Images
-
-Seattle's momentum took a hit when Mackie Samoskevich left the game with an apparent upper-body injury and did not return.
-
-San Jose responded with a goal from Tyler Toffoli, who beat Seattle goaltender Nikke Kokko with a wrist shot to cut into the Kraken's lead.
-
-Kokko was making his second consecutive start after being called up from the Coachella Valley Firebirds while Philipp Grubauer remains sidelined with an injury.
-----------------------------------------
 FORRÁS: Sharks Host Kraken After Uneven Road Trip in San Jose (https://bsinews.id/en/sharks-host-kraken-san-jose)
 TARTALOM:
 # Sharks Host Kraken After Uneven Road Trip in San Jose
@@ -3694,6 +3602,35 @@ TARTALOM:
 | Winnipeg Jets | Nico Daws | Out | Undisclosed | Dec 26 |
 | Los Angeles Kings | Darcy Kuemper | Injured Reserve | Lower Body | Dec 26 |
 | San Jose Sharks | Yaroslav Askarov | Injured Reserve | Hand | Dec 28 |
+----------------------------------------
+FORRÁS: San Jose Sharks at Seattle Kraken, Dec 22, 2026: Time & TV (https://www.nhlschedule.org/games/2026020599/san-jose-sharks-at-seattle-kraken)
+TARTALOM:
+# San Jose Sharks at Seattle Kraken — Dec 22, 2026
+## Goalie comparison · 2026-27 · Regular season · starters not confirmed
+| Goalie comparison · 2026-27 · Regular season · starters not confirmed |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Team | Goalie | GP | W–L–OT | GAA | SV% | SO |
+| SJS | Yaroslav Askarov | 26 | 10-12-2 | 3.36 | .887 | 0 |
+| SJS | Alex Nedeljkovic | 14 | 7-6-1 | 3.67 | .878 | 0 |
+| SEA | Philipp Grubauer | 18 | 7-5-3 | 3.00 | .898 | 0 |
+| SEA | Joey Daccord | 18 | 6-8-1 | 3.89 | .874 | 0 | [...] 
+### Skater season statistics · 2026-27 · Regular season
+| Skater season statistics · 2026-27 · Regular season |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| SJS | M. Kesselring | D | 37 | 0 | 8 | 8 | 19:07 |
+| SEA | C. Fleury | D | 8 | 0 | 1 | 1 | 12:46 |
+| SJS | D. Orlov | D | 38 | 3 | 18 | 21 | 17:35 |
+| SEA | C. Stephenson | C | 33 | 3 | 14 | 17 | 18:10 |
+| SEA | M. Beniers | C | 33 | 11 | 14 | 25 | 18:34 |
+| SJS | T. Dellandrea | C | 26 | 0 | 3 | 3 | 12:42 | [...] 
+### Goalie season statistics · 2026-27 · Regular season
+| Goalie season statistics · 2026-27 · Regular season |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Team | Goalie | GP | W | L | OT | GAA | SV% | Saves | Shots faced | SO |
+| SEA | P. Grubauer | 18 | 7 | 5 | 3 | 3.00 | .898 | 423 | 471 | 0 |
+| SEA | J. Daccord | 18 | 6 | 8 | 1 | 3.89 | .874 | 374 | 428 | 0 |
+| SJS | Y. Askarov | 26 | 10 | 12 | 2 | 3.36 | .887 | 649 | 732 | 0 |
+| SJS | A. Nedeljkovic | 14 | 7 | 6 | 1 | 3.67 | .878 | 360 | 410 | 0 |
 ----------------------------------------
 
 
