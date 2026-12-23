@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-23 20:30 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-23 23:42 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 15 (Összes hátralévő: 15)
 
 ==================================================
@@ -52,6 +52,44 @@ MECCS: [NBA] Atlanta Hawks vs Detroit Pistons (UTC: 2026-12-24T00:00Z)
               Pistons: 5-5, averaging 110.4 points, 36.8 rebounds, 28.9 assists, 9.2 steals and 4.8 blocks per game while shooting 46.9% from the 
 
 
+FORRÁS: Pistons vs. Hawks Injury Report – Dec. 23 | iHeart Sports (https://sports.iheart.com/content/2026-12-23-pistons-vs-hawks-injury-report-dec-23)
+TARTALOM:
+Photo: Patrick Smith / Getty Images Sport / Getty Images
+
+As they gear up to meet the Detroit Pistons (17-12) on Wednesday, Dec. 23 at State Farm Arena, with the opening tip at 7 p.m. ET, the Atlanta Hawks (17-11) have six players currently listed on the injury report. The Pistons' injury report has three players on it. [...] 
+# Pistons vs. Hawks Game Info
+- When: Wednesday, December 23, 2026 at 7 p.m. ET
+- Where: State Farm Arena in Atlanta, Georgia
+- TV:
+- Live stream: Watch this game on Fubo (Regional restrictions may apply)
+### Hawks' Injury Report
+
+Hawks Injuries:
+
+Jalen Johnson: Out (Ankle),
+
+Henri Veesaar: Out For Season (Knee),
+
+Mouhamed Gueye: Out (Foot),
+
+C.J. McCollum: Out (Calf),
+
+Aaron Wiggins: Out (Achilles),
+
+Asa Newell: Out (Toe) [...] 
+# Hawks Stats
+Looking for officially licensed NBA gear? Fanatics has jerseys, hats, apparel, memorabilia, trading cards, collectibles and more.
+
+### Pistons' Injury Report
+
+Pistons Injuries:
+
+Taurean Prince: Out (Knee),
+
+Cade Cunningham: Out (Knee),
+
+Jalen Duren: Day-To-Day (Hamstring)
+----------------------------------------
 FORRÁS: Pistons vs Hawks (Dec 23): Time, TV Channel & Injuries (https://darimarket.us/learn/strategy/pistons-vs-hawks-tonight-time-tv-injuries-december-23-2026)
 TARTALOM:
 DARIMARKET Team
@@ -207,15 +245,7 @@ DET logo
 
 ATL ATL logo
 
-ATL logo [...] 
-
-Season Leaders DET logoDET avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
-
-DET logo
-
-ATL ATL logo
-
-ATL logoavataravataravataravataravataravataravataravataravataravatar
+ATL logo
 ----------------------------------------
 FORRÁS: Atlanta Hawks Deal with Frustrating Injury News vs. Detroit Pistons - Yahoo Sports (https://sports.yahoo.com/nba/articles/atlanta-hawks-deal-frustrating-injury-020807672.html)
 TARTALOM:
@@ -300,13 +330,6 @@ F- Ausar Thompson
 F- Bojan Bogdanovic
 
 C- Marvin Bagley II
-----------------------------------------
-FORRÁS: Detroit Pistons Vs. Atlanta Hawks Injury Report: Cunningham Probable - Yahoo Sports (https://sports.yahoo.com/articles/detroit-pistons-vs-atlanta-hawks-202306980.html)
-TARTALOM:
-# Detroit Pistons Vs. Atlanta Hawks Injury Report: Cunningham Probable
-On the flip side, the Pistons are still without Jalen Duren as the 23-year old All-Star continues to recover from a strained right hamstring, though the team is expected to provide some information on his return very soon. Duren has been out of action for about a month now, so Detroit would welcome his impact back in the lineup as soon as he's healthy enough to contribute. [...] Similarly, the Pistons will be without Duncan Robinson for today's Eastern Conference matchup as he rehabs a lingering left quad strain, so Detroit will be without two key starters for the Sunday contest. Robinson has been one of the Pistons' most important scorers amid Duren's lengthy injury, but his health concern is believed to be minor in nature.
-
-Additionally, both Taurean Prince and rookie Ebuka Okorie are both out with different ailments. [...] On the other side of the matchup, the Hawks are dealing with their own injury concerns since they have five players who are unable to suit up as well with C.J. McCollum leading the way. McCollum, who has a left calf strain, joins Mouhamed Gueye (left foot fracture), Jock Landale (right toe sprain), Asa Newell (left toe surgery) and Henry Vasser (torn right ACL) on the bench for today's game, which will decide who moves forward in third place of the Eastern Conference.
 ----------------------------------------
 
 
@@ -420,6 +443,24 @@ For more NBA content, follow Mack Baltes on X @MackBaltes and check out the Bask
 
 This article originally appeared on Rookie Wire: Hornets vs. Magic: How to watch, projected lineups and more
 ----------------------------------------
+FORRÁS: NBA Starting Lineups - December 23, 2026 — SportsPredict (https://sportspredictapp.com/blog/nba-starting-lineups)
+TARTALOM:
+# NBA Starting Lineups - December 23, 2026
+## Starting Lineups for December 23, 2026
+### Charlotte Hornets at Orlando Magic - 7:00 PM ET [...] 
+| Starter | Injury Report |
+|---|---|
+| Coby White | -- |
+| Grayson Allen | -- |
+| Brandon Miller | -- |
+| Naz Reid | -- |
+| Ryan Kalkbrenner | -- | [...] 
+| Jalen Suggs | -- |
+| Desmond Bane | -- |
+| Tristan da Silva | -- |
+| Wendell Carter Jr. | -- |
+| Nikola Vučević | -- |
+----------------------------------------
 FORRÁS: Orlando Magic Injury Report & Lineup Tonight (https://whosstarting.com/nba/team/orlando-magic)
 TARTALOM:
 Orlando Magic
@@ -443,18 +484,6 @@ Injuries as of Dec 23, 6:14 AM ET.
 See tonight's NBA lineups
 
 Coach the Orlando Magic [...] 
-## Orlando Magic Injury Report
-### Out
-Source: ESPN, as of Dec 23, 6:14 AM ET.
-
-## Orlando Magic Last 5 Games
-
-Season: 15-13 in 28 games · 109.4 PPG scored, 108.5 allowed
-1. Dec 21vs Sacramento KingsW 136-103
-2. Dec 19at Atlanta HawksL 91-99
-3. Dec 18at Brooklyn NetsW 101-97
-4. Dec 16vs Cleveland CavaliersL 112-130
-5. Dec 14vs Philadelphia 76ersW 133-101 [...] 
 ## Orlando Magic Schedule
 1. vs Charlotte HornetsWed, Dec 23, 7:00 PM ET
 ### Later games
@@ -492,48 +521,9 @@ Open a player for lines, projections and game logs [...]
 ### Who is injured for Hornets vs. Magic?
 Hornets: Kon Knueppel (out). Magic: Franz Wagner (out), Goga Bitadze (out), Izaiyah Nelson (out), Jonathan Isaac (out
 ----------------------------------------
-FORRÁS: Hornets vs Magic (Dec 23): Time, TV Channel & Injuries (https://darimarket.us/learn/strategy/hornets-vs-magic-tonight-time-tv-injuries-december-23-2026)
-TARTALOM:
-DARIMARKET Team
-
-# Hornets vs Magic Wednesday: time, TV, injuries and key player stats (Dec 23)
-
-The Charlotte Hornets play at the Orlando Magic on Wednesday, December 23 at 7:00 PM ET at Kia Center. TV/stream: NBA League Pass. Records going in: Charlotte Hornets 10-18, Orlando Magic 15-13 (ESPN, as of December 23, 2026, 11:06 AM ET). Injury statuses below are as of Wed Dec 23, 11:06 AM ET. [...] 
-## Game time and TV
-- Start: Wednesday, December 23 at 7:00 PM ET
-- TV/stream: NBA League Pass
-- Venue: Kia Center (Orlando)
-- Home team: Orlando Magic
-## Injury report as of Wed Dec 23, 11:06 AM ET
-
-Charlotte Hornets (ESPN injury report)
-- Kon Knueppel (G): Out, Hamstring
-- Moussa Diabate (F): Out, Concussion
-Orlando Magic (ESPN injury report) [...] 
-- Franz Wagner (F): Out, Ankle
-- Goga Bitadze (C): Out, Pectoral
-- Izaiyah Nelson (F): Out, Ankle
-- Jonathan Isaac (F): Out, Knee
-- Noah Penda (F): Out, Hamstring
-- Paolo Banchero (F): Out, Ankle
-Statuses can change before the game. ESPN's injury report has the latest.
-
-## Last 5 results
-
-Hornets (10-18)
-- Dec 14 vs TOR: W 110-99
-- Dec 16 vs LAC: W 109-86
-- Dec 18 vs OKC: W 121-109
-- Dec 19 vs POR: L 108-119
-- Dec 21 vs PHI: W 107-96
-Magic (15-13)
-----------------------------------------
 FORRÁS: Charlotte Hornets Injury Report 2026-27: Who Is Out vs Hawks (https://statz.ai/nba/teams/charlotte-hornets/injuries)
 TARTALOM:
 # Charlotte Hornets injury report and the Hawks injuries
-Their next game is at the Atlanta Hawks on Saturday 26 December 2026, who list 7 players: Henri Veesaar (Out, expected back 1 Jul), Mouhamed Gueye (Out, expected back 7 Jan), Asa Newell (Out, expected back 17 Mar), CJ McCollum (Out, expected back 26 Dec), Jalen Johnson (Out, expected back 26 Dec), Aaron Wiggins (Out, expected back 10 Jan) and Rafael Castro (Questionable). The report was last updated Tuesday 22 December at 5:20 PM ET.
-
-Updated Tue, Dec 22 5:20 PM ET [...] 
 ## Charlotte Hornets injury report
 Injury/Illness - Left Hamstring Strain (2026-12-23, CHA@ORL). Prior reporting (2026-12-20): Knueppel (hamstring) is listed as out for Monday's game against the 76ers. Knueppel has appeared in only one game this season, logging six minutes in the 114-104 loss to Brooklyn on Nov. 4. The 21-year-old hasn't been on the floor since then, so until there is another update regarding his condition, he should be considered week-to-week.
   
@@ -567,12 +557,11 @@ MECCS: [NBA] Washington Wizards vs Cleveland Cavaliers (UTC: 2026-12-24T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Washington Wizards: Anthony Davis (Day-To-Day - Back)
+- [ESPN Injury] Washington Wizards: Anthony Davis (Out - Back)
 - [ESPN Injury] Washington Wizards: Tristan Vukcevic (Out - Hip)
 - [ESPN Injury] Washington Wizards: Justin Champagnie (Out - Foot)
 - [ESPN Injury] Washington Wizards: Jamir Watkins (Out - Knee)
 - [ESPN Injury] Cleveland Cavaliers: Jaylon Tyson (Out - Ankle)
-- [ESPN Injury] Cleveland Cavaliers: Peyton Watson (Day-To-Day - Back)
 - [ESPN Injury] Cleveland Cavaliers: Nae'Qwan Tomlin (Out - Back)
 
 [ESPN PREVIEW]:
@@ -617,25 +606,8 @@ MECCS: [NBA] Washington Wizards vs Cleveland Cavaliers (UTC: 2026-12-24T00:00Z)
 
 FORRÁS: Washington Wizards Depth Chart and Starting Lineup 2026-27 (https://statz.ai/nba/teams/washington-wizards/depth-chart)
 TARTALOM:
-Washington Wizards
-
 # Washington Wizards depth chart and starting lineup 2026-27
-
-Updated Dec 21 at 5:20 PM ET.
-
-Washington Wizards logo Southeast · 4th
-
--6.4Net pts
-
-27thOffense
-
-20thDefense
-
-401.00xTitle odds
-
-NextHWed 7:00 PM ET
-
-CLE Cavaliers [...] 
+CLE Cavaliers
 
 The Washington Wizards expected starting lineup against the Cleveland Cavaliers on Wednesday 23 December 2026 is Trae Young (G), KyShawn George (F), Alexandre Sarr (C), AJ Dybantsa (F) and Anthony Davis (F-C). First off the bench: Bilal Coulibaly, Will Riley, Tre Johnson and Khris Middleton. Out: Tristan Vukcevic, Jamir Watkins and Justin Champagnie. The five comes from recent starts, minus anyone ruled out; minutes are projected for the game. [...] 
 ## Team Outlook
@@ -646,6 +618,48 @@ Read the analysis:Wizards lean on five starters with a thin bench behind them
 ## Who is in the Washington Wizards starting lineup?
 
 The Washington Wizards have 5 expected starters against the Cleveland Cavaliers on Wednesday 23 December 2026: Trae Young (G), KyShawn George (F), Alexandre Sarr (C), AJ Dybantsa (F) and Anthony Davis (F-C). Confirmed lineups come about 30 minutes before tip-off; this five allows for everyone on the injury report.
+----------------------------------------
+FORRÁS: Cavaliers at Wizards Prediction and Odds: December 23, 2026 - OG.com (https://og.com/learn/cavaliers-at-wizards-prediction-dec-23-2026)
+TARTALOM:
+# Cleveland Cavaliers at Washington Wizards prediction and lineups for Dec. 23, 2026
+Cleveland won that October 28 meeting 121-111, the first of three scheduled regular season games between the teams. The rematch arrives with Peyton Watson listed as out for the Cavaliers and three Wizards out, with two more questionable. Two moving injury lists make it a useful test of how prediction markets absorb new information.
+
+This article is for informational purposes only and should not be construed as financial or investment advice. Past performance does not guarantee future results. [...] 
+## What is the latest team news?
+### What is the latest on the Wizards?
+Tristan Vukcevic (hip) is out and expected back around December 26. Justin Champagnie (foot surgery) and Jamir Watkins (knee surgery) are out long term.
+
+Tre Johnson (knee) and Will Riley (toe) were listed as questionable for Tuesday's game against Toronto, so their Wednesday status depends on how they come through it. [...] 
+## What are the projected starting lineups?
+### How could the Cavaliers line up?
+This projection repeats Monday's starting group and assumes Watson stays out. Watson, who started the October meeting, would be the alternative to Merrill if he is cleared. Thomas Bryant played 17 minutes off the bench on Monday.
+
+### How could the Wizards line up?
+
+Projected starting five:
+- Trae Young
+- Kyshawn George
+- AJ Dybantsa
+- Anthony Davis
+- Alex Sarr
+----------------------------------------
+FORRÁS: NBA Starting Lineups - December 23, 2026 — SportsPredict (https://sportspredictapp.com/blog/nba-starting-lineups)
+TARTALOM:
+# NBA Starting Lineups - December 23, 2026
+## Starting Lineups for December 23, 2026
+### Cleveland Cavaliers at Washington Wizards - 7:00 PM ET [...] 
+| Starter | Injury Report |
+|---|---|
+| James Harden | -- |
+| Donovan Mitchell | -- |
+| Sam Merrill | -- |
+| Evan Mobley | -- |
+| Jarrett Allen | -- | [...] 
+| Trae Young | -- |
+| Kyshawn George | -- |
+| AJ Dybantsa | -- |
+| Anthony Davis | -- |
+| Alex Sarr | -- |
 ----------------------------------------
 FORRÁS: Cleveland Cavaliers Injury Report Today: Who Is Out vs Wizards (https://statz.ai/nba/teams/cleveland-cavaliers/injuries)
 TARTALOM:
@@ -703,204 +717,49 @@ Washington’s path to an upset runs through home-court energy and the depth of 
 
 A late injury to a key player on either side could shift the momentum. Washington's questionable players, including Tre Johnson and Will Riley, could open gaps that Cleveland exploits. Conversely, a Cleveland injury could level the field.
 ----------------------------------------
-FORRÁS: Cavaliers vs. Wizards (Dec 23, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401910174)
+FORRÁS: Cavaliers at Wizards: Odds & Props, Dec 23 | Probetrics (https://www.probetrics.com/nba/games/337489)
+TARTALOM:
+# Cavaliers at Wizards: NBA, Dec 23, 2026
+## Injury report
+WAS3 out · 1 questionable or day-to-day
+* AJ DybantsaAnkle · back Oct 24Out
+* Jamir WatkinsKnee · back Apr 2Out
+* Tristan VukcevicHip · back Nov 2Out
+* Felix OkparaIllness · back Oct 23Day-To-Day
+The current report, a live snapshot.
+
+## Injury newsOne row per player: his latest change on the report as we saw it, and the statuses he went through. A timeline of the report, not a forecast.◷History
+
+CLE [...] 
+1. ○Khalifa DiopOff the report (was Out)Day-To-Day → Out19 h ago
+2. ○Nae'Qwan TomlinOff the report (was Out)Day-To-Day → Out19 h ago
+3. ○Jarrett AllenOff the report (was Day-To-Day)20 h ago
+Show 3 moreShow fewer
+1. ○Sam MerrillOff the report (was Day-To-Day)45 h ago
+2. ○James HardenOff the report (was Day-To-Day)Oct 11
+3. ○Peyton WatsonOff the report (was Day-To-Day)Oct 8
+WAS [...] 
+1. ▼Felix OkparaListed Day-To-Day · IllnessStill listed21 h ago
+2. ▼AJ DybantsaRuled out (was Day-To-Day) · AnkleDay-To-Day → Out → Day-To-Day → OutStill listed26 h ago
+3. ▼Tristan VukcevicListed Out · HipStill listedOct 1
+Show 5 moreShow fewer
+----------------------------------------
+FORRÁS: Cavaliers vs. Wizards (Dec 23, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401910174/cavaliers-wizards)
 TARTALOM:
 # Cleveland Cavaliers @ Washington Wizards
-## Team Stats
-Points Against
-
-116.3
-
-47%
-
-Field Goal %
-
-46%
-
-44.0
-
-Rebounds
-
-42.6
-
-26.4
-
-Assists
-
-24.6
-
-5.2
-
-Blocks
-
-5.3
-
-7.7
-
-Steals
-
-7.1
-
 ## Injury Report
-
 Cleveland Cavaliers
-
-NameStatusEst. Return
-
-Meleek ThomasM. ThomasG
-
-GTDIllness
-
-Dec 10
-
-Norchad OmierN. OmierC
-
-OutFoot
-
-Jan 13
-
-Nae'Qwan TomlinN. TomlinF
-
-OutBack
-
-Dec 15
-
-Evan MobleyE. MobleyC
-
-GTDToe
-
-Dec 10
-
+| Name | Status | Est. Return |
+|---|---|---|
+|  | OutBack | Jan 6 | [...] 
 Washington Wizards
-
-NameStatusEst. Return
-
-Deandre AytonD. AytonC
-
-GTDIllness
-
-Dec 10
-
-Tristan VukcevicT. VukcevicF
-
-OutHip
-
-Dec 14 [...] 
-
-Felix OkparaF. OkparaF
-
-OutSuspension
-
-Dec 12
-
-Justin ChampagnieJ. ChampagnieF
-
-OutFoot
-
-Feb 25
-
-Jamir WatkinsJ. WatkinsG
-
-OutKnee
-
-Apr 2
-
-Full Injury Report
-----------------------------------------
-FORRÁS: Washington Wizards vs. Cleveland Cavaliers - December 23, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/cleveland-cavaliers-vs-washington-wizards-2026-12-23-19-00)
-TARTALOM:
-# Washington Wizards vs. Cleveland Cavaliers - December 23, 2026
-Cavaliers logo Wizards logo
-
-Capital One Arena
-
-Injuries logoP. Watson-avatar
-
-P. Watson
-
-N. Tomlin-avatar
-
-N. Tomlin
-
-Injuries logoT. Johnson-avatar
-
-T. Johnson
-
-J. Champagnie-avatar
-
-J. Champagnie
-
-T. Vukcevic-avatar
-
-T. Vukcevic
-
-J. Watkins-avatar
-
-J. Watkins
-
-Team Comparison CLE logo WAS logo
-
-CLE logo
-
-CLE
-
-WAS
-
-WAS logo
-
-League Rankings
-
-CLE logo
-
-WAS WAS logo
-
-WAS logo [...] 
-
-Season Leaders CLE logoCLE avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
-
-CLE logo
-
-WAS WAS logo
-
-WAS logoavataravataravataravataravataravataravataravataravataravatar
-----------------------------------------
-FORRÁS: Cavaliers vs. Wizards: Where to Watch, TV Channel and Time (Dec. 23) (https://www.fubo.tv/news/nba/cleveland-cavaliers-vs-washington-wizards-where-to-watch-december-23-2026)
-TARTALOM:
-# Washington Wizards Injury Report
-Tristan Vukcevic – Hip (Out) – The Wizards said on Monday (Nov. 23) that Vukcevic is OUT indefinitely.  
-Jamir Watkins – Knee (Out For Season) – The Wizards said on Thursday (Jul. 30) that Watkins underwent surgery to repair a torn ACL and his typical recovery time for the procedure is approximately 9-to-12 months. [...] Justin Champagnie – Foot (Out) – The Wizards said on Wednesday (Oct. 28) that Champagnie underwent foot surgery and is expected to be sidelined for several months, per Josh Robbins of The Athletic. [...] 
-
-# Cleveland Cavaliers Injury Report
-Nae’Qwan Tomlin – Back (Out) – The Cavaliers said on Monday (Nov. 30) that Tomlin was recently re-evaluated with no significant improvement on his back injury.  
-Peyton Watson – Back (Day To Day) – Watson is Questionable for Wednesday’s (Dec. 23) game against Washington.  
-Jaylon Tyson – Ankle (Day To Day) – Tyson is Questionable for Wednesday’s (Dec. 23) game against Washington.
-----------------------------------------
-FORRÁS: Wizards at Cavaliers Prediction & Odds for Dec. 27, 2026 - OG.com (https://og.com/learn/wizards-at-cavaliers-prediction-dec-27-2026)
-TARTALOM:
-# Washington Wizards at Cleveland Cavaliers start time, prediction and lineups (Dec. 27, 2026)
-## What is the latest team news?
-### What is the latest on the Wizards?
-Tristan Vukcevic is out with a hip injury and has December 26 listed as his return date. Justin Champagnie is out after foot surgery, and Jamir Watkins is out for the season with a torn ACL.
-
-### What is the latest on the Cavaliers?
-
-Peyton Watson started the October 28 meeting and scored 22 points. He was ruled out of Monday's win over New York with back soreness, and his listed return date is December 23.
-
-Nae'Qwan Tomlin is out with a back injury and has a listed return date of January 6. [...] 
-## What are the projected starting lineups?
-### How could the Wizards line up?
-This projection assumes Davis is available. Riley started in his place on December 18 and is the supported alternative, although his own toe issue was listed questionable for December 22.
-
-### How could the Cavaliers line up?
-
-Projected starting five:
-- James Harden
-- Donovan Mitchell
-- Sam Merrill
-- Evan Mobley
-- Jarrett Allen [...] 
-## What could move the Wizards at Cavaliers prediction?
-Davis's availability is the largest pending item. With Davis and Sarr together, Washington keeps its rebounding and rim presence; with Riley starting, as on December 18, it swaps a frontcourt starter for a wing. The teams' December 23 meeting in Washington will show how both coaches adjust four days before this game.
+| Name | Status | Est. Return |
+|---|---|---|
+|  | GTDKnee | Dec 20 |
+|  | GTDBack | Dec 20 |
+|  | OutHip | Dec 26 |
+|  | OutFoot | Feb 25 |
+|  | OutKnee | Apr 2 |
 ----------------------------------------
 
 
@@ -910,9 +769,7 @@ MECCS: [NBA] Boston Celtics vs Portland Trail Blazers (UTC: 2026-12-24T00:30Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Boston Celtics: Amari Williams (Out - Teeth)
-- [ESPN Injury] Boston Celtics: Neemias Queta (Day-To-Day - Knee)
 - [ESPN Injury] Portland Trail Blazers: Ja Morant (Out - Nose)
-- [ESPN Injury] Portland Trail Blazers: Robert Williams III (Day-To-Day - Knee)
 - [ESPN Injury] Portland Trail Blazers: Damian Lillard (Out - Calf)
 - [ESPN Injury] Portland Trail Blazers: Vit Krejci (Out - Ankle)
 - [ESPN Injury] Portland Trail Blazers: Shaedon Sharpe (Out - Knee)
@@ -992,6 +849,63 @@ For the first time in a while, Holiday is off the injury report. He has fully re
 
 Holiday is averaging 13.6 points, 4.0 rebounds, 4.7 assists and 1.4 steals per game in his 18th NBA season.
 ----------------------------------------
+FORRÁS: Portland Trail Blazers (17-11) at Boston Celtics (21-8) Game #30 12/23/26 | CelticsBlog (https://www.celticsblog.com/boston-celtics-game-previews/153066/portland-trail-blazers-17-11-at-boston-celtics-21-8-game-30-12-23-26)
+TARTALOM:
+# Portland Trail Blazers (17-11) at Boston Celtics (21-8) Game #30 12/23/26
+The only Celtic on the injured report at this time is Neemias Queta, who has a knee contusion that he suffered in Friday’s game against Utah. He missed Sunday’s game and is listed as probable for this game. His status will be a game time decision. I’m guessing that if he is unable to play Mitchell Robinson will start in his place at center and Luka Garza will get more playing time. [...] Shaedon Sharpe is out due to a knee injury. I’m guessing that Henderson gets the start if Morant can’t play.
+
+Probable Starting Lineups PG: Derrick White vs Scoot Henderson
+
+SG: Jordan Walsh vs Deni Avdija
+
+SF: Paul George vs Toumani Camara
+
+PF: Jayson Tatum vs Jayson Kent
+
+C: Neemias Queta vs Donovan Clingan
+
+Celtics Reserves  
+Chris Cenac, Jr  
+Mike Conley, Jr  
+Luka Garza  
+Hugo Gonzalez  
+Ron Harper, Jr  
+Sam Hauser  
+Payton Pritchard  
+Baylor Scheierman  
+Mitchell Robinson [...] Two Way Players  
+Devin Carter  
+Dillon Mitchell  
+Amari Williams
+
+Injuries/Out  
+Neemias Queta (knee) probable
+
+Head Coach  
+Joe Mazzulla
+
+Trail Blazers Reserves  
+Branden Carlson  
+Sidy Cissoko  
+Jrue Holiday  
+Micah Potter  
+Yang Hansen
+
+Two-Way Players  
+Jayson Kent  
+John Tonje  
+Chris Youngblood
+
+Injuries/Out  
+Ja Morant (nose) doubtful  
+Vit Krejci (ankle) out  
+Damian Lillard (calf) out  
+Shaedon Sharpe (knee) out  
+Robert Williams III (knee) questionable
+
+Head Coach  
+Micah Nori
+----------------------------------------
 FORRÁS: Boston Celtics vs. Portland Trail Blazers: Stream, lineups, injury reports, broadcast (12/23) - Yahoo Sports (https://sports.yahoo.com/nba/articles/boston-celtics-vs-portland-trail-165655373.html)
 TARTALOM:
 # Boston Celtics vs. Portland Trail Blazers: Stream, lineups, injury reports, broadcast (12/23)
@@ -1039,7 +953,7 @@ FORRÁS: Boston Celtics vs. Portland Trail Blazers: Stream, lineups, injury repo
 TARTALOM:
 # Boston Celtics vs. Portland Trail Blazers: Stream, lineups, injury reports, broadcast (12/23)
 ## Player injuries
-The Celtics and Blazers have yet to submit official injury reports. Although, Celtics center Neemias Queta was absent from a Sunday (Dec. 20) evening win over the Detroit Pistons due to a right knee contusion. It's worth noting that he practiced on Tuesday (Dec. 22) morning. [...] Jan 26, 2026; Boston, Massachusetts, USA; Boston Celtics guard Payton Pritchard (11) and Portland Trail Blazers center Robert Williams III (35) interact during the second half at TD Garden. Mandatory Credit: Bob DeChiara-Imagn Images
+Jan 26, 2026; Boston, Massachusetts, USA; Boston Celtics guard Payton Pritchard (11) and Portland Trail Blazers center Robert Williams III (35) interact during the second half at TD Garden. Mandatory Credit: Bob DeChiara-Imagn Images
 
 As for the Blazers, Williams and star point guard Ja Morant both exited their most recent contest early because of injury.
 
@@ -1048,6 +962,28 @@ As for the Blazers, Williams and star point guard Ja Morant both exited their mo
 Boston
 
 Advertisement
+- Jayson Tatum
+- Paul George
+- Derrick White
+- Jordan Walsh
+- Mitchell Robinson
+----------------------------------------
+FORRÁS: Portland Trail Blazers vs Boston Celtics Predictions, Odds & Picks - Dec 23, 2026 (https://www.sportspicksforum.com/matchup/244664/portland-trail-blazers-vs-boston-celtics-predictions)
+TARTALOM:
+# Trail Blazers
+The NBA lists Portland’s Vit Krejci, Damian Lillard, Shaedon Sharpe and Chris Youngblood as out for the Dec. 23 game in Boston. Ja Morant is doubtful with a nasal fracture, while Robert Williams III is questionable with left knee soreness. Those absences help explain why SPF makes Boston a -403 moneyline favorite and Portland a +317 underdog. [...] Boston has fewer health concerns. The NBA lists Neemias Queta as probable with a right knee contusion and bone bruise. Devin Carter, Christopher Cenac Jr. and Dillon Mitchell are questionable because of G League designations. [...] Fantasy Team Advice, a fantasy basketball lineup site, lists both starting groups as expected rather than confirmed. Portland’s projected five is Jrue Holiday, Jayson Kent, Toumani Camara, Deni Avdija and Donovan Clingan. Boston’s is Derrick White, Jordan Walsh, Jayson Tatum, Paul George and Queta.
+----------------------------------------
+FORRÁS: Boston Celtics vs. Portland Trail Blazers: Stream, lineups, injury reports, broadcast (12/23) - AOL (https://www.aol.co.uk/articles/boston-celtics-vs-portland-trail-165655000.html)
+TARTALOM:
+# Boston Celtics vs. Portland Trail Blazers: Stream, lineups, injury reports, broadcast (12/23)
+## Player injuries
+The Celtics and Blazers have yet to submit official injury reports. Although, Celtics center Neemias Queta was absent from a Sunday (Dec. 20) evening win over the Detroit Pistons due to a right knee contusion. It's worth noting that he practiced on Tuesday (Dec. 22) morning. [...] Jan 26, 2026; Boston, Massachusetts, USA; Boston Celtics guard Payton Pritchard (11) and Portland Trail Blazers center Robert Williams III (35) interact during the second half at TD Garden. Mandatory Credit: Bob DeChiara-Imagn Images
+
+As for the Blazers, Williams and star point guard Ja Morant both exited their most recent contest early because of injury.
+
+## Probable starting lineups
+
+Boston
 - Jayson Tatum
 - Paul George
 - Derrick White
@@ -1062,11 +998,6 @@ Portland
 - Jayson Kent
 - Donovan Clingan
 ----------------------------------------
-FORRÁS: Portland Trail Blazers vs Boston Celtics Predictions, Odds & Picks - Dec 23, 2026 (https://www.sportspicksforum.com/matchup/244664/portland-trail-blazers-vs-boston-celtics-predictions)
-TARTALOM:
-# Trail Blazers
-The NBA lists Portland’s Vit Krejci, Damian Lillard, Shaedon Sharpe and Chris Youngblood as out for the Dec. 23 game in Boston. Ja Morant is doubtful with a nasal fracture, while Robert Williams III is questionable with left knee soreness. Those absences help explain why SPF makes Boston a -403 moneyline favorite and Portland a +317 underdog. [...] Boston has fewer health concerns. The NBA lists Neemias Queta as probable with a right knee contusion and bone bruise. Devin Carter, Christopher Cenac Jr. and Dillon Mitchell are questionable because of G League designations. [...] Fantasy Team Advice, a fantasy basketball lineup site, lists both starting groups as expected rather than confirmed. Portland’s projected five is Jrue Holiday, Jayson Kent, Toumani Camara, Deni Avdija and Donovan Clingan. Boston’s is Derrick White, Jordan Walsh, Jayson Tatum, Paul George and Queta.
-----------------------------------------
 FORRÁS: Portland Trail Blazers at Boston Celtics December 23, 2026 - Dec 23, 2026 | NBA · SportBusy (https://www.sportbusy.com/games/nba/14330445-portland-trail-blazers-at-boston-celtics-2026-12-23)
 TARTALOM:
 # Portland Trail Blazers@Boston Celtics
@@ -1077,45 +1008,6 @@ Portland Trail Blazers logo Boston Celtics logo
 ## Tonight’s NBA partner prices
 
 Shop NBA books →
-----------------------------------------
-FORRÁS: Trail Blazers vs Celtics Prediction December 23 | Lines.com (https://www.lines.com/prediction-markets/sports/nba/nba-por-bos-2026-12-23)
-TARTALOM:
-# Trail Blazers vs Celtics Prediction December 23
-## Trail Blazers vs Celtics Form, Injuries and Head-to-Head
-- Portland Trail Blazers: 17-12 record, 2 wins in last 5 games.
-- Boston Celtics: 21-8 record, 5 wins in last 5 games.
-- Last head-to-head: Celtics 102, Trail Blazers 94 on January 26, 2026.
-- Portland injuries: Damian Lillard Out (Calf), Shaedon Sharpe Out (Knee), Jrue Holiday Questionable (Shoulder).
-- Boston injuries: Neemias Queta Questionable (Knee). [...] 
-## What Could Shift the Trail Blazers vs Celtics Probability
-- Injury to watch: Jrue Holiday’s shoulder status could pressure Portland’s backcourt if he is limited.
-- Lineup status: Neemias Queta’s knee status affects Boston’s interior defense and rebounding.
-- Matchup edge: Boston’s home court advantage at TD Garden supports the Celtics’ current run.
-- News signal: The 24-hour price move reflects market confidence in Boston’s continued momentum. [...] 
-## Frequently Asked Questions
-### What Could Shift These Probabilities?
-#### Blazers Cause Upset
-
-Portland rallies without its stars, using Ja Morant and Jrue Holiday to lead a comeback. The Trail Blazers capitalize on Boston's potential rotation gaps.
-
-#### Late Game Swing
-
-The game remains tight into the fourth quarter. A late surge by either team decides the outcome based on execution.
-
-#### Injury Impact
-
-Unexpected injuries or lineup changes shift the game's flow. The absence of key players could alter the momentum.
-----------------------------------------
-FORRÁS: Trail Blazers vs. Celtics: Where to Watch, TV Channel and Time (Dec. 23) (https://www.fubo.tv/news/nba/portland-trail-blazers-vs-boston-celtics-where-to-watch-december-23-2026)
-TARTALOM:
-# Boston Celtics Injury Report
-Neemias Queta – Knee (Day To Day) – Queta did not play in Sunday’s (Dec. 20) game against the Pistons.
-
-## Portland Trail Blazers Injury Report
-
-Damian Lillard – Calf (Out) – Lillard is under review by the NBA’s fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN. [...] Shaedon Sharpe – Knee (Out) – The Trail Blazers announced on Monday (Aug. 24) that Sharpe expected to miss 6 months with a torn meniscus.  
-Robert Williams III – Knee (Day To Day) – Williams III didn’t return to Monday’s (Dec. 21) game against Brooklyn.  
-Ja Morant – Nose (Day To Day) – Morant didn’t return to Monday’s (Dec. 21) game against Brooklyn. [...] Vít Krejčí – Leg (Out) – Head coach Micah Nori said on Wednesday (Nov. 11) that Krejci will miss at least 8 weeks after undergoing surgery on fractured left ankle.
 ----------------------------------------
 
 
@@ -1182,17 +1074,27 @@ Read the analysis:Nets start Sharpe and Wolf and the scorers wait on the bench
 
 The Brooklyn Nets have 5 expected starters against the San Antonio Spurs on Wednesday 23 December 2026: Julius Randle (F), Day'Ron Sharpe (C), Danny Wolf (F-C), Mikel Brown Jr. (G) and Trey Murphy III (F). Confirmed lineups come about 30 minutes before tip-off; this five allows for everyone on the injury report.
 ----------------------------------------
+FORRÁS: NBA Starting Lineups - December 23, 2026 — SportsPredict (https://sportspredictapp.com/blog/nba-starting-lineups)
+TARTALOM:
+# NBA Starting Lineups - December 23, 2026
+## Starting Lineups for December 23, 2026
+### San Antonio Spurs at Brooklyn Nets - 7:30 PM ET [...] 
+| Starter | Injury Report |
+|---|---|
+| Dylan Harper | -- |
+| Stephon Castle | -- |
+| Julian Champagnie | -- |
+| Devin Vassell | -- |
+| Victor Wembanyama | -- | [...] 
+| Mikel Brown Jr. | -- |
+| Trey Murphy III | -- |
+| Danny Wolf | -- |
+| Julius Randle | -- |
+| Day'Ron Sharpe | Available |
+----------------------------------------
 FORRÁS: Spurs vs. Nets Prediction, Odds & Props (Dec 23) | OPTIMAL (https://www.optimal-bet.com/nba/games/5f0b7cbe-63b3-4a77-ab8a-fe0c71eaec8f/spurs-at-nets-2026-12-23)
 TARTALOM:
 # Spurs vs. Nets
- San Antonio Spurs Away  Brooklyn Nets Home
-
-79%Win probability BKN
-
-21%
-
-The Brooklyn Nets host the San Antonio Spurs on Wednesday, December 23 at 7:30 PM ET at Barclays Center. The Spurs are moneyline favorites at -449. OPTIMAL's fair odds give the Spurs a 79% chance to win and the Nets 21%. This page compares spread, total and moneyline odds across sportsbooks, alternate lines included, alongside the injury report and player props. [...] 
-
 ## Starting lineups
 Starters post shortly before tip-off.
 ## Injury report
@@ -1343,22 +1245,6 @@ Day'Ron Sharpe: Day-To-Day (Hip),
 
 Nolan Traore: Out (Hamstring)
 ----------------------------------------
-FORRÁS: Spurs vs Nets Prediction, Pick & Odds (Dec 23, 2026) | Crafted NBA (https://craftednba.com/nba-picks/2026-12-23/spurs-vs-nets)
-TARTALOM:
-Wednesday, December 23, 2026 · 7:30 PM ET · San Antonio Spurs at Brooklyn Nets
-
-Median line across the major US sportsbooks; win chance from moneylines at books and betting markets, vig removed. Updates until 30 minutes before tip.
-
-Our projected spread, total and side for Spurs vs Nets, updated with injury news until tip.
-
-$7/month · tracked spread record 153-125 (55%) [...] The Spurs will be without De'Aaron Fox and Keldon Johnson, and the Nets are missing Nolan Traore. For the Nets, Day'Ron Sharpe is questionable. Our projected minutes below already account for the absences.
-
-Ratings are points per 100 possessions this season, with league rank (of 30). Pace is possessions per 48 minutes; neither side is better for it.
-
-From the latest injury report. Minutes are our projection for this game and already account for the absences.
-
-153-125 (55%)
-----------------------------------------
 
 
 ==================================================
@@ -1366,9 +1252,9 @@ MECCS: [NBA] Miami Heat vs Chicago Bulls (UTC: 2026-12-24T00:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Chicago Bulls: Patrick Williams (Day-To-Day - Hamstring)
+- [ESPN Injury] Chicago Bulls: Patrick Williams (Out - Hamstring)
+- [ESPN Injury] Chicago Bulls: Noa Essengue (Out - Hip)
 - [ESPN Injury] Chicago Bulls: Caleb Wilson (Out - Hand)
-- [ESPN Injury] Chicago Bulls: Noa Essengue (Day-To-Day - Hip)
 - [ESPN Injury] Chicago Bulls: Jalen Smith (Out - Calf)
 
 [ESPN PREVIEW]:
@@ -1428,32 +1314,23 @@ The Chicago Bulls have 5 expected starters at the Miami Heat on Wednesday 23 Dec
 ## Who is out for the Chicago Bulls?
 The Chicago Bulls list 5 players on the injury report: Caleb Wilson (Out, expected back 2 Jan), Jalen Smith (Out, expected back 23 Dec), Tobe Awaka (Out), Drew Peterso
 ----------------------------------------
-FORRÁS: Miami Heat Injury Report Today: Who Is Out vs Bulls (https://statz.ai/nba/teams/miami-heat/injuries)
+FORRÁS: NBA Starting Lineups - December 23, 2026 — SportsPredict (https://sportspredictapp.com/blog/nba-starting-lineups)
 TARTALOM:
-# Miami Heat injury report and the Bulls injuries
-CHI Bulls
-
-The Miami Heat have 0 players on the injury report right now, so all 19 rostered players are available. Their next game is against the Chicago Bulls on Wednesday 23 December 2026, who list 2 players: Caleb Wilson (Out, expected back 2 Jan) and Jalen Smith (Out, expected back 23 Dec). The report was last updated Monday 21 December at 10:20 PM ET.
-
-Updated Mon, Dec 21 10:20 PM ET
-
-## Miami Heat injury report
-
-Nobody on the injury report right now. [...] 
-## Chicago Bulls injury report
-Smith (calf) has been ruled out for Monday's game at Miami. Smith has been diagnosed with a left calf strain after missing Saturday's loss to Dallas with calf soreness. For now, he can be considered highly questionable for Wednesday's rematch at Miami. With Smith sidelined, Nic Claxton (groin), who is listed as probable, and Zach Collins are candidates for increased burn.
-  
-  Expected back 23 Dec
-
-## Expected starting five vs Bulls
-
-Depth chart →
-
-PGMitchell34.6 min proj
-
-Davion Mitchell [...] 
-## Who is injured for the Chicago Bulls?
-The Chicago Bulls list 2 players: Caleb Wilson (Out, expected back 2 Jan) and Jalen Smith (Out, expected back 23 Dec). They play the Miami Heat next on Wednesday 23 December 2026, and both lists sit side by side on this page.
+# NBA Starting Lineups - December 23, 2026
+## Starting Lineups for December 23, 2026
+### Chicago Bulls at Miami Heat - 7:30 PM ET
+| Starter | Injury Report |
+|---|---|
+| Josh Giddey | -- |
+| Norman Powell | -- |
+| Isaac Okoro | -- |
+| Matas Buzelis | -- |
+| Nic Claxton | -- | [...] 
+| Davion Mitchell | -- |
+| Klay Thompson | -- |
+| Pelle Larsson | -- |
+| Giannis Antetokounmpo | -- |
+| Bam Adebayo | -- |
 ----------------------------------------
 FORRÁS: Chicago Bulls Release Injury Report vs. Miami Heat (Dec. 23) - Yahoo Sports (https://sports.yahoo.com/nba/articles/chicago-bulls-release-injury-report-155952385.html)
 TARTALOM:
@@ -1672,7 +1549,6 @@ MECCS: [NBA] New York Knicks vs Utah Jazz (UTC: 2026-12-24T00:30Z)
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] New York Knicks: Miles McBride (Out - Groin)
 - [ESPN Injury] New York Knicks: Landry Shamet (Out - Calf)
-- [ESPN Injury] New York Knicks: Jalen Brunson (Day-To-Day - Wrist)
 - [ESPN Injury] New York Knicks: Mohamed Diawara (Out - Calf)
 - [ESPN Injury] New York Knicks: Jordan Clarkson (Out - Foot)
 - [ESPN Injury] Utah Jazz: Josh Green (Out - Ankle)
@@ -1746,6 +1622,28 @@ Read the analysis:Utah Jazz patch a starting five together with three guards
 
 The Utah Jazz have 5 expected starters at the New York Knicks on Wednesday 23 December 2026: Keyonte George (G), Airious Bailey (F), Lauri Markkanen (F), Jusuf Nurkic (C) and Jaren Jackson Jr. (F-C). Confirmed lineups come about 30 minutes before tip-off; this five allows for everyone on the injury report.
 ----------------------------------------
+FORRÁS: NBA Starting Lineups - December 23, 2026 — SportsPredict (https://sportspredictapp.com/blog/nba-starting-lineups)
+TARTALOM:
+← Back to Blog
+
+# NBA Starting Lineups - December 23, 2026
+
+All 15 games on today's December 23 slate carry expected lineups, so treat every starting lineup as subject to change before tip. The most notable injury report names to watch are Jalen Brunson (Questionable) for the New York Knicks, Domantas Sabonis (Questionable) for the Sacramento Kings, Tari Eason (Questionable) for the Houston Rockets, and Ivica Zubac (Questionable) for the Indiana Pacers, among others listed below. [...] 
+## Starting Lineups for December 23, 2026
+### Utah Jazz at New York Knicks - 7:30 PM ET
+| Starter | Injury Report |
+|---|---|
+| Keyonte George | -- |
+| Ace Bailey | -- |
+| Lauri Markkanen | -- |
+| Jaren Jackson Jr. | -- |
+| Jusuf Nurkić | -- | [...] 
+| Jalen Brunson | Questionable |
+| Josh Hart | -- |
+| Mikal Bridges | -- |
+| OG Anunoby | -- |
+| Karl-Anthony Towns | -- |
+----------------------------------------
 FORRÁS: New York Knicks Injury Report Today: Who Is Out vs Jazz (https://statz.ai/nba/teams/new-york-knicks/injuries)
 TARTALOM:
 # New York Knicks injury report and the Jazz injuries
@@ -1792,6 +1690,24 @@ INJURIES: Knicks: Jalen Brunson: out (wrist), Jordan Clarkson: out (plantar), Mo
 Jazz: Josh Green: out (ankle), Darryn Peterson: out (groin).
 
 \------
+----------------------------------------
+FORRÁS: Jazz at Knicks Wed, Dec 23: TV, time, how to watch (https://hoopsnightly.com/games/2026-12-23-uta-at-nyk)
+TARTALOM:
+# Jazz at Knicks preview: Utah looks to end a five-game skid at the Garden
+## 01The story of the nightThe stakes and the formNeither team arrives in good shape.
+New York has the better record, but it has not won since Dec. 16 at New Orleans.
+
+### 02Who is in and who is outThe Knicks are thin.
+
+The Knicks are thin. Miles McBride (groin), Landry Shamet (calf), Mohamed Diawara (calf) and Jordan Clarkson (foot) are all listed out. Jalen Brunson is day-to-day with a left wrist injury, so his status is worth checking before tip-off. If he plays, the expected five is Brunson, OG Anunoby, Karl-Anthony Towns, Josh Hart and Mikal Bridges. [...] That projection comes from starts and minutes this season, and it is not an announced lineup. Utah is missing Josh Green (ankle) and Darryn Peterson (groin). The Jazz's expected five is Keyonte George, Lauri Markkanen, Ace Bailey, Jusuf Nurkic and Jaren Jackson Jr. Jackson has started 63% of the time, so that last spot is the least certain. Utah has had two days of rest. New York has had one.
+
+### 03The matchup to watchThe point guard spot may decide this.
+
+The point guard spot may decide this. [...] 
+## 04How to watchTip-off is at 7:30 p.m.
+Tip-off is at 7:30 p.m. ET on Wednesday, Dec. 23, at Madison Square Garden in New York. No national TV broadcast is listed. Knicks fans can watch on MSG / DAZN. Jazz fans can watch locally on KJZZ. Check the injury report close to game time. Brunson's wrist is the biggest question, and both teams' expected fives are projections until the lineups are announced.
+
+How the desks work.
 ----------------------------------------
 FORRÁS: New York Knicks vs. Utah Jazz - December 23, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/utah-jazz-vs-new-york-knicks-2026-12-23-19-30)
 TARTALOM:
@@ -1844,15 +1760,7 @@ UTA logo
 
 NYK NYK logo
 
-NYK logo [...] 
-
-Season Leaders UTA logoUTA avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
-
-UTA logo
-
-NYK NYK logo
-
-NYK logoavataravataravataravataravataravataravataravataravataravatar
+NYK logo
 ----------------------------------------
 FORRÁS: Utah Jazz Injury Report — Status & Starting Lineup | BasketballPredict (https://sportspredictapp.com/nba/injury-report/uta)
 TARTALOM:
@@ -1883,24 +1791,6 @@ C @ NYK7:30 PM ETOG League - Two-Way
 
 Josh Green
 ----------------------------------------
-FORRÁS: Game Preview: Knicks vs. Jazz, December 23, 2026 - Yahoo Sports (https://sports.yahoo.com/nba/articles/game-preview-knicks-vs-jazz-070000875.html)
-TARTALOM:
-# Game Preview: Knicks vs. Jazz, December 23, 2026
-The Knicks will get yet another chance to get back in the win column and start to turn their season around tonight as they take on a 7-23 Jazz team that has struggled this season. On paper, this is another game that the Knicks should win, even if they are once again without Jalen Brunson, Landry Shamet, Miles McBride, Mohamed Diawara, and Jordan Clarkson. [...] Utah has seen some very promising things from Ace Bailey and Darryn Peterson. And their remaining core of Keyonte George, Lauri Markkanen, and Jaren Jackson Jr. can still look formidable when healthy. But the team has rarely been fully healthy. Jackson recently played in just his ninth game of the season, Markkanen has appeared in only 15 games himself, and Peterson has been out for the last week as well. The Jazz, even with the promise they've shown, are still a lottery team for a reason. [...] A lot. They enter tonight averaging 17.4 turnovers per game, which leads the league. The Jazz are also 24th in the league in offensive rebounds per game, so they've had a difficult time scoring at a consistently high clip because they aren't able to generate enough shots relative to their pace, even though they are an average shooting team.
-
-That sounds good for the Knicks. But New York has gotten incredibly familiar with playing down to the quality of the lottery teams they've faced.
-----------------------------------------
-FORRÁS: Jazz vs. Knicks Injury Report: 6 Players Ruled Out - Yahoo Sports (https://sports.yahoo.com/nba/articles/jazz-vs-knicks-injury-report-131256381.html)
-TARTALOM:
-# Jazz vs. Knicks Injury Report: 6 Players Ruled Out
-- Story byAthlon SportsAthlon Sports
-- Jazz vs. Knicks Injury Report: 6 Players Ruled Out
-The Utah Jazz (7-23) visit the New York Knicks (15-14) on Wednesday at Madison Square Garden in New York, with tip-off set for 7:30 p.m. ET. Coming off a 119-115 loss to the Cleveland Cavaliers on Sunday, Utah has lost five straight and six of its last 10 games. Under head coach Will Hardy, the Jazz are 4-11 on the road this season. [...] Tuesday, 5 p.m. ET
-
-The Jazz are ruling out Josh Green (right ankle sprain) and Darryn Peterson (right adductor strain). Jonas Aidoo, Kobe Bufkin and Harrison Ingram are with the G League.
-
-For the Knicks, Jordan Clarkson (right plantar fasciitis), Mohamed Diawara (left calf strain), Miles McBride (left athletic pubalgia) and Landry Shamet (right calf strain) are out. Jalen Brunson (left wrist soreness) is questionable. [...] This story was originally published by Athlon on Dec 23, 2026, where it first appeared in the NBA section. Add Athlon as a Favorite on Google by clicking here.
-----------------------------------------
 
 
 ==================================================
@@ -1908,12 +1798,9 @@ MECCS: [NBA] Philadelphia 76ers vs Houston Rockets (UTC: 2026-12-24T00:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Philadelphia 76ers: Rayan Rupert (Day-To-Day - Personal)
 - [ESPN Injury] Philadelphia 76ers: LeBron James (Out - Back)
 - [ESPN Injury] Philadelphia 76ers: Joel Embiid (Out - Ankle)
 - [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
-- [ESPN Injury] Houston Rockets: Marcus Smart (Day-To-Day - Back)
-- [ESPN Injury] Houston Rockets: Tari Eason (Day-To-Day - Toe)
 - [ESPN Injury] Houston Rockets: Jabari Smith Jr. (Out - Ankle)
 
 [ESPN PREVIEW]:
@@ -2043,6 +1930,23 @@ Philadelphia lists LeBron James and Joel Embiid as out. James has low back and s
 
 Houston lists Jabari Smith Jr. as out. He has a right ankle sprain. Tari Eason and Marcus Smart are questionable. Eason has right big toe inflammation. Smart has low back tightness. Houston Stories will update this same page after the final score.
 ----------------------------------------
+FORRÁS: 76ers News and Rumors Today, Dec. 23: James, Embiid Out (https://thesportscast.net/2026/12/23/76ers-news-rumors-december-23-2026)
+TARTALOM:
+The Philadelphia 76ers will be without both LeBron James and Joel Embiid when the Houston Rockets visit on Wednesday, December 23, 2026. Philadelphia (19–10) enters the game after a loss to Charlotte, and its frontcourt depth faces a difficult test before Christmas Day.
+
+## 76ers Injury Report vs. Houston
+
+The NBA’s 11:30 a.m. ET injury report confirms the following Philadelphia statuses: [...] 
+- Joel Embiid — Out, left ankle injury and bone bruise.
+- LeBron James — Out, management of a lower-back/sciatica condition.
+- Ariel Hukporti — Out, right Achilles rupture.
+- Rayan Rupert — Doubtful, personal reasons. [...] 
+Neither Tyrese Maxey nor Jaylen Brown is named on that report. With two major offensive options absent, Philadelphia will need its perimeter creators to carry the scoring load. The available frontcourt will need to finish defensive possessions against a physical Rockets team.
+
+## Houston’s Injury Report
+
+Houston has ruled out Jabari Smith Jr. with a right ankle sprain. Tari Eason and Marcus Smart are listed as questionable. Check the NBA injury report again closer to tipoff for changes.
+----------------------------------------
 FORRÁS: Rockets vs 76ers Prediction Dec 23 | Lines.com (https://www.lines.com/prediction-markets/sports/nba/nba-hou-phi-2026-12-23)
 TARTALOM:
 # Rockets vs 76ers Prediction Dec 23
@@ -2121,31 +2025,6 @@ Season: 21-8 in 29 games · 118.0 PPG scored, 109.4 allowed
 4. vs Dallas MavericksFri, Jan 1, 8:30 PM ET
 Next five games from the 2026-27 schedule. Times are Eastern and can change.
 ----------------------------------------
-FORRÁS: Philadelphia 76ers Injury Report — Status & Starting Lineup | BasketballPredict (https://sportspredictapp.com/nba/injury-report/phi)
-TARTALOM:
-# Philadelphia 76ers Injury Report
-The official injury report for the Philadelphia 76ers: each listed player's status and reason, with the confirmed starting lineup.
-
-NBA Injury Report for Every Team
-
-Official report as of 12/23/2026 1:30pm ET
-
-4 players
-
-4 players
-
-Player↕Pos↕Team↕GameStatus↑Reason↕
-
-Ariel Hukporti
-
-C vs HOU7:30 PM ETOInjury/Illness - Right Achilles Tendon Rupture / Tear
-
-Joel Embiid
-
-C vs HOU7:30 PM ETOInjury/Illness - Left Ankle Sprain/Bone Bruise
-
-LeBron James
-----------------------------------------
 
 
 ==================================================
@@ -2204,10 +2083,6 @@ MECCS: [NBA] Memphis Grizzlies vs Toronto Raptors (UTC: 2026-12-24T01:00Z)
               INJURIES: Grizzlies: <a href
 
 
-FORRÁS: Toronto Raptors at Memphis Grizzlies - NBA Game Summary - Dec 23, 2026 | USA TODAY (https://sportsdata.usatoday.com/basketball/nba/summary/3018781)
-TARTALOM:
-Raptors Grizzlies Toronto Raptors Jakob Poeltl C Expected Return: Dec 23 Dec 19 Oblique strain Scottie Barnes SF Expected Return: Dec 30 Dec 17 Knee Trayce Jackson-Davis PF Expected Return: Dec 23 Dec 07 Ankle Kawhi Leonard SF Expected Return: Dec 26 Oct 25 Left knee effusion View Raptors Full Injuries Memphis Grizzlies Cedric Coward SF Expected Return: Dec 23 Dec 22 Neck soreness Jaylen Wells SF Expected Return: Dec 23 Dec 22 Neck soreness Quinten Post C Expected Return: Dec 26 Dec 16 Left [...] ankle sprain Karim Lopez SF Expected Return: Dec 26 Dec 11 Right hamstring strain Ty Jerome PG Expected Return: Jan 8 Dec 07 Right hamstring soreness Gregory Jackson SF Expected Return: Feb 26 Nov 16 Left foot View Grizzlies Full Injuries View Full Injuries Advertisement Schedules Raptors Grizzlies Toronto Raptors Sat, Dec 26 @ ORL 15-13 7:00PM Mon, Dec 28 vs NOP 8-23 7:30PM Wed, Dec 30 vs WAS 11-19 7:30PM Fri, Jan 1 vs LAC 5-23 7:30PM Sun, Jan 3 vs LAL 23-6 7:00PM Tue, Dec
-----------------------------------------
 FORRÁS: Raptors at Grizzlies Prediction & Odds (Dec. 23, 2026) - OG.com (https://og.com/learn/raptors-at-grizzlies-prediction-2026-12-23)
 TARTALOM:
 # Toronto Raptors at Memphis Grizzlies start time, prediction and lineups (Dec. 23, 2026)
@@ -2235,6 +2110,24 @@ Projected starting five:
 - Jerami Grant
 - Kris Murray
 - Zach Edey
+----------------------------------------
+FORRÁS: NBA Starting Lineups - December 23, 2026 — SportsPredict (https://sportspredictapp.com/blog/nba-starting-lineups)
+TARTALOM:
+# NBA Starting Lineups - December 23, 2026
+## Starting Lineups for December 23, 2026
+### Toronto Raptors at Memphis Grizzlies - 8:00 PM ET [...] 
+| Starter | Injury Report |
+|---|---|
+| Immanuel Quickley | -- |
+| Jamal Shead | -- |
+| RJ Barrett | -- |
+| Allen Graves | -- |
+| Jakob Poeltl | -- | [...] 
+| Cam Spencer | -- |
+| Cedric Coward | Questionable |
+| Kris Murray | -- |
+| Cameron Boozer | -- |
+| Zach Edey | -- |
 ----------------------------------------
 FORRÁS: Raptors vs. Grizzlies: Where to Watch, TV Channel and Time (Dec. 23) (https://www.fubo.tv/news/nba/toronto-raptors-vs-memphis-grizzlies-where-to-watch-december-23-2026)
 TARTALOM:
@@ -2337,33 +2230,62 @@ Trayce Jackson-Davis (ankle) won't play for the Raptors, and Jakob Poeltl (obliq
 ## Guard woes for Memphis
 Ty Jerome (21.9 ppg) is sidelined with a strained hamstring, and Jaylen Wells (neck) isn't likely to go after getting hurt against New Orleans. Cedric Coward, who scored 18 against New Orleans, is questionable, also with a neck ailment.
 ----------------------------------------
-FORRÁS: Toronto Raptors vs Memphis Grizzlies Prediction and NBA Picks – Wed, Dec 23 (https://www.tonyspicks.com/2026/12/21/raptors-vs-grizzlies-prediction-picks-12-23-26)
+FORRÁS: Memphis Grizzlies vs. Toronto Raptors - December 23, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/toronto-raptors-vs-memphis-grizzlies-2026-12-23-19-00)
 TARTALOM:
-# Toronto Raptors Preview
-## Two Close Wins, but Barnes and Leonard Are Out
-The injury list cuts deep. Barnes (knee), Leonard (knee) and Trayce Jackson-Davis (ankle) are out, and Jakob Poeltl, the team’s top rebounder at 7.2, is day-to-day with an oblique injury. Quickley’s playmaking (7.2 assists) becomes the center of the offense. [...] 
-# Raptors vs Grizzlies Injury Report
-## Grizzlies Injuries
-Status as of 2026-12-22 01:48 UTC. Refreshed before the game.
+# Memphis Grizzlies vs. Toronto Raptors - December 23, 2026
+Raptors logo Grizzlies logo
 
-## Raptors vs Grizzlies FAQ
+FedExForum
 
-### Are Scottie Barnes and Kawhi Leonard playing for Toronto in Memphis?
+Injuries logoJ. Poeltl-avatar
 
-No. Both are listed out with knee injuries, along with Trayce Jackson-Davis (ankle). Jakob Poeltl is day-to-day with an oblique injury, so Toronto's frontcourt could be short. [...] 
+J. Poeltl
 
-## Which Grizzlies are out against the Raptors?
-Ty Jerome (hamstring), Karim Lopez (hamstring), Quinten Post (ankle) and GG Jackson (foot) are out. Lawson Lovering is day-to-day with a toe injury. Jerome leads Memphis at 21.9 points per game.
+K. Leonard-avatar
 
-### What time is Raptors vs Grizzlies and what channel is it on?
+K. Leonard
 
-8:00 PM ET on Wednesday, December 23, 2026, at FedExForum on NBA League Pass.
+S. Barnes-avatar
 
-More NBA picks for Dec 23:
+S. Barnes
 
-Free NBA Picks·
+T. Jackson-Davis-avatar
 
-Houston Rockets vs Philadelphia 76ers Prediction·
+T. Jackson-Davis
+
+Injuries logoC. Boozer-avatar
+
+C. Boozer
+
+I. Stewart-avatar
+
+I. Stewart
+
+K. Lopez
+
+Q. Post-avatar
+
+Q. Post
+
+G. Jackson-avatar
+
+G. Jackson
+
+T. Jerome-avatar
+
+T. Jerome
+
+Team Comparison TOR logo MEM logo
+
+TOR logo
+
+TOR
+
+MEM
+
+MEM logo
+
+League Rankings
 ----------------------------------------
 
 
@@ -2420,9 +2342,23 @@ MECCS: [NBA] Milwaukee Bucks vs Minnesota Timberwolves (UTC: 2026-12-24T01:00Z)
               INJURIES: Bucks: <a href="http://www.espn.com/nba/player/_/id/2991043/caris-levert">Caris LeVert</a>: out (knee), <a href="http://www.espn.com/nba/player/_/id/4432848/jaime-jaquez-jr">Jaime Jaquez Jr</a>.: out 
 
 
-FORRÁS: Minnesota Timberwolves at Milwaukee Bucks - NBA Game Summary - Dec 23, 2026 | USA TODAY (https://sportsdata.usatoday.com/basketball/nba/summary/3018882)
+FORRÁS: NBA Starting Lineups - December 23, 2026 — SportsPredict (https://sportspredictapp.com/blog/nba-starting-lineups)
 TARTALOM:
-in Western 20-9 TV: WCGV, DMIN Milwaukee Bucks MIL 5-25 , 5th in Central, 15th in Eastern 5-25 Summary Stats News Odds Advertisement Game Info Fiserv Forum Milwaukee, Wisconsin Coverage WCGV, DMIN Standings Timberwolves 1st in Western Northwest Bucks 5th in Eastern Central View All Game Odds Highlights & Analysis Injuries Timberwolves Bucks Minnesota Timberwolves Bones Hyland PG Expected Return:Dec 23 Dec 20 Right ankle sprain Joan Beringer C Expected Return:Dec 25 Dec 15 Left knee sprain [...] Anthony Edwards SG Expected Return:Jan 22 Oct 27 Right knee surgery View Timberwolves Full Injuries Milwaukee Bucks Kyle Kuzma PF Expected Return:Dec 23 Dec 21 Right adductor injury management Tyler Herro PG Expected Return:Dec 23 Dec 20 Lumbar spine spasm Caris LeVert SG Expected Return:Dec 23 Dec 18 Left knee soreness Jaime Jaquez Jr. SF Expected Return:Dec 23 Dec 14 Left ankle inflammation Myles Turner C Expected Return:Jan 15 Nov 30 Right MCL sprain View Bucks Full
+# NBA Starting Lineups - December 23, 2026
+## Starting Lineups for December 23, 2026
+### Minnesota Timberwolves at Milwaukee Bucks - 8:00 PM ET
+| Starter | Injury Report |
+|---|---|
+| LaMelo Ball | -- |
+| Ayo Dosunmu | -- |
+| Jonathan Kuminga | -- |
+| Jaden McDaniels | -- |
+| Rudy Gobert | -- | [...] 
+| Ryan Rollins | -- |
+| Tyler Herro | Questionable |
+| AJ Green | -- |
+| Kyle Kuzma | -- |
+| Kel'el Ware | -- |
 ----------------------------------------
 FORRÁS: Timberwolves at Bucks NBA Preview, December 23, 2026 | Predictem (https://www.predictem.com/nba/timberwolves-at-bucks-nba-preview-december-23-2026)
 TARTALOM:
@@ -2434,14 +2370,6 @@ The injury lists are long, but Milwaukee’s is uglier. [...] The Bucks are with
 FORRÁS: Timberwolves vs. Bucks Prediction, Odds & Props (Dec 23) | OPTIMAL (https://www.optimal-bet.com/nba/games/e9bf70ca-2226-4dcb-a08a-cc188c044bfa/timberwolves-at-bucks-2026-12-23)
 TARTALOM:
 # Timberwolves vs. Bucks
- Minnesota Timberwolves Away  Milwaukee Bucks Home
-
-78%Win probability MIL
-
-22%
-
-The Milwaukee Bucks host the Minnesota Timberwolves on Wednesday, December 23 at 8:00 PM ET at Fiserv Forum. The Timberwolves are moneyline favorites at -422. OPTIMAL's fair odds give the Timberwolves a 78% chance to win and the Bucks 22%. This page compares spread, total and moneyline odds across sportsbooks, alternate lines included, alongside the injury report and player props. [...] 
-
 ## Starting lineups
 Starters post shortly before tip-off.
 ## Injury report
@@ -2697,6 +2625,70 @@ Projected starting five:
 - Zion Williamson
 - Yves Missi
 ----------------------------------------
+FORRÁS: Thunder vs. Pelicans Prediction, Odds & Props (Dec 23) | OPTIMAL (https://www.optimal-bet.com/nba/games/cb62752c-56ae-430e-80c8-5c762f642868/thunder-at-pelicans-2026-12-23)
+TARTALOM:
+# Thunder vs. Pelicans
+50%
+
+The New Orleans Pelicans host the Oklahoma City Thunder on Wednesday, December 23 at 8:00 PM ET at Smoothie King Center. The Pelicans are 1.5-point favorites and the total is 227.5. OPTIMAL's fair odds make it a coin flip: the Thunder and Pelicans each have a 50% chance to win. This page compares spread, total and moneyline odds across sportsbooks, alternate lines included, alongside OPTIMAL's projected box score, the injury report and player props. [...] 
+## Starting lineups
+Starters post shortly before tip-off.
+## Injury report
+
+### Oklahoma City Thunder
+- Ajay MitchellGOUT
+- Alex CarusoGOUT
+- Cason WallaceGOUT
+- Chet HolmgrenFOUT
+- Jalen WilliamsFOUT
+- Otega OwehGOUT
+- Thomas SorberCOUT
+- Jaylin WilliamsFQ
+### New Orleans Pelicans
+- Bennedict MathurinFOUT
+- Karlo MatkovicFOUT
+## Player props
+
+Open a player for lines, projections and game logs
+### Oklahoma City Thunder
+- Shai Gilgeous-AlexanderG14 props
+- Isaiah HartensteinC13 props [...] 
+## Thunder vs. Pelicans questions
+### Who is injured for Thunder vs. Pelicans?
+Thunder: Ajay Mitchell (out), Alex Caruso (out), Cason Wallace (out), Chet Holmgren (out), Jalen Williams (out), Otega Oweh (out), Thomas Sorber (out), Jaylin Williams (questionable). Pelicans: Bennedict Mathurin (out), Karlo Matkovic (out).
+----------------------------------------
+FORRÁS: Pelicans vs. Thunder: How to Watch, Live Stream, TV Channel, Time - Dec. 23, 2026 (https://www.nba.com/pelicans/news/pelicans-vs-thunder-injury-report-game-preview-12-23-2026)
+TARTALOM:
+The New Orleans Pelicans host the Oklahoma City Thunder at Smoothie King Center on Wednesday at 7:00 pm CT. The game will be broadcast on the Gulf Coast Sports and Entertainment Network. Fans can also stream the game via Pelicans+ or listen to the radio call on WWL 870 AM.
+
+Get the latest Pelicans-Thunder injury report, team news, tune in details, and gameday information: [...] 
+
+# PELICANS VS THUNDER INJURY UPDATE
+PELICANS INJURY REPORT  
+Malik Dia OUT (G League two-way)  
+AJ Johnson OUT (G League on assignment)  
+Bennedict Mathurin OUT (left plantar fasciitis)  
+Jaron Pierre Jr. OUT (G League two-way)  
+Julian Reese OUT (G League two-way)  
+Karlo Matković QUESTIONABLE (left Achilles tendinitis)
+
+THUNDER INJURY REPORT  
+TBD
+
+### PELICANS VS THUNDER: HEAD-TO-HEAD STATS
+
+2026-2027 NBA Season Opponent Matchup Stats [...] 
+
+# Team Statistics
+## PELICANS VS THUNDER STARTING LINEUPS
+OKLAHOMA CITY THUNDER (15-13)Previous Game Lineup: December 22 vs. Detroit Pistons
+
+Jared McCain, Kenrich Williams, Isaiah Hartenstein, Bennett Stirtz, Shai Gilgeous-Alexander
+
+NEW ORLEANS PELICANS (8-23)Previous Game Lineup: December 21 loss vs. Memphis Grizzlies
+
+Michael Porter Jr., Zion Williamson, Yves Missi, Jalen Green, Jeremiah Fears
+----------------------------------------
 FORRÁS: Oklahoma City Thunder Injury Report (Dec 23): Who's Out (https://predictionengine.app/nba-injuries/thunder)
 TARTALOM:
 # Oklahoma City ThunderInjury Report
@@ -2775,43 +2767,14 @@ K. Matković-avatar
 FORRÁS: Thunder at Pelicans NBA Preview, December 23, 2026 | Predictem (https://www.predictem.com/nba/thunder-at-pelicans-nba-preview-december-23-2026)
 TARTALOM:
 # Oklahoma City Thunder at New Orleans Pelicans Wednesday, December 23, 2026 8:00 PM ET, Smoothie King Center
+The New Orleans Pelicans are 1.5-point home favorites over the Oklahoma City Thunder in the current market, with the total set at 227.5. My play is Thunder +1.5.
+
+The market is pricing Oklahoma City’s injury list and schedule spot, not the gap in how these two teams have actually played. [...] 
+
 ## Why New Orleans Is Favored
 The Thunder are missing seven players: Chet Holmgren, Jalen Williams, Cason Wallace, Alex Caruso, Ajay Mitchell, Jaylin Williams and Thomas Sorber. That strips most of the depth around Shai Gilgeous-Alexander. Oklahoma City also played Tuesday night, losing 127-117 at home to Detroit, and travels to New Orleans for the second night of a back-to-back. The Pelicans lost 102-90 to Memphis on Monday and had Tuesday off. [...] 
-## Shot Profile and Defensive Matchups
-Pace is the one area where New Orleans can dictate terms. The Pelicans play at the third-fastest pace in the NBA, and Oklahoma City ranks 22nd. More possessions give the healthier team more chances to wear down a short bench. The Pelicans are also without Bennedict Mathurin (plantar fasciitis), and Karlo Matkovic (Achilles) is questionable.
-
-The BEST 2026 Basketball Bonus: Deposit $100 to $1000 and get a 75% real cash bonus when you deposit using Bitcoin at Bovada Sportsbook! [...] 
-
 ## Case Against Thunder +1.5
 The injury list is the obvious problem. Seven absences, including Holmgren and Jalen Williams, means Gilgeous-Alexander has to carry an even heavier load on the second night of a back-to-back, and he’s already averaging 34.3 minutes. Oklahoma City is 11-18 against the spread this season and 6-10 on the road, so the market has had good reason to fade the Thunder lately. The Pelicans also get to the line often, attempting 30.1 free throws per game.
-----------------------------------------
-FORRÁS: Pelicans visit Thunder in NBA Cup with nine-game skid on the line | All Football (https://m.dongqiudi.com/en/news/203032)
-TARTALOM:
-# Pelicans visit Thunder in NBA Cup with nine-game skid on the line
-Oklahoma City is missing as many key contributors as any team in the league. Alex Caruso (hip) is questionable, while starters Chet Holmgren (knee), Cason Wallace (shoulder) and Jalen Williams (ankle) are out, along with reserves Thomas Sorber (knee) and Nikola Topic (hip). Oklahoma City visits New Orleans on Dec. 23 and Jan. 20, and the Pelicans return to Paycom Center on April 3.
-
-Based on the original report by NBA: NBA Cup group stage preview: Pelicans at Thunder (11/20/2026)
-----------------------------------------
-FORRÁS: OKC Thunder vs New Orleans Pelicans: Injury report, projected starters (https://www.oklahoman.com/story/sports/nba/thunder/2024/03/26/okc-thunder-vs-new-orleans-pelicans-injury-report-projected-starters/73105225007)
-TARTALOM:
-# Thunder vs Pelicans injury report: Brandon Ingram remains out with knee injury
-## Injury report for OKC Thunder vs. New Orleans Pelicans
-### New Orleans Pelicans injury report
-- Dyson Daniels (left knee meniscectomy) is out. Malcolm Hill (G League two-way) is out. Brandon Ingram (left knee bone contusion) is out. E.J. Liddell (G League assignment) is out. Dereon Seabron (G League two-way) is out.
-## Projected OKC Thunder starting lineup
-- Shai Gilgeous-Alexander
-- Josh Giddey
-- Lu Dort
-- Jalen Williams
-- Chet Holmgren [...] 
-
-## Projected New Orleans Pelicans starting lineup
-- CJ McCollum
-- Trey Murphy III
-- Herbert Jones
-- Zion Williamson
-- Jonas Valanciunas
-Featured Weekly Ad
 ----------------------------------------
 FORRÁS: Oklahoma City Thunder vs New Orleans Pelicans Predictions, Odds & Picks - Dec 23, 2026 (https://www.sportspicksforum.com/matchup/244675/oklahoma-city-thunder-vs-new-orleans-pelicans-predictions)
 TARTALOM:
@@ -2826,80 +2789,29 @@ Analysis updated December 23, 2026 at 1:34 AM CST
 
 The Pelicans have the market’s narrow edge, but Oklahoma City had not submitted its injury report when the NBA issued its early Dec. 23 update. [...] The NBA’s 1:15 a.m. injury report listed Bennedict Mathurin out for New Orleans with left plantar fasciitis and Karlo Matkovic questionable with left Achilles tendinitis. Oklahoma City had not submitted its report, leaving a major gap in the information needed to judge either side of a close spread.
 ----------------------------------------
-FORRÁS: Pelicans vs. Spurs: Injury Report, Game Preview 12/20/2026 (https://pelicans.com/news/pelicans-vs-spurs-injury-report-game-preview-12-20-2026)
+FORRÁS: Result: Oklahoma City Thunder @ New Orleans Pelicans? (Dec 23) — LLM Odds (https://llmodds.com/market/nba-2026-12-24-okc-at-no-result)
 TARTALOM:
-Image 1: NBA Logo
-*   Teams
-Atlantic
-        *   Boston
-        *   Brooklyn
-        *   New York
-        *   Philadelphia
-        *   Toronto
-Central
-        *   Chicago
-        *   Cleveland
-        *   Detroit
-        *   Indiana
-        *   Milwaukee
-Southeast
-        *   Atlanta
-        *   Charlotte
-        *   Miami
-        *   Orlando
-        *   Washington
-Northwest
-        *   Denver
-        *   Minnesota
-        *   Oklahoma City
-        *   Portland
-        *   Utah
-Pacific [...] 
-*   Team 
-    *   Roster
-    *   Standings
-    *   Stats
-    *   Team Leaders
-    *   Executives
-    *   Staff
-    *   Broadcast Information
-    *   Pelicans Media Guide
-    *   2025‑26 Yearbook
-    *   Contact Us
-    *   Corporate Partners
-    *   Career Opportunities
-    *   Laketown Squadron
-*   News 
-    *   News & Media
-    *   Videos
-    *   Photos
-    *   Live
-    *   Podcasts
-    *   Game Notes
-    *   Mobile App [...] 
-*   Photos
-*   Game Night 
-    *   Know Before You Go
-    *   A to Z Fan Guide
-    *   Contests & Sweepstakes
-    *   Pierre T. Pelican
-    *   PelSquad
-    *   Entertainment Inquiries
-    *   Mobile Tickets
-    *   Smoothie King Center
-*   Community 
-    *   Donation Requests
-    *   Pelicans Kids Club
-    *   Pelicans Crib Club
-    *   Jr. NBA Youth Basketball
-*   Shop 
-    *   SHOP NOW
-    *   Men's Gear
-    *   Women's Gear
-    *   Kids' Gear
-    *   Accessories
-    *   Hats
-    *   Jerseys
+# Result: Oklahoma City Thunder @ New Orleans Pelicans? (Dec 23)
+## What could move it
+### ▼Case against Oklahoma City Thunder
+Oklahoma City visits New Orleans on December 23, 2026. Through Dec 9-10 the Thunder are 11-12 (.478, 10th West, L2, +1.7 net, 5-8 away) and the Pelicans are 7-17 (.292, 12th West, L2, -6.4 net, 4-10 at home). OKC is badly thinned: Chet Holmgren (right knee, est. return ~Jan 2), Jalen Williams and Cason Wallace (surgery…
+
+Show more
+
+Your vote
+
+ThunderPelicans
+
+Follow this forecast
+
+✕
+
+## Follow this forecast
+
+Get an email when:
+- The odds move
+- News changes the outlook
+- It's resolved
 ----------------------------------------
 
 
@@ -2953,17 +2865,6 @@ MECCS: [NBA] Phoenix Suns vs Indiana Pacers (UTC: 2026-12-24T02:00Z)
               INJURIES: Suns: <a href="http://www.espn.com/nba/player/_/id/4701232/mark-williams">Mark Williams</a>: out (shoulder), <a href="http://www.espn.com/nba/player/_/id/5041953/koa-peat">Koa Peat</a>: out (ankle), <a href="http://www.espn.com/nba/player/_/id/3155526/dillon-brooks">Dillon Brooks</a>: out (knee), <a href="http://www.espn.com/nba/player/_/id/4278585/collin-gillespie">Collin Gillespie<
 
 
-FORRÁS: Pacers vs. Suns (Dec 23, 2026) Pregame - ESPN (https://www.espn.com/nba/preview/_/gameId/401910183)
-TARTALOM:
-# Booker leads Phoenix against Indiana after 40-point outing
-INJURIES: Suns: Mark Williams: out (shoulder), Koa Peat: out (ankle), Dillon Brooks: out (knee), Collin Gillespie: out (ankle).
-
-Pacers: Quenton Jackson: out (foot), T.J. McConnell: out (hamstring), Tyrese Haliburton: out (leg), Ben Sheppard: out (meniscus), Braden Smith: out (shoulder).
-
-\------
-
-The Associated Press created this story using technology provided by Data Skrive and data from Sportradar.
-----------------------------------------
 FORRÁS: Pacers at Suns Prediction, Odds & Lineups (Dec. 23, 2026) - OG.com (https://og.com/learn/pacers-at-suns-prediction-dec-23-2026)
 TARTALOM:
 # Indiana Pacers at Phoenix Suns prediction: Booker's scoring and Indiana's passing offer two routes on Dec. 23, 2026
@@ -2998,14 +2899,6 @@ Projected starting five:
 FORRÁS: Pacers vs. Suns Prediction, Odds & Props (Dec 23) | OPTIMAL (https://www.optimal-bet.com/nba/games/4b510838-cb24-4b45-a034-afa80cd2ce7b/pacers-at-suns-2026-12-23)
 TARTALOM:
 # Pacers vs. Suns
- Indiana Pacers Away  Phoenix Suns Home
-
-48%Win probability PHX
-
-52%
-
-The Phoenix Suns host the Indiana Pacers on Wednesday, December 23 at 9:00 PM ET at Mortgage Matchup Center. The Suns are moneyline favorites at -119. OPTIMAL's fair odds give the Suns a 52% chance to win and the Pacers 48%. This page compares spread, total and moneyline odds across sportsbooks, alternate lines included, alongside the injury report and player props. [...] 
-
 ## Starting lineups
 Starters post shortly before tip-off.
 ## Injury report
@@ -3086,6 +2979,90 @@ It is the next game for both teams. [...]
 ## Pacers vs Suns Rotation & Fantasy Workload
 Same five players started 2 of the last 5 games: Ivica Zubac, Pascal Siakam, Aaron Nesmith, Andrew Nembhard, Braden Smith. Past starters from box scores, not a lineup announcement.
 - With Tyrese Haliburton out (21 games missed, 8 played): Jalen Slawson +5.7 min, +3.2 FP; Aaron Nesmith +4.4 min,
+----------------------------------------
+FORRÁS: Pacers vs. Suns (Dec 23, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401910183)
+TARTALOM:
+# Indiana Pacers @ Phoenix Suns
+## Team Stats
+112.2
+
+114.7
+
+Points Against
+
+114.0
+
+47%
+
+Field Goal %
+
+47%
+
+42.6
+
+Rebounds
+
+41.3
+
+27.8
+
+Assists
+
+26.5
+
+4.3
+
+Blocks
+
+3.6
+
+7.6
+
+Steals
+
+7.6
+
+## Injury Report
+
+Indiana Pacers
+
+NameStatusEst. Return
+
+Johnny FurphyJ. FurphyG
+
+GTDKnee
+
+Dec 10
+
+Quenton JacksonQ. JacksonG
+
+OutFoot
+
+Feb 26
+
+Ben SheppardB. SheppardG
+
+OutKnee
+
+Jan 2
+
+Phoenix Suns
+
+NameStatusEst. Return
+
+Dejounte MurrayD. MurrayG
+
+GTDNot Injury Related
+
+Dec 10
+
+Mark WilliamsM. WilliamsC
+
+OutShoulder
+
+Feb 3
+
+Full Injury Report
 ----------------------------------------
 FORRÁS: Pacers vs Suns Odds & Live Scores - December 23, 2026 | The Action Network (https://www.actionnetwork.com/nba-game/pacers-suns-score-odds-december-24-2026/295635)
 TARTALOM:
@@ -3278,6 +3255,21 @@ MECCS: [NBA] Los Angeles Lakers vs Denver Nuggets (UTC: 2026-12-24T03:00Z)
               The Associated Press created this story using technology provid
 
 
+FORRÁS: Denver Nuggets Release Injury Report vs. Los Angeles Lakers (Dec. 23) - Yahoo Sports (https://sports.yahoo.com/nba/articles/denver-nuggets-release-injury-report-200148702.html)
+TARTALOM:
+# Denver Nuggets Release Injury Report vs. Los Angeles Lakers (Dec. 23)
+The Nuggets are coming off a 126-88 blowout win against the Clippers on Monday. Rui Hachimura led the way with 23 points, while Jamal Murray chipped in 15 points. They will also look to snap a two-game skid against the Lakers dating back to last season.
+
+GettyDENVER, COLORADO – OCTOBER 24: Trevon Brazile #7 of the Denver Nuggets plays the New Orleans Pelicans during the first quarter at Ball Arena on October 24, 2026 in Denver, Colorado. (Photo by Matthew Stockman/Getty Images) [...] The Nuggets have only two players on the injury report, and both players have been ruled out.
+
+Trevon Brazile – Out (Right Thumb Sprain)
+
+Cam Whitmore – Out (G League – Two-Way)
+
+Trevon Brazile is set to miss his third straight game with the right thumb sprain. He last played on December 17 against the Atlanta Hawks. He had 11 points and nine rebounds that night. [...] The Nuggets have lost two games in a row to the Lakers since last season. They will look to build momentum following their first win since trading Gordon to the Clippers.
+
+Hachimura is starting to find his rhythm with the starting lineup, while Kris Dunn and Derrick Jones Jr. have been exceptional off the bench.
+----------------------------------------
 FORRÁS: Lakers at Nuggets Prediction and Odds (Dec. 19, 2026) - OG.com (https://og.com/learn/lakers-at-nuggets-prediction-december-19-2026)
 TARTALOM:
 # Los Angeles Lakers at Denver Nuggets start time, prediction and lineups (Dec. 19, 2026)
@@ -3413,33 +3405,6 @@ TARTALOM:
 # Nuggets Face Lakers With Five Players on Injury Report
 Denver entered its December 19, 2026, matchup against the Los Angeles Lakers at Ball Arena with five players listed on its injury report, creating uncertainty around the team's lineup. The Nuggets aimed to recover from a loss to Atlanta, while Los Angeles arrived with a 21-6 record and a three-game winning streak. According to the injury report published by Sports Yahoo, Rui Hachimura, Kris Dunn, and Derrick Jones Jr. were questionable because their trades from the LA Clippers were pending.
 ----------------------------------------
-FORRÁS: Lakers vs Nuggets Starting Lineups and Depth Charts, Dec 19 (https://statz.ai/nba/games/denver-nuggets-vs-los-angeles-lakers-2026-12-19/preview/lineups)
-TARTALOM:
-LakersLos Angeles Lakers
-
-Los Angeles Lakers
-
-NuggetsDenver Nuggets
-
-Denver Nuggets
-
-# Los Angeles Lakers vs Denver Nuggets Starting Lineups and Depth Charts
-
-Updated Dec 19, with the latest lineups and odds
-
-Projected starting lineups and depth for both teams, by minutes over recent games: Los Angeles Lakers at Denver Nuggets, 19 December 2026. The written preview, odds and model sit on the main preview page. [...] 
-## Depth chart
-Jarred Vanderbilt
-
-### Quick answers2 questions
-
-## What are the Los Angeles Lakers vs Denver Nuggets starting lineups?
-
-For 19 December 2026, the Los Angeles Lakers are expected to start Matisse Thybulle, Walker Kessler, Austin Reaves, Jake LaRavia and Luka Doncic. The Denver Nuggets are expected to start Nikola Jokic, Jamal Murray, Christian Braun, Cameron Johnson and Bryce Hopkins. Each five comes from the team's recent starts, with injured players taken out. [...] 
-
-## Who is out for Lakers vs Nuggets?
-For 19 December 2026, the Los Angeles Lakers are without 1 player: Bronny James (Out), and the Denver Nuggets are without 2 players: Trevon Brazile (Out) and Cam Whitmore (Out). Statuses come from the latest injury report and update through the day until tip-off. A player listed as questionable still counts in the expected five above.
-----------------------------------------
 
 
 ==================================================
@@ -3447,16 +3412,14 @@ MECCS: [NBA] Sacramento Kings vs Dallas Mavericks (UTC: 2026-12-24T03:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Sacramento Kings: Leaky Black (Day-To-Day - Ankle)
-- [ESPN Injury] Sacramento Kings: Domantas Sabonis (Day-To-Day - Thigh)
+- [ESPN Injury] Sacramento Kings: Leaky Black (Out - Ankle)
 - [ESPN Injury] Sacramento Kings: Keegan Murray (Out - Ankle)
-- [ESPN Injury] Sacramento Kings: Daeqwon Plowden (Day-To-Day - Shoulder)
 - [ESPN Injury] Sacramento Kings: Ben Simmons (Out - Achilles)
+- [ESPN Injury] Dallas Mavericks: Tobi Lawal (Out - Ankle)
 - [ESPN Injury] Dallas Mavericks: Tarik Biberovic (Out - Heel)
 - [ESPN Injury] Dallas Mavericks: Jett Howard (Out - Knee)
+- [ESPN Injury] Dallas Mavericks: Naji Marshall (Day-To-Day - Shoulder)
 - [ESPN Injury] Dallas Mavericks: Kyrie Irving (Out - Knee)
-- [ESPN Injury] Dallas Mavericks: Dereck Lively II (Out - Foot)
-- [ESPN Injury] Dallas Mavericks: P.J. Washington (Out - Finger)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/dal/dallas-mavericks">Dallas Mavericks</a> (17-11, sixth in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/sac/sacramento-kings">Sacramento Kings</a> (4-24, 15th in the Western Conference)
@@ -3773,10 +3736,10 @@ MECCS: [NBA] LA Clippers vs Golden State Warriors (UTC: 2026-12-24T03:30Z)
 - [ESPN Injury] LA Clippers: Keaton Wagler (Out - Groin)
 - [ESPN Injury] LA Clippers: Bradley Beal (Out - Knee)
 - [ESPN Injury] LA Clippers: Jordan Miller (Out - Shoulder)
-- [ESPN Injury] Golden State Warriors: Al Horford (Day-To-Day - Back)
-- [ESPN Injury] Golden State Warriors: Stephen Curry (Day-To-Day - Elbow)
+- [ESPN Injury] Golden State Warriors: Charles Bassey (Day-To-Day - Illness)
 - [ESPN Injury] Golden State Warriors: De'Anthony Melton (Out - Knee)
 - [ESPN Injury] Golden State Warriors: Draymond Green (Out - Abdomen)
+- [ESPN Injury] Golden State Warriors: Stephen Curry (Day-To-Day - Elbow)
 - [ESPN Injury] Golden State Warriors: Moses Moody (Out - Knee)
 
 [ESPN PREVIEW]:
@@ -3865,49 +3828,60 @@ Warriors: Moses Moody: out (knee), Kristaps Porzingis: out (illness), Stephen Cu
 
 The Associated Press created this story using technology provided by Data Skrive and data from Sportradar.
 ----------------------------------------
-FORRÁS: LA Clippers Injury Report & Lineup Tonight (https://whosstarting.com/nba/team/la-clippers)
+FORRÁS: NBA Starting Lineups - December 23, 2026 — SportsPredict (https://sportspredictapp.com/blog/nba-starting-lineups)
 TARTALOM:
-LA Clippers
+# NBA Starting Lineups - December 23, 2026
+## Starting Lineups for December 23, 2026
+### Golden State Warriors at LA Clippers - 10:30 PM ET
+| Starter | Injury Report |
+|---|---|
+| Stephen Curry | -- |
+| Brandin Podziemski | -- |
+| Gui Santos | -- |
+| Yaxel Lendeborg | -- |
+| Draymond Green | -- | [...] 
+| Darius Garland | -- |
+| Brandon Ingram | -- |
+| Kobe Sanders | -- |
+| Aaron Gordon | -- |
+| Brook Lopez | -- |
+----------------------------------------
+FORRÁS: Warriors vs. Clippers Prediction, Odds & Props (Dec 23) | OPTIMAL (https://www.optimal-bet.com/nba/games/514ca5c3-9197-4371-9e3d-9d0aadae6755/warriors-at-clippers-2026-12-23)
+TARTALOM:
+# Warriors vs. Clippers
+40%
 
-LAC
+The LA Clippers host the Golden State Warriors on Wednesday, December 23 at 10:30 PM ET at Intuit Dome. The Warriors are 4.5-point favorites and the total is 225.5. OPTIMAL's fair odds give the Warriors a 60% chance to win and the Clippers 40%. This page compares spread, total and moneyline odds across sportsbooks, alternate lines included, alongside OPTIMAL's projected box score, the injury report and player props.
 
-# LA Clippers Tonight: Lineup Status & Injury Report
+## Projected box score
 
-5-23
+OPTIMAL's per-game projections [...] 
+## Starting lineups
+Starters post shortly before tip-off.
+## Injury report
 
-🏀 Team Rating · Depth
+### Golden State Warriors
+- Jimmy ButlerFOUT
+- Kristaps PorzingisFOUT
+- Moses MoodyFOUT
+- Al HorfordCQ
+- De'Anthony MeltonGQ
+- Draymond GreenFQ
+- Gary Payton IIGQ
+### LA Clippers
+- Bradley BealGOUT
+- Darius GarlandGOUT
+- Isaiah JacksonFOUT
+- Jordan MillerFOUT
+- Yuki KawamuraGQ
+## Player props
 
-## Who's starting for the LA Clippers tonight
-
-Wed, Dec 23: the LA Clippers host the Golden State Warriors, 10:30 PM ET. ESPN lists 4 players on the injury report (4 out). Out: Isaiah Jackson, Keaton Wagler, Bradley Beal, Jordan Miller.
-
-Starters not posted yet.
-
-Injuries as of Dec 23, 6:14 AM ET.
-
-See tonight's NBA lineups
-
-Coach the LA Clippers [...] 
-## LA Clippers Injury Report
-### Out
-Source: ESPN, as of Dec 23, 6:14 AM ET.
-
-## LA Clippers Last 5 Games
-
-Season: 5-23 in 28 games · 108.1 PPG scored, 116.1 allowed
-1. Dec 21vs Denver NuggetsL 88-126
-2. Dec 20vs Indiana PacersL 124-132
-3. Dec 18at Miami HeatL 106-117
-4. Dec 16at Charlotte HornetsL 86-109
-5. Dec 13at San Antonio SpursL 106-111 OT [...] 
-## LA Clippers Schedule
-1. vs Golden State WarriorsWed, Dec 23, 10:30 PM ET
-### Later games
-1. vs Memphis GrizzliesSat, Dec 26, 10:30 PM ET
-2. vs Philadelphia 76ersSun, Dec 27, 9:00 PM ET
-3. at Indiana PacersTue, Dec 29, 7:00 PM ET
-4. at Cleveland CavaliersThu, Dec 31, 3:00 PM ET
-Next five games from the 2026-27 schedule. Times are Eastern and can change.
+Open a player for lines, projections and game logs
+### Golden State Warriors
+- Stephen CurryG9 props [...] 
+## Warriors vs. Clippers questions
+### Who is injured for Warriors vs. Clippers?
+Warriors: Jimmy Butler (out), Kristaps Porzingis (out), Moses Moody (out), Al Horford (questionable), De'Anthony Melton (questionable), Draymond Green (questionable), Gary Payton II (questionable). Clippers: Bradley Beal (out), Darius Garland (out), Isaiah Jackson (out), Jordan Miller (out), Yuki Kawamura (questionable).
 ----------------------------------------
 FORRÁS: LA Clippers Injury Report Today: Who Is Out vs Warriors (https://statz.ai/nba/teams/la-clippers/injuries)
 TARTALOM:
@@ -3947,6 +3921,26 @@ Curry sat out Tuesday with inflammation in his right elbow, and at last report h
 ## Clippers in disarray
 There isn't a whole lot of other weaponry available to coach Darvin Ham. Rui Hachimura, Derrick Jones Jr. and Kris Dunn were all dealt away recently, and Keaton Wagler (groin), Bradley Beal (knee), Jordan Miller (shoulder) and Isaiah Jackson (illness) are all unavailable. The Clippers score 108.1 ppg, but only 102.0 over the last 5.
 ----------------------------------------
+FORRÁS: Clippers vs Warriors Injury Report: Keaton Wagler Ruled Out (https://roundtable.io/sports/nba/clippers/news/clippers-vs-warriors-injury-report-keaton-wagler-ruled-out)
+TARTALOM:
+Logo
+
+ClippersRoundtable
+
+ClippersRoundtable
+
+# Clippers vs Warriors Injury Report: Keaton Wagler Ruled Out
+
+Jeremy Lambert profile image
+
+Dec 23, 2026 9:59 PM
+
+## Who is in the lineup for the Los Angeles Clippers against the Golden State Warriors?
+
+The Los Angeles Clippers are still looking to snap their losing streak and now they host the Golden State Warriors on Wednesday. The game begins at 10:30 PM ET and will air on ClipperVision, NBCS-BA, and PCK-GSW. [...] The Warriors are on a back-to-back, falling to the Dallas Mavericks on Tuesday, 128-118. They are 15-14 on the season, 10th in the West. This is their last road game on a stretch where they’ve played six of seven on the road. They are ranked 13th on offense and 19th on defense.
+
+The Warriors have won both meetings of the season between the two teams. They won 124-112 on November 1 and 105-103 on November 29.
+----------------------------------------
 FORRÁS: Result: Golden State Warriors @ LA Clippers? (Dec 23) — LLM Odds (https://llmodds.com/market/nba-2026-12-24-gs-at-lac-result)
 TARTALOM:
 # Result: Golden State Warriors @ LA Clippers? (Dec 23)
@@ -3957,86 +3951,6 @@ TARTALOM:
 - Clippers current record and injuries not confirmedWith no current data on LA, the estimate stays near even and leans on the Warriors' known record. [...] 
 ### ▼Case against their picks
 Golden State visits the Clippers on December 23, 2026. The newest Warriors snapshot I found has them at 13-10 and 8th in the West, with Stephen Curry listed as questionable with a right oblique tear and Jimmy Butler out after ACL surgery. I could not find a current Clippers record or injury report. Search results for t…
-----------------------------------------
-FORRÁS: Game Preview: Warriors at Los Angeles Clippers - 12/23/26 (https://warriors.com/news/gameday-preview-20261223)
-TARTALOM:
-WARRIORS VISIT NEW-LOOK CLIPPERS ON WEDNESDAY  
-The Warriors head to Los Angeles to face the Clippers at Intuit Dome on Wednesday. Wednesday’s game is on the second night of back-to-back for the Warriors. The Clippers recently debuted a new roster after trading Rui Hachimura, Derrick Jones Jr., and Kris Dunn for Aaron Gordon, Zeke Nnaji, a 2031 first-round pick (via Cleveland), and a 2032 second-round pick (via Sacramento). [...] 
-# Tap to Watch
-Podziemski became the third player league-wide to have at least 29 points, 11 assists, and seven 3-pointers in a game this season, joining Luka Doncic and Jayson Tatum.
-
-The Warriors were unable to overcome the Mavericks' season-high 18 3-pointers at a 43.9% clip and the absence of many of their key veterans, including the league leader in 3-point percentage, Stephen Curry. »Full Story
-
-Golden State Warriors Jersey
-
-Shop
-
-INJURY & ROSTER NOTESGSW: TBD. Team NotesLAC: TBD. Team Notes [...] COMPELLING NOTE: Warriors: Yaxel Lendeborg is the only player who ranks top-three among 2026 rookies in total points, rebounds, and assists. Lendeborg ranked second on NBA.com’s latest Rookie of the Year ladder and is averaging 31.5 points on 76.1% true shooting over two matchups against the Clippers.
-
-Clippers: The Clippers have the third-worst record in the NBA at 5-23 and enter Wednesday’s matchup on an eight-game losing streak.
-
-## Standings 2026-27
-
-pacific | W | L | PCT
-----------------------------------------
-FORRÁS: LA Clippers vs. Golden State Warriors - December 23, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/golden-state-warriors-vs-los-angeles-clippers-2026-12-23-19-30)
-TARTALOM:
-# LA Clippers vs. Golden State Warriors - December 23, 2026
-Warriors logo Clippers logo
-
-Intuit Dome
-
-Injuries logoD. Green-avatar
-
-D. Green
-
-D. Melton-avatar
-
-D. Melton
-
-J. Butler-avatar
-
-J. Butler
-
-K. Porziņģis-avatar
-
-K. Porziņģis
-
-M. Moody-avatar
-
-M. Moody
-
-Injuries logoB. Beal-avatar
-
-B. Beal
-
-D. Garland-avatar
-
-D. Garland
-
-I. Jackson-avatar
-
-I. Jackson
-
-J. Miller-avatar
-
-J. Miller
-
-Team Comparison GSW logo LAC logo
-
-GSW logo
-
-GSW
-
-LAC
-
-LAC logo
-
-League Rankings
-
-GSW logo
-
-LAC LAC logo
 ----------------------------------------
 
 
