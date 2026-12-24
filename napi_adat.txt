@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-24 00:42 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-24 06:15 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 1 (Összes hátralévő: 1)
 
 ==================================================
@@ -11,10 +11,10 @@ MECCS: [NFL] Philadelphia Eagles vs Houston Texans (UTC: 2026-12-25T01:15Z)
 - [ESPN Injury] Philadelphia Eagles: Byron Young (Injured Reserve - Pectoral)
 - [ESPN Injury] Philadelphia Eagles: Joe Milton III (Injured Reserve - Ankle)
 - [ESPN Injury] Philadelphia Eagles: Darius Cooper (Out - Knee)
+- [ESPN Injury] Houston Texans: Ed Ingram (Out - Ankle)
 - [ESPN Injury] Houston Texans: Tommy Togiai (Out - Hip)
 - [ESPN Injury] Houston Texans: Henry To'oTo'o (Out - Hand)
 - [ESPN Injury] Houston Texans: Marlin Klein (Out - Concussion)
-- [ESPN Injury] Houston Texans: Ed Ingram (Out - Ankle)
 - [ESPN Injury] Houston Texans: Tank Dell (Questionable - Abdomen)
 
 [ESPN PREVIEW]:
@@ -45,6 +45,31 @@ PHILADELPHIA -- — The <a href="http://www.espn.com/nfl/team/_/name/phi/philade
               Houston's DeMeco Ryans has been fielding questions about his job s
 
 
+FORRÁS: Philadelphia Eagles vs Houston Texans Prediction & Odds (https://www.sportbotai.com/news/philadelphia-eagles-vs-houston-texans-prediction-2026)
+TARTALOM:
+# Philadelphia Eagles vs Houston Texans Prediction & Preview (Dec 24, 2026)
+## Injury report
+- Dylan HortonInjured Reserve · listed Dec 22
+- Dominique RobinsonInjured Reserve · listed Dec 22
+- Ed IngramDoubtful · listed Dec 22
+- Marlin KleinQuestionable · listed Dec 23
+- Tank DellQuestionable · listed Dec 23
+- Logan HallQuestionable · listed Dec 22
+Eagles [...] 
+- Joe Milton IIIDoubtful · listed Dec 23
+- Darius CooperQuestionable · listed Dec 23
+- Eli StowersQuestionable · listed Dec 23
+- Will ShipleyQuestionable · listed Dec 23
+- Saquon BarkleyQuestionable · listed Dec 22
+- Riq WoolenQuestionable · listed Dec 22 [...] 
+## Questions
+### Who is injured for this game?
+Texans: Dylan Horton (Injured Reserve), Dominique Robinson (Injured Reserve), Ed Ingram (Doubtful), Marlin Klein (Questionable), Tank Dell (Questionable), Logan Hall (Questionable). Eagles: Joe Milton III (Doubtful), Darius Cooper (Questionable), Eli Stowers (Questionable), Will Shipley (Questionable), Saquon Barkley (Questionable), Riq Woolen (Questionable). Source: ESPN injury report.
+
+### What are the two records?
+
+The Eagles are 4-10; the Texans 5-9.
+----------------------------------------
 FORRÁS: Texans vs. Eagles Injury Report (https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve)
 TARTALOM:
 The Eagles held another walkthrough on Tuesday ahead of Thursday's Christmas Eve matchup against the Houston Texans. Seven players would not have practiced for a second straight day: running back Saquon Barkley (neck), defensive tackle Jalen Carter (neck), wide receiver Darius Cooper (knee), quarterback Joe Milton (ankle), running back Will Shipley (abdomen), cornerback Riq Woolen (quad), and defensive tackle Byron Young (pectoral).
@@ -167,14 +192,7 @@ Houston’s pass catchers give Stroud plenty of options beyond Collins. Xavier H
 ## Philadelphia Eagles Injury Report
 
 Eli Stowers – Ankle (Limited Participation In Practice)  
-Jeremiah Trotter Jr. – Knee (Limited Participation In Practice) [...] Joe Milton – Ankle (Did Not Participate In Practice)  
-Markel Bell – Wrist (Limited Participation In Practice)  
-Jake Elliott – Abdomen (Full Participation In Practice)  
-Will Shipley – Abdomen (Did Not Participate In Practice)  
-Nolan Smith Jr. – Elbow (Did Not Participate In Practice)  
-Mac McWilliams – Ankle (Full Participation In Practice)  
-Riq Woolen – Quad (Did Not Participate In Practice)  
-Byron Young – Pectoral (Did Not Participate In Practice) [...] Landon Dickerson – Ankle (Did Not Participate In Practice)  
+Jeremiah Trotter Jr. – Knee (Limited Participation In Practice) [...] Landon Dickerson – Ankle (Did Not Participate In Practice)  
 DeVonta Smith – Glute (Limited Participation In Practice)
 
 ## Houston Texans Injury Report
@@ -204,21 +222,6 @@ TARTALOM:
 The official Monday practice report listed three Texans as non participants. Ed Ingram, Tommy Togiai and Henry To’oTo’o did not practice Monday. Will Anderson Jr. was limited with a foot injury.
 
 Philadelphia listed several key names as Monday non participants. Saquon Barkley and Jalen Carter missed Monday practice with neck injuries. Joe Milton and Landon Dickerson also did not practice Monday. Final game statuses come later this week.
-----------------------------------------
-FORRÁS: Texans vs Eagles Prediction & Odds (Dec. 24, 2026) - OG.com (https://og.com/learn/texans-at-eagles-prediction-dec-24-2026)
-TARTALOM:
-# Houston Texans at Philadelphia Eagles start time, prediction and team news (Dec. 24, 2026)
-## What is the latest team news?
-### What is the latest on the Texans?
-- Tight end Marlin Klein (concussion) and guard Ed Ingram (ankle) did not practice Wednesday or Thursday of Week 15.
-- Tackles Aireontae Ersery (groin) and Trent Brown (finger), defensive tackle Christian Barmore (knee), and wide receivers Tank Dell (shoulder) and Xavier Hutchinson (hip) were limited Thursday.
-- None of these players carries a game designation yet, and Stroud is not on the Week 15 injury report. [...] 
-
-### What is the latest on the Eagles?
-- Hurts is out for the season. Head coach Nick Sirianni has named Milton the starter for the Seahawks game, with McKee as the backup, so the quarterback for December 24 is unresolved.
-- Hunt and Greenard are on injured reserve for the season, and linebacker Zack Baun is on injured reserve and eligible to return at any time. [...] 
-- Cornerbacks Riq Woolen (quadriceps) and Kelee Ringo (hamstring) did not practice Tuesday or Wednesday, and defensive lineman Jalen Carter (neck) was limited both days.
-- Right tackle Lane Johnson retired after Week 4.
 ----------------------------------------
 
 
