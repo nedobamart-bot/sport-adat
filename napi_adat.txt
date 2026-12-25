@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-25 00:37 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-25 06:15 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 8 (Összes hátralévő: 8)
 
 ==================================================
@@ -108,37 +108,6 @@ For 25 December 2026, the San Antonio Spurs are expected to start Stephon Castle
 ## Who is out for Spurs vs Knicks?
 For 25 December 2026, the San Antonio Spurs are without 3 players: Jayden Quaintance (Out), Keldon Johnson (Out) and De'Aaron Fox (Out), and the New York Knicks are without 3 players: Jordan Clarkson (Out), Miles McBride (Out) and Mohamed Diawara (Out). Statuses come from the latest injury report and update through the day until tip-off.
 ----------------------------------------
-FORRÁS: San Antonio Spurs Injury Report Today: Who Is Out vs Knicks (https://statz.ai/nba/teams/san-antonio-spurs/injuries)
-TARTALOM:
-# San Antonio Spurs injury report and the Knicks injuries
-## New York Knicks injury report
-- Jordan Clarkson
-Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports. The veteran guard, who's been battling nagging plantar fasciitis in his right foot for several weeks, hasn't progressed to basketball activities. Clarkson's ongoing rehabilitation should continue to leave Jose Alvarado and Tyler Kolek in a timeshare for the backup point guard minutes behind Jalen Brunson.
-  
-  Expected back 25 Dec
-- Miles McBride [...] 
-Shamet (calf) has been ruled out for Wednesday's game against the Jazz. Shamet will miss his third consecutive outing due to a right calf strain, and his next chance to suit up will arrive against the Spurs on Christmas. Jose Alvarado, Pacome Dadiet and Dalton Knecht should continue to see a bump in minutes while Shamet is on the shelf.
-  
-  Expected back 25 Dec
-
-## Expected starting five vs Knicks
-
-Depth chart →
-
-PGCastle34.1 min proj
-
-Stephon Castle
-
-SGHarper28.8 min proj
-
-Dylan Harper [...] 
-## Who is injured for the New York Knicks?
-The New York Knicks list 4 players: Jordan Clarkson (Out, expected back 25 Dec), Miles McBride (Out, expected back 25 Dec), Mohamed Diawara (Out, expected back 27 Dec) and Landry Shamet (Out, expected back 25 Dec).
-
-## Is De'Aaron Fox playing tomorrow?
-
-De'Aaron Fox is listed as Out for the San Antonio Spurs, so he is not expected to play tomorrow. Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.
-----------------------------------------
 FORRÁS: Spurs vs Knicks Prediction: Model Gives NY 61% (Dec 25) (https://saintpicks.com/blog/spurs-vs-knicks-prediction-picks-dec-25-2026)
 TARTALOM:
 # Spurs vs Knicks Prediction: Model Gives NY 61% (Dec 25)
@@ -184,9 +153,28 @@ San Antonio had its own list. De'Aaron Fox and Keldon Johnson were reported out 
 
 ![Tall gene
 ----------------------------------------
-FORRÁS: New York Knicks vs. San Antonio Spurs - December 25, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/san-antonio-spurs-vs-new-york-knicks-2026-12-25-12-00)
+FORRÁS: San Antonio Spurs vs New York Knicks injury report & team news — NBA | Daily IL (https://www.dailyil.com/en/games/nba-2026-12-25-sas-nyk)
 TARTALOM:
-New York Knicks vs. San Antonio Spurs - December 25, 2026 SAS Dec 25 @ 11:00am on ABC NYK Preview Standings Madison Square Garden New York, NY Injuries D. Fox PG Hamstring OUT J. Quaintance PF Knee OUT K. Johnson SF Hamstring OUT T. Harris PF Calf OUT Injuries L. Shamet SG Calf DTD M. McBride PG Groin DTD J. Clarkson SG Plantar OUT M. Diawara SF Calf OUT Team Comparison SAS NYK 24-6 SEASON RECORD 15-13 12-17 RECORD vs.
+# San Antonio Spurs
+- De'Aaron FoxPGOut
+Right hamstring strain · Expected return: Not before Jan 6
+- Keldon JohnsonSFOut
+Right hamstring strain · Expected return: Not before Jan 1
+- Jayden QuaintancePFOut
+Knee injury · Expected return: Not before Jan 1
+
+NBA Finals rematch vs. Knicks
+## New York Knicks
+- Miles McBrideGQuestionable
+Groin injury · Expected return: Dec 25
+- Landry ShametGQuestionable
+Calf injury · Expected return: Dec 25
+- Jordan ClarksonGQuestionable [...] 
+Foot injury · Expected return: Dec 25
+- Mohamed DiawaraFOut
+Calf injury · Expected return: Dec 27
+
+No roster changes
 ----------------------------------------
 FORRÁS: Knicks vs. Spurs Injury Report – December 25 | Fox Sports 1280 (https://foxsports1280.iheart.com/content/2024-12-24-knicks-vs-spurs-injury-report-december-25)
 TARTALOM:
@@ -208,6 +196,18 @@ As they get ready to play the San Antonio Spurs (15-14) on Wednesday, December 2
 | Julian Champagnie | 13.2 | 5.1 | 1.3 | 0.9 | 0.7 | 2.8 |
 | Stephon Castle | 13.2 | 2.5 | 4.2 | 0.9 | 0.4 | 1.4 |
 | Harrison Barnes | 11 | 4.1 | 1.7 | 0.3 | 0.2 | 1.7 |
+----------------------------------------
+FORRÁS: New York Knicks vs San Antonio Spurs prediction and betting tips 26 December 2026 | Dailysports experts (https://dailysports.net/predictions/christmas-revenge-for-wembanyama-new-york-knicks-vs-san-antonio-spurs-prediction-25122026)
+TARTALOM:
+# Christmas revenge for Wembanyama? New York Knicks vs San Antonio Spurs prediction – 25.12.2026
+## New York Knicks
+After a disappointing defeat against Washington (105–108), New York suffered another setback against Cleveland (100–107). The team's offensive production has dropped considerably compared to last season, with the Knicks averaging just 109 points per game.
+
+Jalen Brunson missed the Cleveland game due to discomfort in his left wrist, and his participation against San Antonio remains uncertain. Jordan Clarkson, Miles McBride, Landry Shamet and Mohamed Diawara are also dealing with injuries. [...] 
+## San Antonio Spurs
+After beating New Orleans (109–96), San Antonio defeated Milwaukee (118–103) despite resting Wembanyama. Dylan Harper scored 30 points, while Stephon Castle added another 25.
+
+De'Aaron Fox and Keldon Johnson are recovering from hamstring injuries, while Jayden Quaintance remains sidelined following knee surgery. Nevertheless, the Spurs have continued to demonstrate their impressive squad depth.
 ----------------------------------------
 
 
@@ -304,6 +304,33 @@ Projected starting five:
 - Neemias Queta [...] 
 This projection assumes Queta is available. Luka Garza started in his place against the Pistons and is the likely alternative if Queta is ruled out. Payton Pritchard and Robinson played the most bench minutes in that game, 31 and 26.
 ----------------------------------------
+FORRÁS: Heat vs Celtics Starting Lineups and Depth Charts, Dec 25 (https://statz.ai/nba/games/boston-celtics-vs-miami-heat-2026-12-25/preview/lineups)
+TARTALOM:
+HeatMiami Heat
+
+Miami Heat
+
+CelticsBoston Celtics
+
+Boston Celtics
+
+# Miami Heat vs Boston Celtics Starting Lineups and Depth Charts
+
+Updated Dec 24, with the latest lineups and odds
+
+Projected starting lineups and depth for both teams, by minutes over recent games: Miami Heat at Boston Celtics, 25 December 2026. The written preview, odds and model sit on the main preview page. [...] 
+## Depth chart
+Myron Gardner
+
+### Quick answers2 questions
+
+## What are the Miami Heat vs Boston Celtics starting lineups?
+
+For 25 December 2026, the Miami Heat are expected to start Bam Adebayo, Davion Mitchell, Klay Thompson, Giannis Antetokounmpo and Pelle Larsson. The Boston Celtics are expected to start Derrick White, Jayson Tatum, Paul George, Jordan Walsh and Neemias Queta. Each five comes from the team's recent starts, with injured players taken out. [...] 
+
+## Who is out for Heat vs Celtics?
+For 25 December 2026, the Miami Heat have nobody ruled out, and the Boston Celtics are without 1 player: Amari Williams (Out). Statuses come from the latest injury report and update through the day until tip-off. A player listed as questionable still counts in the expected five above.
+----------------------------------------
 FORRÁS: Heat vs Celtics (Dec 25): Time, TV Channel & Injuries (https://darimarket.us/learn/strategy/heat-vs-celtics-tonight-time-tv-injuries-december-25-2026)
 TARTALOM:
 DARIMARKET Team
@@ -370,136 +397,27 @@ Nobody listed on the official report for this game yet. The report is filed ever
 | Tim Hardaway Jr.: regular-season game log, newest first. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | [...] 
 | Ryan Conwell: regular-season game log, newest first. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 ----------------------------------------
-FORRÁS: Heat vs Celtics Starting Lineups and Depth Charts, Dec 25 (https://statz.ai/nba/games/boston-celtics-vs-miami-heat-2026-12-25/preview/lineups)
+FORRÁS: Boston Celtics vs Miami Heat prediction and betting tips 26 December 2026 | Dailysports experts (https://dailysports.net/predictions/christmas-showdown-for-eastern-supremacy-boston-celtics-vs-miami-heat-prediction-25122026)
 TARTALOM:
-Miami HeatHeatMiami Heat
+# Christmas showdown for Eastern supremacy: Boston Celtics vs Miami Heat prediction – 25.12.2026
+## Boston Celtics
+As for personnel, Neemias Queta is recovering from a right knee contusion. Mitchell Robinson has demonstrated that he can effectively cover for the Portuguese center, while Derrick White and Payton Pritchard remain important pieces of Boston's rotation.
 
-Fri, Dec 252:30 PMETBoston
+## Miami Heat
 
-Boston CelticsCelticsBoston Celtics
+Erik Spoelstra's team occupy second place in the Eastern Conference with a 20–9 record. Having started the season with four consecutive defeats, Miami have won 20 of their subsequent 25 games. [...] The Heat recorded consecutive victories over the Los Angeles Clippers (117–106), Sacramento Kings (119–107) and Chicago Bulls (128–122).
 
-# Miami Heat vs Boston Celtics Starting Lineups and Depth Charts
-
-Updated Dec 5, with the latest lineups and odds
-
-DetailsLineupsStatsProjections
-
-Projected starting lineups and depth for both teams, by minutes over recent games: Miami Heat at Boston Celtics, 25 December 2026. The written preview, odds and model sit on the main preview page.
-
-More
-
-## Projected Starting Fives
-
-Projected minutes [...] Projected starting fives, Miami Heat and Boston Celtics
-
-Miami HeatPositionBoston Celtics
-
-Davion Mitchell  
-\
-36.2 mpg · 16.7 pts  
-\
-Davion Mitchell
-
-PG
-
-Derrick White  
-\
-Derrick White  
-\
-30.5 mpg · 12.7 pts
-
-Klay Thompson  
-\
-25.9 mpg · 14.9 pts  
-\
-Klay Thompson
-
-SG
-
-Jordan Walsh  
-\
-Jordan Walsh  
-\
-8.9 mpg · 4.7 pts
-
-Pelle Larsson  
-\
-23.6 mpg · 10.8 pts  
-\
-Pelle Larsson
-
-SF
-
-Jayson Tatum  
-\
-Jayson Tatum  
-\
-35.7 mpg · 26.0 pts [...] Giannis Antetokounmpo  
-\
-32.1 mpg · 28.5 pts  
-\
-Giannis Antetokounmpo
-
-PF
-
-Paul George  
-\
-Paul George  
-\
-29.9 mpg · 19.3 pts
-
-Bam Adebayo  
-\
-34.1 mpg · 19.0 pts  
-\
-Bam Adebayo
-
-C
-
-Neemias Queta  
-\
-Neemias Queta  
-\
-25.7 mpg · 10.7 pts
-
-Starters are not published in advance. These five are the heaviest minute-earners on each contracted roster who can cover all five positions between them. Every game's starting lineups →
-
-## Depth chart
-
-MIABOSProjected minutes
-
-StarterRotation
-
-PG
+Giannis Antetokounmpo has been the driving force behind Miami's resurgence, averaging 27.4 points and 12.7 rebounds per game. Bam Adebayo provides additional quality in the paint, while Klay Thompson's three-point shooting and Davion Mitchell's playmaking give Spoelstra plenty of offensive options. [...] Andrew Wiggins has been dealing with back spasms but was listed as available in the latest injury report.
 ----------------------------------------
-FORRÁS: Celtics Injury Report vs. Heat: Jayson Tatum news, Jaylen Brown, more (https://hardwoodhoudini.com/boston-celtics-injury-report-miami-heat-monday-december-2-jayson-tatum-jaylen-brown-derrick-white-kristaps-porzingis-jrue-holiday-al-horford)
+FORRÁS: Boston Celtics Injury Report 2026-27: Who Is Out vs Cavaliers (https://statz.ai/nba/teams/boston-celtics/injuries)
 TARTALOM:
-# Projected starting lineups for Celtics vs. Heat
-Depending on injuries, this is what the Celtics could roll with:
-- Payton Pritchard
-- Sam Hauser
-- Jordan Walsh
-- Xavier Tillman
-- Neemias Queta
-Here is what the Heat’s first five could look like:
-- Tyler Herro
-- Duncan Robinson
-- Jimmy Butler
-- Haywood Highsmith
-- Bam Adebayo
-Add to favorites
-----------------------------------------
-FORRÁS: Celtics vs Heat: Tatum’s late-game surge meets Giannis’ inside threat | Razón y Saber (https://www.razonysaber.com/en/2026/nba/celtics-heat-christmas-nba-preview-december-25-2026)
-TARTALOM:
-# Celtics vs Heat: Tatum’s late-game surge meets Giannis’ inside threat
-## Injury update: Queta cleared for Wednesday
-### Miami Heat
-- Andrew Wiggins: available against Chicago, with low back spasms listed on the report.
-No Miami player is ruled out with an injury on that report. The game-specific Christmas designations have not yet been released.
-## Start times and TV coverage
-- United States: Friday, December 25, 2:30 p.m. ET / 11:30 a.m. PT. TV: ABC and ESPN.
-- United Kingdom: Friday, December 25, 7:30 p.m. GMT.
-- Australia, Sydney and Melbourne: Saturday, December 26, 6:30 a.m. AEDT.
+# Boston Celtics injury report and the Cavaliers injuries
+## Boston Celtics injury report
+Injury/Illness - Wisdom Teeth Extraction (2026-12-25, MIA@BOS). Prior reporting (2026-12-24): Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports. Williams is set to miss another contest following a dental procedure, but his absence should have little effect on Boston's rotation. The center has appeared in just one game for the Celtics this season while spending most of his time in the G League.
+  
+  Expected back 28 Dec [...] 
+## Is Amari Williams playing on Monday 28 December 2026?
+Amari Williams is listed as Out for the Boston Celtics, so he is not expected to play on Monday 28 December 2026. Injury/Illness - Wisdom Teeth Extraction (2026-12-25, MIA@BOS). Prior reporting (2026-12-24): Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports.
 ----------------------------------------
 
 
@@ -508,7 +426,8 @@ MECCS: [NBA] Los Angeles Lakers vs Philadelphia 76ers (UTC: 2026-12-25T22:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Los Angeles Lakers: Luka Doncic (Day-To-Day - Quadriceps)
+- [ESPN Injury] Los Angeles Lakers: Luka Doncic (Out - Quadriceps)
+- [ESPN Injury] Philadelphia 76ers: Adem Bona (Day-To-Day - Hamstring)
 - [ESPN Injury] Philadelphia 76ers: LeBron James (Day-To-Day - Back)
 - [ESPN Injury] Philadelphia 76ers: Joel Embiid (Out - Ankle)
 - [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
@@ -567,10 +486,6 @@ PHI 76ers
 The Los Angeles Lakers list 1 player on the injury report: Luka Doncic (Day-to-Day, expected back 25 Dec). Their next game is against the Philadelphia 76ers tomorrow, who list 3 players: Ariel Hukporti (Out, expected back 1 Oct), Joel Embiid (Out, expected back 29 Dec) and LeBron James (Out, expected back 25 Dec). The report was last updated Thursday 24 December at 4:40 AM ET.
 
 Updated Thu, Dec 24 4:40 AM ET [...] 
-## Los Angeles Lakers injury report
-Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury. Doncic never returned after leaving Wednesday's contest, but assuming he won't need imaging, a crisis for the Lakers and Luka managers may have been averted. We'll see if he's able to suit up for the Christmas Day game against former teammate LeBron James and the 76ers.
-  
-  Expected back 25 Dec [...] 
 ## Philadelphia 76ers injury report
 James should be ready and available for his first visit to LA to face his former Lakers squad on Christmas Day.
   
@@ -596,7 +511,9 @@ PFLaRavia27.1 min proj
 
 Jake LaRavia
 
-CKessler32.9 min proj
+CKessler32.9 min proj [...] 
+## Who is injured for the Philadelphia 76ers?
+The Philadelphia 76ers list 3 players: Ariel Hukporti (Out, expected back 1 Oct), Joel Embiid (Out, expected back 29 Dec) and LeBron James (Out, expected back 25 Dec). They play the Los Angeles Lakers next tomorrow, and both lists sit side by side on this page.
 ----------------------------------------
 FORRÁS: 76ers vs. Lakers Prediction, Odds & Props (Dec 25) | OPTIMAL (https://www.optimal-bet.com/nba/games/a570a410-3e5b-440a-99c3-92f954bac9c8/76ers-at-lakers-2026-12-25)
 TARTALOM:
@@ -652,6 +569,32 @@ Get every Saint Picks pick
 
 Premium picks, full analysis and our verified track record.
 ----------------------------------------
+FORRÁS: Lakers vs 76ers Christmas Day Preview: Injury Watch & Keys (https://infanitytv.com/lakers-vs-76ers-christmas-day-preview-injury-watch)
+TARTALOM:
+The Lakers vs 76ers Christmas Day showdown arrives at Crypto.com Arena on Friday, December 25, 2026 at 2:00 PM PT with two playoff contenders navigating major injury questions on the NBA’s showcase holiday stage. Televised nationally on ABC and ESPN, the afternoon clash pits the 23-7 Los Angeles Lakers against the 19-11 Philadelphia 76ers in the first regular-season meeting between the franchises this season.
+----------------------------------------
+FORRÁS: 76ers vs Lakers Preview, Injuries & Stats | Dec 25 (https://statchasers.com/nba/los-angeles-lakers-vs-philadelphia-76ers/2026-12-25)
+TARTALOM:
+# 76ers vs Lakers Game Preview: December 25, 2026
+## 76ers vs Lakers Rotation & Fantasy Workload
+NBA Standard points
+| 76ers rotation: minutes and fantasy points per game, season with last 5 beneath, and fantasy points per minute |  |  |  |
+|---|---|---|---|
+| Player | MPG | FP/G | FP/min |
+| Tyrese Maxey S | 35.133.7 | 39.234.1 | 1.12 |
+| VJ Edgecombe S | 34.435.4 | 31.927.1 | 0.93 |
+| LeBron James Out S | 32.933.1 | 37.734.0 | 1.15 |
+| Jaylen Brown | 32.727.3 | 35.229.8 | 1.08 |
+| Joel Embiid Out S | 31.931.4 | 40.842.4 | 1.28 | [...] 
+| Dean Wade | 26.126.1 | 16.616.3 | 0.64 |
+| Kentavious Caldwell-Pope | 23.923.2 | 14.313.5 | 0.60 |
+| Anfernee Simons | 21.619.7 | 13.89.1 | 0.64 |
+| Dominick Barlow S | 18.116.6 | 19.913.9 | 1.10 |
+| Adem Bona | 14.312.8 | 12.38.8 | 0.86 |
+| Jabari Walker | 14.18.5 | 12.44.5 | 0.88 | [...] 
+Same five players started 2 of the last 5 games: LeBron James, Joel Embiid, Tyrese Maxey, Dominick Barlow, VJ Edgecombe. Past starters from box scores, not a lineup announcement.
+- With LeBron James out (6 games missed, 23 played): Adem Bona +9.1 min, +10.8 FP; Dean
+----------------------------------------
 FORRÁS: 76ers vs. Lakers (Dec 25, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401909099/76ers-lakers)
 TARTALOM:
 # Philadelphia 76ers @ Los Angeles Lakers
@@ -667,10 +610,6 @@ Los Angeles Lakers
 | Name | Status | Est. Return |
 |---|---|---|
 |  | GTDFace | Dec 23 |
-----------------------------------------
-FORRÁS: Philadelphia 76ers at Los Angeles Lakers - NBA Game Summary - Dec 25, 2026 | USA TODAY (https://sportsdata.usatoday.com/basketball/nba/summary/3015433)
-TARTALOM:
-19-11 TV: ABC, ESPN, ESPD LAL -3.5 O/U 223.5 Los Angeles Lakers LAL 23-7 , 1st in Pacific, 2nd in Western 23-7 Summary Stats News Odds Advertisement Game Info Crypto.com Arena Los Angeles, California Coverage ABC, ESPN, ESPD Standings 76ers 2nd in Eastern Atlantic Lakers 1st in Western Pacific Odds LAL -3.5 O/U 223.5 View All Game Odds Highlights & Analysis Injuries 76ers Lakers Philadelphia 76ers LeBron James SF Expected Return:Dec 25 Dec 22 Low back Joel Embiid C Expected Return:Jan 1 Dec 20 [...] Left ankle Ariel Hukporti C Expected Return:Oct 1 Oct 05 Ruptured right Achilles tendon View 76ers Full Injuries Los Angeles Lakers No current injuries View Lakers Full Injuries View Full Injuries Advertisement Schedules 76ers Lakers Philadelphia 76ers @ LAC 6-23 @ SAC 4-25 @ PHX 15-15 @ MIL 5-27 vs ATL 18-11 vs HOU 22-8 L 97-124 @ CHA 10-18 L 96-107 vs DAL 15-11 W 111-108 @ ORL 13-11 L 101-133 vs ORL 12-11 L 100-118 View 76ers Full Schedule Los Angeles Lakers vs MEM 21-11
 ----------------------------------------
 FORRÁS: 76ers vs Lakers Starting Lineups and Depth Charts, Dec 25 (https://statz.ai/nba/games/los-angeles-lakers-vs-philadelphia-76ers-2026-12-25/preview/lineups)
 TARTALOM:
@@ -804,72 +743,48 @@ Min
 
 SG
 ----------------------------------------
-FORRÁS: Lakers News Update PH on Facebook: "NBA | Regular Season – PHI vs LAL 2026–27 Regular Season • Game #31 • Game Preview Saturday, Decembe…" (https://www.facebook.com/groups/497458787964223/posts/1913508046359283)
+FORRÁS: 76ers vs Lakers Odds, Player Props & Lines (Dec 25) | IntelliPickz (https://intellipickz.com/nba/games/philadelphia-76ers-vs-los-angeles-lakers-2026-12-25)
 TARTALOM:
-Location: Crypto com Arena, Los Angeles, CA
-Philadelphia 76ers (19–11) vs Los Angeles Lakers (23–7)
-LAST GAME LEADERS – LOS ANGELES LAKERS (110–132 L vs DEN):
- * Luka Dončić: 24 PTS | 2 REB | 8 AST | 2 STL (7–15 FGM)
- * Austin Reaves: 18 PTS | 3 REB | 4 AST (7–17 FGM)
- * Ziaire Williams: 16 PTS | 1 REB | 1 STL (6–9 FGM)
- * Cameron Carr: 11 PTS | 2 REB | 1 AST (4–11 FGM)
- * Collin Sexton: 10 PTS | 1 AST (4–8 FGM)
-* Sandro Mamukelashvili: 7 PTS | 6 REB | 1 BLK (2–5 FGM) [...] 
-Matchup Breakdown:
-Both squads enter this marquee Christmas Day showdown at Crypto com Arena looking to bounce back from lopsided losses. The Los Angeles Lakers (23–7) saw their five-game winning streak snapped in a 132–110 defeat to Denver, a night overshadowed by Luka Dončić exiting in the third quarter with a right quad contusion after tallying 24 points and 8 assists. Austin Reaves added 18 points and 4 assists, while Ziaire Williams (16 PTS) and Cameron Carr (11 PTS) sparked the bench. [...] Impact Summary:
-With tipoff set for Saturday morning in Manila (Sat, Dec. 26 at 6:00 AM PH / Fri, Dec. 25 at 5:00 PM ET / 2:00 PM PT), all eyes are on Luka Dončić's injury status as the Redick Effect Lakers aim to defend home court and stay firmly in the race at the top of the Western Conference!
-#LakeShow #PHIvsLAL #NBAChristmas #NBA2026 #LakersNation #PurpleAndGold #Sixers #LukaDoncic #AustinReaves #JaylenBrown #TyreseMaxey #RegularSeason #RedickEffect #NBAGameDay #NBATrending
-----------------------------------------
-FORRÁS: Los Angeles Lakers vs. Philadelphia 76ers - December 25, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/philadelphia-76ers-vs-los-angeles-lakers-2026-12-25-14-00)
-TARTALOM:
-# Los Angeles Lakers vs. Philadelphia 76ers - December 25, 2026
-76ers logo Lakers logo
+# Lakersvs 76ers
+## Injuries 4
+- Out
+Ariel Hukporti
+  
+  PHI· C
+  
+  Achilles: Hukporti went down with an Achilles injury in Monday's preseason opener against the Knicks, and an MRI has since revealed a rupture. He signed a one-year deal with the 76ers over the summer, so Hukporti will be an unrestricted free agent come season's end. With Hukporti's year already finished, Adem Bona (foot) should assume the backup center role behind Joel Embiid once healthy.
+- Out [...] 
+Joel Embiid
+  
+  PHI· C
+  
+  Ankle: Embiid didn't practice Sunday and is now set to spend at least the next week on the inactive list due to an ankle injury. With the star big man sidelined, Adem Bona and Dominick Barlow (illness) are candidates to see increased playing time at center.
+- Out [...] 
+Luka Doncic
+  
+  LAL· PG
+  
+  Quadriceps: Doncic never returned after leaving Wednesday's contest, but assuming he won't need imaging, a crisis for the Lakers and Luka managers may have been averted. We'll see if he's able to suit up for the Christmas Day game against former teammate LeBron James and the 76ers.
+  
+  
 
-Crypto.com Arena
-
-Injuries logoR. Rupert-avatar
-
-R. Rupert
-
-J. Embiid-avatar
-
-J. Embiid
-
-L. James-avatar
-
-L. James
-
-A. Hukporti-avatar
-
-A. Hukporti
-
-Injuries logoA. Thiero-avatar
-
-A. Thiero
-
-Team Comparison PHI logo LAL logo
-
-PHI logo
+## Standings
 
 PHI
 
+2nd East Atlantic
+
+19-11
+
+3.0 GB
+
 LAL
 
-LAL logo
+1st West Pacific
 
-League Rankings
+23-7
 
-PHI logo
-
-LAL LAL logo
-
-LAL logo
-
-Season Leaders PHI logoPHI avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar [...] PHI logo
-
-LAL LAL logo
-
-LAL logoavataravataravataravataravataravataravataravataravataravatar
+—
 ----------------------------------------
 
 
@@ -992,194 +907,6 @@ B. Hyland-avatar
 B. Hyland
 
 D. DiVincenzo-avatar
-----------------------------------------
-FORRÁS: Thunder vs. Timberwolves (Dec 25, 2026) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401909100)
-TARTALOM:
-# Oklahoma City Thunder @ Minnesota Timberwolves
-## Season Leaders
-Points
-
-Ayo Dosunmu  
-\
-17.9  
-\
-A. Dosunmu#13  
-\
-50.6 FG%, 86.0 FT%  
-\
-17.9
-
-Rebounds
-
-Isaiah Hartenstein  
-\
-11.1  
-\
-I. Hartenstein#55  
-\
-8.2 DRPG, 2.9 ORPG  
-\
-11.1
-
-Rebounds
-
-Rudy Gobert  
-\
-10.1  
-\
-R. Gobert#27  
-\
-6.9 DRPG, 3.2 ORPG  
-\
-10.1
-
-Assists
-
-Shai Gilgeous-Alexander  
-\
-5.4  
-\
-S. Gilgeous-Alexander#2  
-\
-2.1 TOPG, 34.3 MPG  
-\
-5.4
-
-Assists
-
-LaMelo Ball  
-\
-5.7  
-\
-L. Ball#1O  
-\
-3.3 TOPG, 28.4 MPG  
-\
-5.7
-
-Full Player Stats
-
-## Injury Report
-
-Oklahoma City Thunder [...] NameStatusEst. Return
-
-Jaylin WilliamsJ. WilliamsF
-
-GTDBack
-
-Dec 10
-
-Jalen WilliamsJ. WilliamsG
-
-OutLeg
-
-Mar 2
-
-Thomas SorberT. SorberC
-
-OutKnee
-
-Jan 31
-
-Cason WallaceC. WallaceG
-
-OutShoulder
-
-Mar 2
-
-Chet HolmgrenC. HolmgrenC
-
-OutKnee
-
-Jan 2
-
-Minnesota Timberwolves
-
-NameStatusEst. Return
-
-Donte DiVincenzoD. DiVincenzoG
-
-OutAchilles
-
-Jan 3
-
-Jaylen ClarkJ. ClarkG
-
-GTDHamstring
-
-Dec 10
-
-Jaden McDanielsJ. McDanielsF
-
-GTDIllness
-
-Dec 10
-
-LaMelo BallL. BallG
-
-GTDAnkle
-
-Dec 10 [...] 
-
-Anthony EdwardsA. EdwardsG
-
-OutKnee
-
-Dec 21
-
-Full Injury Report
-
-## Team Stats
-
-  
-\
-OKC
-
-  
-\
-MIN
-
-112.7
-
-Points
-
-115.6
-
-111.0
-
-Points Against
-
-106.3
-
-46%
-
-Field Goal %
-
-48%
-
-45.3
-
-Rebounds
-
-46.9
-
-23.5
-
-Assists
-
-25.3
-
-4.9
-
-Blocks
-
-5.2
-
-8.1
-
-Steals
-
-8.6
 ----------------------------------------
 FORRÁS: Thunder vs Timberwolves Starting Lineups, Dec 25 (https://statz.ai/nba/games/minnesota-timberwolves-vs-oklahoma-city-thunder-2026-12-25/preview/lineups)
 TARTALOM:
@@ -1324,25 +1051,48 @@ Cason Wallace
 
 Alex Caruso (hip) is listed as questionable against Minnesota. Chet Holmgren (hip) and Nikola Topic (ACL) are both out.
 ----------------------------------------
-FORRÁS: Result: Oklahoma City Thunder @ Minnesota Timberwolves? (Dec 25) — LLM Odds (https://llmodds.com/market/nba-2026-12-26-okc-at-min-result)
+FORRÁS: Rudy Gobert's status updated ahead of Timberwolves vs Thunder (https://dunkingwithwolves.com/rudy-gobert-status-updated-ahead-timberwolves-thunder)
 TARTALOM:
-# Result: Oklahoma City Thunder @ Minnesota Timberwolves? (Dec 25)
-## What could move it
-### ▲Case for Minnesota Timberwolves
-- Thunder missing Chet Holmgren and Jalen Williamsbleacherreport.comHolmgren has a patellar tendon tear and was expected to miss about two months from Oct 30. Williams and Cason Wallace are also listed out, which thins OKC's frontcourt and second creator.
-- Timberwolves' better record and home court at Target Centersportbusy.comA pre-game snapshot lists Minnesota at 18-7 against OKC at 12-12. The Wolves beat OKC twice at home last season. [...] 
+# Is Rudy Gobert playing against the Thunder?
+Rudy Gobert was a new addition to the Timberwolves' injury report on Thursday, listed as questionable due to back spasms. It is uncertain whether he will play.
 
-### ▼Case against Minnesota Timberwolves
-- Shai Gilgeous-Alexander and OKC's recent three-game win streakabc30.comOKC beat Phoenix on Dec 10 and Sacramento on Dec 16 for three straight wins, with SGA scoring 25-27 a night. That recent form shows the slump is easing.
-- Possible Chet Holmgren return near Christmasbleacherreport.comA two-month timeline from Oct 30 ends right around Dec 25, so OKC could be stronger than its injury list suggests. [...] 
-Oklahoma City is much weaker than its 2025-26 title team. On Oct 30, 2026 the Thunder said Chet Holmgren has a small patellar tendon tear and would miss about two months. Cason Wallace was also ruled out, and a Squawka season preview lists Jalen Williams among players out for months. The Thunder fell to 11-12 after a 1…
-----------------------------------------
-FORRÁS: Thunder vs Timberwolves Prediction and Odds: Christmas 2026 (https://guaranteedsportpicks.com/insights/thunder-vs-timberwolves-prediction-december-25-2026)
-TARTALOM:
-# Thunder vs Timberwolves odds and line movement
-These are early Christmas lines, posted three days out, and the official injury reports for December 25 were not out when we checked. Lines this far out tend to move once teams rule players in or out, so check the number again on Christmas morning. Our free plays are on our free NBA picks page. [...] 
-# Thunder vs Timberwolves injury report
-Edwards had arthroscopic knee surgery in late October and has no timetable, per CBS Sports, RotoWire and iHeart. Donte DiVincenzo (Achilles) is targeting January, per Eurohoops and ESPN, and Joan Beringer (knee) is out. Bones Hyland (ankle) and Terrence Shannon Jr. (wrist) are listed questionable by one source and out by another. [...] Oklahoma City is without Jalen Williams (fibula and ankle surgery, out until at least March), Holmgren (patellar tendon tear, about January 2), Ajay Mitchell (season) and Cason Wallace (shoulder), per ESPN and CBS Sports. Alex Caruso (ankle) was ruled out for Tuesday against Detroit, per RotoWire.
+## Timberwolves projected starting lineup vs Thunder
+
+Rob Dillingham
+
+Anthony Edwards
+
+Nickeil Alexander-Walker
+
+Jaden McDaniels
+
+Naz Reid [...] 
+
+## Timberwolves injury report
+
+Mike Conley (right index finger sprain), Anthony Edwards (right hip soreness) and Rudy Gobert (low back spasms) are questionable.
+
+Donte DiVincenzo (left great toe sprain), Jesse Edwards (two-way) and Julius Randle (right groin strain) all listed as out on the official injury report. Everyone else is available to play.
+
+## Thunder projected starting lineup vs Timberwolves
+
+Jalen Williams
+
+Isaiah Hartenstein
+
+Shai Gilgeous-Alexander
+
+Aaron Wiggins [...] 
+
+Luguentz Dort
+
+## Thunder injury report
+
+Alex Caruso (hip), Ousmane Dieng (right soleus strain), Ajay Mitchell (toe), Nikola Topic (knee) and Cason Wallace (shoulder) are all out against Minnesota.
+
+## How to watch Timberwolves-Thunder
+
+Timberwolves vs Thunder will air on national television on TNT. Wolves fans can also tune in to the action on FanDuel Sports Network where Michael Grady and Jim Petersen will call the game.
 ----------------------------------------
 FORRÁS: Thunder at Timberwolves Christmas Day: Preview, TV, Time (https://techorcoffee.com/blog/thunder-at-timberwolves-christmas-day-preview-tv-time)
 TARTALOM:
@@ -1356,15 +1106,43 @@ TARTALOM:
 - Alex Caruso: out with a left ankle sprain.
 - Thomas Sorber: out after right knee surgery.
 - Jaylin Williams: out through illness for the December 23 game. [...] 
+Mitchell is the clearest long-term absence. The surgery and recovery cases also make it probable that several of these players remain unavailable on Christmas, but the official Christmas report is the one that counts.
+
+Jaylin Williams is different because illness can clear quickly. Caruso's ankle sprain also needs a game-day update rather than an assumption either way. [...] 
 ### Minnesota Timberwolves injuries
 - Anthony Edwards: out after right knee arthroscopy; he had missed Minnesota's previous 26 games entering December 23.
 - Donte DiVincenzo: out after right Achilles tendon repair.
 - Joan Beringer: out with a left knee sprain.
 - Terrence Shannon Jr.: wrist contusion; listed questionable in the initial December 23 report and out in later updates that day.
-- Bones Hyland: questionable with a right ankle sprain. [...] 
-Edwards played only four games this season before the knee procedure, averaging 33.3 points in that small sample. One December 23 report estimated a December 28 return, which would put Christmas just before that date.
+- Bones Hyland: questionable with a right ankle sprain.
+----------------------------------------
+FORRÁS: Thunder vs Timberwolves Christmas Day Preview: Short-Handed OKC Meets Edwards-Less Wolves, Odds, Livestream (https://www.ibtimes.com.au/timberwolves-thunder-christmas-nba-preview-1881803)
+TARTALOM:
+# Thunder vs Timberwolves Christmas Day Preview: Short-Handed OKC Meets Edwards-Less Wolves, Odds, Livestream
+INJURY REPORT
 
-That makes Edwards expected, or probable, to miss this game based on the information available on December 23. It is not the same as an official Christmas Day ruling, so fans should check the final report before assuming the lineups.
+Oklahoma City's list is long. Jalen Williams (leg), Chet Holmgren (knee), and Cason Wallace (shoulder) are out long term, and Ajay Mitchell (knee) is out for the rest of the season. Alex Caruso also missed Tuesday's game.
+
+Holmgren could be close. He was given an 8-to-10-week timeline after his October injury, but the team has not announced a return date. [...] Minnesota is also missing its leader. Anthony Edwards (knee) has played only four games this season. The NBA's injury report lists him out following right knee arthroscopy. ESPN projects a Dec. 28 return.
+
+PLAYERS TO WATCH
+
+Oklahoma City needs secondary scoring. Jared McCain has averaged 17.2 points and 2.8 threes over his last 21 games.
+----------------------------------------
+FORRÁS: Last minute News, Reports, Injuries before OKC Thunder vs Minnesota Timberwolves (https://www.youtube.com/watch?v=kWscOp78PM0)
+TARTALOM:
+# Last minute News, Reports, Injuries before OKC Thunder vs Minnesota Timberwolves
+Aday Mara remains OUT with a shin injury, Jaylin Williams is STILL OUT with back spasms, and the Thunder continue to navigate significant absences throughout their roster.
+
+And tonight's game against Minnesota could have MASSIVE implications for the NBA Cup!
+
+In today's episode of Thunder Digest, Ryan Breeden talks ALL the latest OKC Thunder injury reports, last-minute news, key matchups, and NBA Cup scenarios before the Thunder face the Timberwolves! [...] ⚡ ALEX CARUSO IS BACK — Why Caruso's return is so important for Oklahoma City's defense, perimeter rotations, and overall depth.
+
+⚡ ADAY MARA STILL OUT — The latest on Mara's shin injury and why his absence is especially concerning against Minnesota's talented frontcourt.
+
+⚡ JAYLIN WILLIAMS STILL SIDELINED — JWill remains out with back spasms as Oklahoma City's big-man depth continues to be stretched thin. [...] 
+## Transcript
+The Thunder are set to host the Timberwolves in a big-time NBA Cup showdown and we've got some changes to the OKC injury report. Some good and some bad. The injury report is out and Alice Caruso is no longer on it. He missed the last three games with a hip injury. OKC going 1 and two in those games. The same report still lists seven Thunder players out including a Daim Mara who will now miss a third consecutive game with a shin contusion that joins Jay Will's back problem.
 ----------------------------------------
 
 
@@ -1374,11 +1152,13 @@ MECCS: [NBA] Golden State Warriors vs Denver Nuggets (UTC: 2026-12-26T03:30Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Golden State Warriors: De'Anthony Melton (Out - Knee)
+- [ESPN Injury] Golden State Warriors: Draymond Green (Out - Abdomen)
+- [ESPN Injury] Golden State Warriors: Stephen Curry (Day-To-Day - Elbow)
 - [ESPN Injury] Golden State Warriors: Moses Moody (Out - Knee)
 - [ESPN Injury] Golden State Warriors: Jimmy Butler III (Out - Knee)
-- [ESPN Injury] Golden State Warriors: Kristaps Porzingis (Out - Illness)
-- [ESPN Injury] Denver Nuggets: DeMar DeRozan (Out - Personal)
+- [ESPN Injury] Denver Nuggets: Spencer Jones (Out - Thumb)
 - [ESPN Injury] Denver Nuggets: Trevon Brazile (Out - Thumb)
+- [ESPN Injury] Denver Nuggets: DeMar DeRozan (Out - Personal)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/den/denver-nuggets">Denver Nuggets</a> (16-12, seventh in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/gs/golden-state-warriors">Golden State Warriors</a> (15-14, 10th in the Western Conference)
@@ -1428,34 +1208,6 @@ Reports for December 25 are not yet submitted. Statuses below come from the late
 - Golden State Warriors: Jimmy Butler III (Out, right ACL surgery), Moses Moody (Out, left patellar tendon surgery) and Kristaps Porziņģis (Out, not with team). Draymond Green was Out and Curry and De'Anthony Melton were Questionable for December 20. Gui Santos was Probable. [...] 
 - Denver Nuggets: From the December 19, 2:00 PM ET report, Trevon Brazile was Out (right thumb sprain) and missed December 19. Rui Hachimura started against the Lakers on December 19 and played 33 minutes. Denver's full status for December 25 is not available.
 Expected lineups are not confirmed. Denver's December 19 starters were Murray, Braun, Johnson, Hachimura and Jokić; Golden State's December 18 starters were Curry, Podziemski, Santos, Lendeborg and Bassey, per NBA.com box scores.
-----------------------------------------
-FORRÁS: Nuggets at Warriors Prediction & Odds (Dec. 25, 2026) - OG.com (https://og.com/learn/nuggets-at-warriors-prediction-dec-25-2026)
-TARTALOM:
-# Denver Nuggets at Golden State Warriors start time, prediction and lineups (Dec. 25, 2026)
-## What is the latest team news?
-### What is the latest on the Warriors?
-Curry has played through right elbow inflammation, and Green has missed the last two games with an abdominal injury. Al Horford, Gary Payton II and De'Anthony Melton have also carried injury designations this week. Moses Moody is out after knee surgery, and Jimmy Butler and Kristaps Porzingis are not available. [...] The Warriors have held Curry and Green out of back-to-back games this season. The December 25 game follows a day off after the December 23 game at the Clippers, so no back-to-back applies.
-
-## What are the projected starting lineups?
-
-### How could the Nuggets line up?
-
-Projected starting five:
-- Jamal Murray
-- Christian Braun
-- Cameron Johnson
-- Rui Hachimura
-- Nikola Jokic [...] 
-This projection follows the starting group from the December 21 win. Jones and Dunn came off the bench in that game, and Marvin Bagley III played 19 minutes as the backup big.
-
-### How could the Warriors line up?
-
-Projected starting five:
-- Stephen Curry
-- Brandin Podziemski
-- Gui Santos
-- Yaxel Lendeborg
-- Charles Bassey
 ----------------------------------------
 FORRÁS: Nuggets vs. Warriors (Dec 25, 2026) Pregame - ESPN (https://www.espn.com/nba/preview/_/gameId/401909101)
 TARTALOM:
@@ -1537,25 +1289,18 @@ Kristaps Porzingis, Jimmy Butler and Moses Moody will not play for the Warriors,
 
 It has already been pointed out that the Warriors play much better when their best player is in the lineup, and they have already demonstrated that once this season against this opponent, when they blew out the Nuggets.
 ----------------------------------------
-FORRÁS: Nuggets at Warriors Christmas Day Preview: How to Watch (https://techorcoffee.com/blog/nuggets-at-warriors-christmas-day-preview-how-to-watch)
+FORRÁS: Nuggets vs Warriors Prediction and Odds: Christmas Day 2026 (https://guaranteedsportpicks.com/insights/nuggets-vs-warriors-prediction-december-25-2026)
 TARTALOM:
-# Nuggets at Warriors Christmas Day Preview: How to Watch
-## Injury report and probable availability
-### Denver Nuggets injuries
-- Trevon Brazile: Out for December 23 with a right thumb sprain.
-- Cam Whitmore: Listed out on a G League assignment for December 23.
-- Jokic and Murray: No injury designation reported as of December 23, so both are probable to headline Denver's lineup, pending the Christmas report.
-Denver's list is short, which helps. The Nuggets' bigger question is chemistry after the trade, not availability. [...] 
+# Nuggets vs Warriors odds and line movement
+These are early Christmas lines, posted three days out, and the official injury reports for December 25 were not out when we checked. Lines this far out tend to move once teams rule players in or out, so check the number again on Christmas morning. Our free plays are on our free NBA picks page. [...] 
+# Nuggets vs Warriors by the numbers
+Season figures are from ESPN box scores through December 21, 2026. Effective field goal percentage counts a three as one and a half makes. ESPN's BPI win chance is shown as outside data.
 
-### Golden State Warriors injuries
-- Stephen Curry: Questionable for December 23 with right elbow injury management after resting against Dallas.
-- Draymond Green: Questionable for December 23 with left abdominal injury management; he has also had a recent cortisone injection in his right shoulder.
-- Jimmy Butler III: Out while recovering from right ACL repair surgery.
-- Moses Moody: Out while recovering from left patellar tendon repair surgery. [...] 
-- De'Anthony Melton: Out for December 23 with left knee injury management.
-- Kristaps Porzingis: Out, not with the team after stepping away in the preseason.
-- Charles Bassey: Probable for December 23 with an illness.
-- Al Horford: Rested against Dallas on the front side of a back-to-back, with the plan for the veterans to travel and play the next night.
+## Nuggets vs Warriors injury report
+
+Curry was questionable Sunday with right elbow inflammation and played, per TSN and Roundtable. Draymond Green missed Sunday with a left abdominal injury, his third absence in five games, per TSN and CBS Sports. [...] Jimmy Butler (knee) and Moses Moody (knee) are out until about mid-January, De'Anthony Melton (knee) is out, and Kristaps Porzingis is away from the team, per ESPN and CBS.
+
+Denver lists only Trevon Brazile (thumb) as out, per Yahoo and ESPN. Nikola Jokic and Jamal Murray were not on the Nuggets' Monday report.
 ----------------------------------------
 FORRÁS: Nuggets vs Warriors Starting Lineups and Depth Charts, Dec 25 (https://statz.ai/nba/games/golden-state-warriors-vs-denver-nuggets-2026-12-25/preview/lineups)
 TARTALOM:
@@ -1691,18 +1436,39 @@ SG
 
 Shooting Guard
 ----------------------------------------
-FORRÁS: Nuggets vs Warriors Prediction and Odds: Christmas Day 2026 (https://guaranteedsportpicks.com/insights/nuggets-vs-warriors-prediction-december-25-2026)
+FORRÁS: Warriors list Gary Payton II questionable, three out for Nuggets game | All Football (https://m.dongqiudi.com/en/news/390543)
 TARTALOM:
-# Nuggets vs Warriors odds and line movement
-These are early Christmas lines, posted three days out, and the official injury reports for December 25 were not out when we checked. Lines this far out tend to move once teams rule players in or out, so check the number again on Christmas morning. Our free plays are on our free NBA picks page. [...] 
-# Nuggets vs Warriors by the numbers
-Season figures are from ESPN box scores through December 21, 2026. Effective field goal percentage counts a three as one and a half makes. ESPN's BPI win chance is shown as outside data.
+Home›
 
-## Nuggets vs Warriors injury report
+NBA›
 
-Curry was questionable Sunday with right elbow inflammation and played, per TSN and Roundtable. Draymond Green missed Sunday with a left abdominal injury, his third absence in five games, per TSN and CBS Sports. [...] Jimmy Butler (knee) and Moses Moody (knee) are out until about mid-January, De'Anthony Melton (knee) is out, and Kristaps Porzingis is away from the team, per ESPN and CBS.
+Basketball news› Warriors list Gary Payton II questionable, three out for Nuggets game
 
-Denver lists only Trevon Brazile (thumb) as out, per Yahoo and ESPN. Nikola Jokic and Jamal Murray were not on the Nuggets' Monday report.
+# Warriors list Gary Payton II questionable, three out for Nuggets game
+
+Warriors list Gary Payton II questionable, three out for Nuggets game
+
+In 30 seconds
+- Gary Payton II is questionable for the Warriors with left knee swelling.
+- Jimmy Butler, Moses Moody and Kristaps Porzingis remain out for Golden State.
+- Denver's injury report lists only Spencer Jones ahead of Thursday's game. [...] 
+Denver arrives close to full strength under David Adelman, with Spencer Jones the only name on the Nuggets' injury report. Nikola Jokic and Stephen Curry are both expected to feature for their respective teams.
+
+Only half a game separates the Nuggets, seventh in the Western Conference, and the Warriors, ninth, with both currently inside the play-in tournament seeding spots. Golden State will look to close that gap with a win on their home floor.
+----------------------------------------
+FORRÁS: Nuggets vs. Warriors: Where to Watch, TV Channel and Time (Dec. 25) (https://www.fubo.tv/news/nba/denver-nuggets-vs-golden-state-warriors-where-to-watch-december-25-2026)
+TARTALOM:
+# What to Watch For
+The new Denver pieces are worth watching. Dunn’s 4.0 steals per game could test a Warriors team that moves the ball well, and Jones Jr. brings shot-blocking to the other end.
+
+Golden State has its own questions in the rotation. De’Anthony Melton is day-to-day with a knee issue. That leaves minutes for players like Podziemski, Brandon Williams (11.0 points) and Charles Bassey (9.7 points, 6.9 rebounds) to make an impact against Denver’s frontcourt. [...] 
+# Golden State Warriors Injury Report
+Jimmy Butler III – Knee (Out) – The Warriors said on Friday (Oct. 16) that Butler could return sometime between January and February as he continues recovering from a torn right ACL, per Anthony Slater of ESPN.  
+De’Anthony Melton – Knee (Day To Day) – Melton did not play on Wednesday’s (Dec. 23) game against the Clippers.
+
+## Denver Nuggets Injury Report
+
+Trevon Brazile – Thumb (Day To Day) – Brazile did not play on Wednesday’s (Dec. 23) game against the Lakers.
 ----------------------------------------
 
 
@@ -1773,45 +1539,6 @@ Bears [...]
 ## Questions
 ### Who is injured for this game?
 Packers: Karl Brooks (Injured Reserve), Collin Oliver (Injured Reserve), Warren Brinson (Injured Reserve), Tucker Kraft (Injured Reserve), Josh Whyle (Injured Reserve), Brandon Cisse (Doubtful). Bears: Zavier Scott (Injured Reserve), Ozzy Trapilo (Injured Reserve), Kyler Gordon (Doubtful), Elijah Hicks (Doubtful), Colston Loveland (Questionable), Cam Lewis (Questionable). Source: ESPN injury report.
-----------------------------------------
-FORRÁS: Packers vs. Bears Prediction, Odds & Props (Dec 25) | OPTIMAL (https://www.optimal-bet.com/nfl/games/e10ec5fe-072e-4f70-adc8-a62a12767121/packers-at-bears-2026-12-25)
-TARTALOM:
-# Packers vs. Bears
-32%Win probability CHI
-
-68%
-
-The Chicago Bears host the Green Bay Packers on Friday, December 25 at 1:00 PM ET at Soldier Field. The Bears are 5.5-point favorites and the total is 49.5. OPTIMAL's fair odds give the Bears a 68% chance to win and the Packers 32%. This page compares spread, total and moneyline odds across sportsbooks, alternate lines included, alongside the injury report and player props. [...] 
-
-## Injury report
-### Green Bay Packers
-- Jayden ReedWRIR
-- Josh WhyleTEIR
-- Luke MusgraveTEOUT
-- Thomas YassminTEIR
-- Tucker KraftTEIR
-- McCallan CastlesTEQ
-- Skyy MooreWRQ
-### Chicago Bears
-- Brittain BrownRBIR
-- Cole KmetTEIR
-- Colston LovelandTEOUT
-- Hayden LargeTEIR
-- Nikola KalinicTEIR
-- Stephen CarlsonTEIR
-- Zavier ScottRBIR
-## Player props
-
-Open a player for lines, projections and game logs
-
-No props posted yet
-
-### Chicago Bears
-
-No props posted yet [...] 
-## Packers vs. Bears questions
-### Who is injured for Packers vs. Bears?
-Packers: Jayden Reed (injured reserve), Josh Whyle (injured reserve), Luke Musgrave (out), Thomas Yassmin (injured reserve), Tucker Kraft (injured reserve), McCallan Castles (questionable), Skyy Moore (questionable). Bears: Brittain Brown (injured reserve), Cole Kmet (injured reserve), Colston Loveland (out), Hayden Large (injured reserve), Nikola Kalinic (injured reserve), Stephen Carlson (injured reserve), Zavier Scott (injured reserve).
 ----------------------------------------
 FORRÁS: Green Bay Packers at Chicago Bears - December 25th, 2026 - Soldier Field | Pro-Football-Reference.com (https://www.pro-football-reference.com/boxscores/202612250chi.htm)
 TARTALOM:
@@ -1893,7 +1620,17 @@ TARTALOM:
 # Packers at Bears: Injury Report
 Updated 3 December 2026
 
-The Green Bay Packers visit the Chicago Bears in Week 16 of the 2026 NFL season, on Friday, December 25 at 1:00 PM ET at Soldier Field. Open air · Grass. The Packers are 6-5 (4th in the NFC North), the Bears 9-2 (1st in the NFC North). The Packers went 3-3 down the stretch, the Bears 6-0.
+The Green Bay Packers visit the Chicago Bears in Week 16 of the 2026 NFL season, on Friday, December 25 at 1:00 PM ET at Soldier Field. Open air · Grass. The Packers are 6-5 (4th in the NFC North), the Bears 9-2 (1st in the NFC North). The Packers went 3-3 down the stretch, the Bears 6-0. [...] 
+- Chicago Bears stats, schedule and roster
+| Player | Team | Position | Status | Injury |
+|---|---|---|---|---|
+| Darnell Wright | CHI | OT | Questionable | Calf |
+| Caden Barnett | CHI | G | Out |  |
+| Elijah Hicks | CHI | S | Questionable | Concussion |
+| Jonathan Ford | GB | DT | IR, designated to return | Calf |
+| Hayden Large | CHI | TE | IR, designated to return | Abdomen |
+| Chris McClellan | GB | DT | Questionable | Ankle |
+| Micah Parsons | GB | DE | Questionable | Knee |
 ----------------------------------------
 FORRÁS: Trailer: Packers at Bears (https://www.packers.com/video/trailer-packers-at-bears-week-16-2026)
 TARTALOM:
@@ -1901,6 +1638,43 @@ TARTALOM:
 ## Latest Videos
 ### Matt LaFleur speaks on upcoming game vs. Bears
 Packers Head Coach Matt LaFleur spoke to the media on Wednesday to deliver injury updates and preview the Christmas Day matchup vs. the Bears.
+----------------------------------------
+FORRÁS: Everything Bears | Chicago Bears Official Website (https://www.chicagobears.com/content/everything)
+TARTALOM:
+# Everything Bears
+news It appears that reinforcements are arriving for the Bears just in time for their Christmas Day clash against the Packers, with Colston Loveland, Austin Booker, Cam Lewis and Dillon Thieneman all not given injury designations for the game.
+
+### Injury Update: Colston Loveland among four key Bears players expected to return against Packers
+
+Dec 24, 2026 [...] news After having the NFL’s longest active winning streak snapped at eight last Saturday night in Buffalo, the Bears (11-3) will look to rebound when they host the rival Packers (8-6) Christmas Day at Soldier Field.
+
+### Game Preview: Packers vs. Bears | 2026 Week 16
+
+Dec 24, 2026
+
+video
+
+### Bears-Packers Christmas Day hype trailer | Bears Buzz
+
+Dec 23, 2026
+
+Check out this game trailer for the Chicago Bears' Week 16 matchup with the Green Bay Packers. [...] 
+## DC Dennis Allen confident in Bears' depth at defensive back
+gallery
+
+### Practice Snaps: 2026 Week 16
+
+Dec 22, 2026
+
+The Bears were back on the Halas Hall practice fields Tuesday to continue preparing for their matchup with the Green Bay Packers on Christmas Day.
+
+video
+
+### Dennis Allen, Press Taylor, Richard Hightower on preparing for Packers | Press Conference
+
+Dec 22, 2026
+
+Defensive coordinator Dennis Allen, offensive coordinator Press Taylor and special teams coordinator Richard Hightower address the media Tuesday at Halas Hall.
 ----------------------------------------
 FORRÁS: Matt LaFleur speaks on upcoming game vs. Bears (https://www.packers.com/video/matt-lafleur-speaks-on-upcoming-game-vs-bears-dec-23-2026)
 TARTALOM:
@@ -2051,25 +1825,7 @@ DEN
 
 DEN logo
 
-League Rankings [...] 
-
-BUF logo
-
-DEN DEN logo
-
-DEN logo
-
-Season Leaders BUF logoBUF avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
-
-BUF logo
-
-DEN DEN logo
-
-DEN logoavataravataravataravataravataravataravataravataravataravataravataravataravataravataravataravataravataravatar
-
-Who's Had Best NFL Comeback Season? 📈
-
-Mahomes was favored but what Kittle is doing is crazy 🎥
+League Rankings
 ----------------------------------------
 FORRÁS: Buffalo Bills News on X: "An illness is making its way through the Denver Broncos' locker room, with five defensive players li…" (https://x.com/billsupdates/status/2135888930209747094)
 TARTALOM:
@@ -2116,8 +1872,6 @@ Zane Durant
 ----------------------------------------
 FORRÁS: Bills vs. Broncos: What Channel Is the Game On? TV and Time (Dec. 25) (https://www.fubo.tv/news/nfl/buffalo-bills-vs-denver-broncos-where-to-watch-december-25-2026)
 TARTALOM:
-# Buffalo Bills at Denver Broncos Game Information
-Buffalo (12-2) and Denver (11-3) hold the top two spots in the AFC, and this meeting bears directly on who finishes with the No. 1 seed. The Bills have already clinched the division and sit first in the conference. The Broncos are second in the conference and lead the AFC West. Buffalo has won 2 and Denver has won 3 going in, and the Bills’s most recent result was a 34-28 win over Chicago. [...] 
 # Denver Broncos Injury Report
 Nik Bonitto – Knee (Full Participation In Practice)  
 Jordan Turner – Elbow (Full Participation In Practice)  
@@ -2135,16 +1889,6 @@ Keleki Latu – Thumb (Did Not Participate In Practice)
 Greg Rousseau – Knee (Limited Participation In Practice)  
 T.J. Sanders – Shoulder (Full Participation In Practice)
 ----------------------------------------
-FORRÁS: How to Watch: Broncos vs. Bills (https://www.denverbroncos.com/news/denver-broncos-vs-buffalo-bills-how-to-watch-listen-and-live-stream-the-broncos-week-16-game)
-TARTALOM:
-The Broncos will host the Buffalo Bills at Empower Field at Mile High on Friday, Dec. 25 at 2:30 p.m. MT.
-
-## MATCHUP
-
-The Broncos (11-3) will host the Buffalo Bills (12-2) for a Christmas Day showdown in Week 16. Denver will aim to earn its fourth consecutive win and remain unbeaten at Empower Field at Mile High this season. With a win over the Bills, the Broncos would move into first place in the AFC ahead of Week 17. [...] 
-# INJURY UPDATE
-The Broncos released their second injury report on Tuesday. Tackle Mike McGlinchey was limited for the second consecutive day, while outside linebacker Jonathon Cooper, defensive tackle D.J. Jones, defensive tackle Tyler Onyedim, defensive tackle Malcolm Roach and inside linebacker Alex Singleton did not practice. For more, click here.
-----------------------------------------
 FORRÁS: Denver Broncos (https://www.denverbroncos.com)
 TARTALOM:
 # Denver Broncos
@@ -2154,21 +1898,31 @@ Bills Buffalo Bills 12-2
 
 Broncos Denver Broncos 11-3
 
+### Broncos elevate ILB Red Murdock, OLB Johnny Walker Jr. for Week 16 game vs. Bills
+
+The Broncos have added a pair of linebackers to their game-day roster for a Week 16 game against the Bills.
+
+The Broncos have added a pair of linebackers to their game-day roster for a Week 16 game against the Bills. [...] 
+## Broncos to wear Midnight Navy jerseys, Summit White pants on Christmas Day vs. Bills
+The Broncos are 3-0 in their Midnight Navy jerseys since the debut of the Mile High Collection ahead of the 2024 season.
+
+### Injury Report: Pair of Broncos return to practice, 5 players do not practice ahead of Week 16 game vs. Bills
+
+Safety JL Skinner (illness) and Eyioma Uwazurike (illness) both returned to practice as full participants on Wednesday. [...] 
+
 ### Broncos maintaining 'next game' focus, eager to 'compete against the best' in Christmas Day matchup vs. Josh Allen, Bills
 
 “It should bring the best out of you and the competitor out of you," outside linebacker Nik Bonitto said.
+----------------------------------------
+FORRÁS: How to Watch: Broncos vs. Bills (https://www.denverbroncos.com/news/denver-broncos-vs-buffalo-bills-how-to-watch-listen-and-live-stream-the-broncos-week-16-game)
+TARTALOM:
+The Broncos will host the Buffalo Bills at Empower Field at Mile High on Friday, Dec. 25 at 2:30 p.m. MT.
 
-“It should bring the best out of you and the competitor out of you," outside linebacker Nik Bonitto said. [...] 
-## Broncos to wear Summit White helmets for Week 16 Christmas Day matchup vs. Bills
-### Injury Report: T Mike McGlinchey estimated as limited, 4 Broncos listed as nonparticipants as Denver begins prep for Week 16 game vs. Bills
+## MATCHUP
 
-McGlinchey has started all 14 games this season for Denver and has played 94 percent of the team’s offensive snaps.
-
-### Denver Broncos Week 16 playoff and AFC West scenarios
-
-The NFL announced the following scenarios for the Broncos to clinch a playoff berth and the AFC West title in Week 16. [...] 
-## Latest Photos
-
+The Broncos (11-3) will host the Buffalo Bills (12-2) for a Christmas Day showdown in Week 16. Denver will aim to earn its fourth consecutive win and remain unbeaten at Empower Field at Mile High this season. With a win over the Bills, the Broncos would move into first place in the AFC ahead of Week 17. [...] 
+# INJURY UPDATE
+The Broncos released their second injury report on Tuesday. Tackle Mike McGlinchey was limited for the second consecutive day, while outside linebacker Jonathon Cooper, defensive tackle D.J. Jones, defensive tackle Tyler Onyedim, defensive tackle Malcolm Roach and inside linebacker Alex Singleton did not practice. For more, click here.
 ----------------------------------------
 FORRÁS: Buffalo Bills at Denver Broncos Preview: NFL Week 16 Matchup Analysis (December 25, 2026) | LineCrush Blog (https://www.linecrush.com/blog/2026-12-25-nfl-preview-buf-at-den)
 TARTALOM:
@@ -2350,9 +2104,9 @@ Lawrence was listed as full Tuesday. Obviously any absences would be significant
 ## Don't overlook Rams defense
 Rams LB Omar Speights, knee, was estimated as a nonparticipant Tuesday, and CB Josh Wallace, hamstring, was estimated as limited. Again, any absences would be noteworthy. It just remains to be seen whether they would result in more big-play opportunities, as opposed to more short-yardage, time-consuming plays. If the game remains close into the 4th quarter, neither QB may want to take undue chances and subject himself to additional punishment, content to kick a FG to win or tie.
 ----------------------------------------
-FORRÁS: Rams vs. Seahawks - Live Score - December 25, 2026 | FOX Sports (https://foxsports.com/nfl/week-16-los-angeles-rams-vs-seattle-seahawks-dec-25-2026-game-boxscore-11117)
+FORRÁS: Rams vs. Seahawks - Live Score - December 25, 2026 | FOX Sports (https://www.foxsports.com/nfl/week-16-los-angeles-rams-vs-seattle-seahawks-dec-25-2026-game-boxscore-11117)
 TARTALOM:
-INJURIES Seahawks Rams Seahawks PLAYER STATUS DeMarcus Lawrence LB Shoulder Out Ty Okada S Knee Out Nehemiah Pritchett CB Hamstring Out Zach Charbonnet RB Rest Questionable Jarran Reed DE Toe Questionable Rams No players are injured STANDINGS LEAGUE STANDINGS NFC WEST W-L-T DIV STRK 1 49ers Y 13-1 5-0 W7 2 Seahawks 8-5 2-2 W2 3 Rams 7-6 1-3 L2 4 Cardinals 4-9 1-4 W1 Y Clinched Division X Clinched Playoffs FOLLOW YOUR FAVORITES ADD MORE Follow your favorite leagues, teams and players to
+See More PLAYER NEWS PLAYER NEWS Zach Charbonnet SEA #26 · RB Charbonnet (concussion) has been ruled out for Friday's game against the Rams, Bob Condotta of The Seattle Times reports. Emanuel Wilson SEA #23 · RB Wilson is expected to operate as the Seahawks' RB1 against the Rams on Friday due to the absence of Zach Charbonnet (concussion), Bob Condotta of The Seattle Times reports. [...] INJURIES Seahawks Rams Seahawks No players are injured Rams PLAYER STATUS Davante Adams WR Hamstring Out STANDINGS LEAGUE STANDINGS NFC WEST W-L-T DIV STRK 1 49ers Y 13-1 5-0 W7 2 Seahawks 9-5 2-2 W3 3 Rams 8-6 1-3 W1 4 Cardinals 4-10 1-4 L1 Y Clinched Division X Clinched Playoffs FOLLOW YOUR FAVORITES ADD MORE Follow your favorite leagues, teams and players to personalize your FOX Sports experience.
 ----------------------------------------
 FORRÁS: Seattle Seahawks vs. Los Angeles Rams - December 25, 2026 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/los-angeles-rams-vs-seattle-seahawks-2026-12-25-17-15)
 TARTALOM:
