@@ -1,10 +1,23 @@
 import os
 import datetime
 import requests
-from tavily import TavilyClient
+try:
+    from tavily import TavilyClient
+except Exception:
+    TavilyClient = None
 
-TAVILY_KEY = os.environ["TAVILY_API_KEY"]
-tavily = TavilyClient(api_key=TAVILY_KEY)
+# A kereső opcionális: kulcs/kliens hiba esetén ESPN-only mód
+# (2026-12-27-i hibatűrés-javítás).
+tavily = None
+tavily_error = None
+try:
+    if TavilyClient is None:
+        raise RuntimeError("tavily csomag nem elérhető")
+    _key = os.getenv("TAVILY_API_KEY")
+    tavily = TavilyClient(_key)
+except Exception as e:
+    tavily_error = f"{type(e).__name__}: {e}"
+    print(f"Tavily nem elérhető, csak ESPN-adatok: {tavily_error}")
 
 LEAGUES = {
     "NBA": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
@@ -75,12 +88,22 @@ def gather_raw_intel(match):
     extra_terms = "starting goalie injury report" if match["league"] == "NHL" else "injury report projected lineup press conference"
     query = f'"{match["home"]}" "{match["away"]}" {today_date} {extra_terms}'
     
-    search_result = tavily.search(
-        query=query,
-        search_depth="basic",
-        max_results=8,
-        days=2
-    )
+    # Keresési hiba (pl. kvóta/API) nem állíthatja le a gyűjtést:
+    # az első hiba után a futás hátralévő részében nem keresünk újra.
+    global tavily, tavily_error
+    search_result = {"results": []}
+    if tavily is not None:
+        try:
+            search_result = tavily.search(
+                query=query,
+                search_depth="basic",
+                max_results=8,
+                days=2
+            )
+        except Exception as e:
+            tavily_error = f"{type(e).__name__}: {e}"
+            print(f"Keresési hiba, ESPN-only mód: {tavily_error}")
+            tavily = None
     
     block = f"==================================================\n"
     block += f"MECCS: [{match['league']}] {match['home']} vs {match['away']} (UTC: {match['time']})\n"
@@ -89,6 +112,8 @@ def gather_raw_intel(match):
     if match["espn_intel"]:
         block += f"--- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---\n{match['espn_intel']}\n\n"
         
+    if tavily_error:
+        block += f"[KERESÉS HIBA – csak ESPN adatok szerepelnek: {tavily_error}]\n\n"
     for r in search_result.get("results", []):
         block += f"FORRÁS: {r['title']} ({r['url']})\n"
         block += f"TARTALOM:\n{r['content']}\n"
@@ -108,7 +133,16 @@ if __name__ == "__main__":
         output_text += "Jelenleg nincs hátralévő mérkőzés a listázott ligákban."
     else:
         for m in selected_matches:
-            output_text += gather_raw_intel(m)
-            
+            try:
+                output_text += gather_raw_intel(m)
+            except Exception as e:
+                # Egy meccs hibája sem viheti el a teljes fájlt.
+                output_text += f"==================================================\nMECCS: [{m['league']}] {m['home']} vs {m['away']} (UTC: {m['time']})\n[GYŰJTÉSI HIBA: {type(e).__name__}: {e}]\n"
+                if m.get("espn_intel"):
+                    output_text += f"--- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---\n{m['espn_intel']}\n"
+                output_text += "\n\n"
+    if tavily_error:
+        output_text += f"\nMEGJEGYZÉS: a webkeresés hibázott ({tavily_error}), a fájl ESPN-adatokkal frissült.\n"
+
     with open("napi_adat.txt", "w", encoding="utf-8") as f:
         f.write(output_text)
