@@ -1,5 +1,5 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-27 20:31 UTC
-FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 20 (Összes hátralévő: 20)
+UTOLSÓ FRISSÍTÉS: 2026-12-27 22:50 UTC
+FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 17 (Összes hátralévő: 17)
 
 ==================================================
 MECCS: [NBA] Cleveland Cavaliers vs Washington Wizards (UTC: 2026-12-27T23:00Z)
@@ -9,7 +9,6 @@ MECCS: [NBA] Cleveland Cavaliers vs Washington Wizards (UTC: 2026-12-27T23:00Z)
 - [ESPN Injury] Cleveland Cavaliers: Jaylon Tyson (Out - Ankle)
 - [ESPN Injury] Cleveland Cavaliers: Nae'Qwan Tomlin (Out - Back)
 - [ESPN Injury] Washington Wizards: Tristan Vukcevic (Out - Hip)
-- [ESPN Injury] Washington Wizards: Will Riley (Day-To-Day - Head)
 - [ESPN Injury] Washington Wizards: Kyshawn George (Out - Groin)
 - [ESPN Injury] Washington Wizards: Justin Champagnie (Out - Foot)
 - [ESPN Injury] Washington Wizards: Jamir Watkins (Out - Knee)
@@ -120,7 +119,6 @@ MECCS: [NBA] New York Knicks vs Brooklyn Nets (UTC: 2026-12-27T23:00Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] New York Knicks: Mohamed Diawara (Out - Calf)
-- [ESPN Injury] New York Knicks: Landry Shamet (Out - Calf)
 - [ESPN Injury] New York Knicks: Miles McBride (Out - Groin)
 - [ESPN Injury] Brooklyn Nets: Nolan Traore (Out - Hamstring)
 
@@ -174,10 +172,10 @@ MECCS: [NBA] Orlando Magic vs Milwaukee Bucks (UTC: 2026-12-27T23:00Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Orlando Magic: Jase Richardson (Out - Concussion)
-- [ESPN Injury] Orlando Magic: Kevin Porter Jr. (Day-To-Day - Hip)
 - [ESPN Injury] Orlando Magic: Franz Wagner (Out - Ankle)
 - [ESPN Injury] Orlando Magic: Paolo Banchero (Out - Ankle)
 - [ESPN Injury] Orlando Magic: Goga Bitadze (Out - Pectoral)
+- [ESPN Injury] Orlando Magic: Noah Penda (Out - Hamstring)
 - [ESPN Injury] Milwaukee Bucks: Kyle Kuzma (Out - Abdomen)
 - [ESPN Injury] Milwaukee Bucks: Ousmane Dieng (Out - Finger)
 - [ESPN Injury] Milwaukee Bucks: Jaime Jaquez Jr. (Out - Ankle)
@@ -288,8 +286,8 @@ MECCS: [NBA] Detroit Pistons vs Portland Trail Blazers (UTC: 2026-12-28T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Detroit Pistons: Tolu Smith (Out - Knee)
 - [ESPN Injury] Detroit Pistons: Taurean Prince (Out - Knee)
-- [ESPN Injury] Detroit Pistons: Tolu Smith (Day-To-Day - Knee)
 - [ESPN Injury] Detroit Pistons: John Collins (Out - Ankle)
 - [ESPN Injury] Detroit Pistons: Jalen Duren (Out - Hamstring)
 - [ESPN Injury] Detroit Pistons: Cade Cunningham (Out - Knee)
@@ -344,11 +342,11 @@ MECCS: [NBA] San Antonio Spurs vs Atlanta Hawks (UTC: 2026-12-28T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] San Antonio Spurs: Jordan McLaughlin (Day-To-Day - Illness)
+- [ESPN Injury] San Antonio Spurs: Jordan McLaughlin (Out - Illness)
+- [ESPN Injury] San Antonio Spurs: Stephon Castle (Day-To-Day - Biceps)
 - [ESPN Injury] San Antonio Spurs: Victor Wembanyama (Out - Ankle)
 - [ESPN Injury] San Antonio Spurs: Maliq Brown (Day-To-Day - Lower Leg)
 - [ESPN Injury] San Antonio Spurs: Jayden Quaintance (Out - Knee)
-- [ESPN Injury] San Antonio Spurs: De'Aaron Fox (Out - Hamstring)
 - [ESPN Injury] Atlanta Hawks: Corey Kispert (Out - Personal)
 - [ESPN Injury] Atlanta Hawks: Aaron Wiggins (Out - Achilles)
 - [ESPN Injury] Atlanta Hawks: Mouhamed Gueye (Out - Foot)
@@ -405,11 +403,11 @@ MECCS: [NBA] Denver Nuggets vs Indiana Pacers (UTC: 2026-12-28T01:00Z)
 - [ESPN Injury] Denver Nuggets: Trevon Brazile (Out - Thumb)
 - [ESPN Injury] Denver Nuggets: Rui Hachimura (Day-To-Day - Illness)
 - [ESPN Injury] Denver Nuggets: DeMar DeRozan (Out - Personal)
+- [ESPN Injury] Indiana Pacers: T.J. McConnell (Day-To-Day - Hamstring)
+- [ESPN Injury] Indiana Pacers: Johnny Furphy (Day-To-Day - Knee)
 - [ESPN Injury] Indiana Pacers: Aaron Nesmith (Out - Ankle)
 - [ESPN Injury] Indiana Pacers: Pascal Siakam (Out - Personal)
-- [ESPN Injury] Indiana Pacers: Johnny Furphy (Day-To-Day - Knee)
 - [ESPN Injury] Indiana Pacers: Tyrese Haliburton (Out - Hamstring)
-- [ESPN Injury] Indiana Pacers: Quenton Jackson (Out - Foot)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/ind/indiana-pacers">Indiana Pacers</a> (14-17, ninth in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/den/denver-nuggets">Denver Nuggets</a> (17-12, seventh in the Western Conference)
@@ -511,10 +509,12 @@ MECCS: [NBA] LA Clippers vs Philadelphia 76ers (UTC: 2026-12-28T02:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] LA Clippers: Darius Garland (Day-To-Day - Ankle)
+- [ESPN Injury] LA Clippers: Baba Miller (Day-To-Day - Foot)
 - [ESPN Injury] LA Clippers: Isaiah Jackson (Out - Illness)
+- [ESPN Injury] LA Clippers: Brandon Ingram (Out - Heel)
+- [ESPN Injury] LA Clippers: Darius Garland (Out - Ankle)
 - [ESPN Injury] LA Clippers: Bradley Beal (Out - Knee)
-- [ESPN Injury] LA Clippers: Jordan Miller (Out - Shoulder)
+- [ESPN Injury] Philadelphia 76ers: LeBron James (Out - Back)
 - [ESPN Injury] Philadelphia 76ers: Joel Embiid (Out - Ankle)
 - [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
 
@@ -569,11 +569,11 @@ MECCS: [NBA] Los Angeles Lakers vs Memphis Grizzlies (UTC: 2026-12-28T02:00Z)
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Los Angeles Lakers: Cameron Carr (Day-To-Day - Hip)
 - [ESPN Injury] Los Angeles Lakers: Luka Doncic (Day-To-Day - Quadriceps)
+- [ESPN Injury] Memphis Grizzlies: Scotty Pippen Jr. (Day-To-Day - Back)
 - [ESPN Injury] Memphis Grizzlies: Quinten Post (Out - Ankle)
+- [ESPN Injury] Memphis Grizzlies: Kris Murray (Day-To-Day - Back)
 - [ESPN Injury] Memphis Grizzlies: Karim Lopez (Out - Hamstring)
 - [ESPN Injury] Memphis Grizzlies: Lawson Lovering (Day-To-Day - Toe)
-- [ESPN Injury] Memphis Grizzlies: Ty Jerome (Out - Hamstring)
-- [ESPN Injury] Memphis Grizzlies: GG Jackson (Out - Foot)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/mem/memphis-grizzlies">Memphis Grizzlies</a> (21-11, fourth in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/lal/los-angeles-lakers">Los Angeles Lakers</a> (23-8, second in the Western Conference)
@@ -620,64 +620,13 @@ MECCS: [NBA] Los Angeles Lakers vs Memphis Grizzlies (UTC: 2026-12-28T02:00Z)
 
 
 ==================================================
-MECCS: [NHL] St. Louis Blues vs New York Rangers (UTC: 2026-12-27T22:00Z)
-==================================================
-
---- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] St. Louis Blues: Dillon Dube (Injured Reserve - Neck)
-- [ESPN Injury] New York Rangers: Eeli Tolvanen (Injured Reserve - Lower Body)
-- [ESPN Injury] New York Rangers: Alberts Smits (Injured Reserve - Upper Body)
-- [ESPN Injury] New York Rangers: Aidan Thompson (Injured Reserve - Undisclosed)
-
-[ESPN PREVIEW]:
-<a href="http://www.espn.com/nhl/team/_/name/nyr/new-york-rangers">New York Rangers</a> (19-16-3, in the Metropolitan Division) vs. <a href="http://www.espn.com/nhl/team/_/name/stl/st-louis-blues">St. Louis Blues</a> (21-14-4, in the Central Division)
-
-
-              St. Louis; Sunday, 5 p.m. EST
-
-
-              BOTTOM LINE: The St. Louis Blues come into a matchup with the New York Rangers as winners of four consecutive games.
-
-
-              St. Louis has a 12-6-2 record in home games and a 21-14-4 record overall. The Blues have gone 9-4-1 in games they serve fewer penalty minutes than their opponents.
-
-
-              New York is 19-16-3 overall and 6-10-2 in road games. The Rangers are 16-3-2 in games they score three or more goals.
-
-
-              The matchup Sunday is the second time these teams play this season. The Rangers won 3-1 in the previous meeting.
-
-
-              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5080171/jimmy-snuggerud">Jimmy Snuggerud</a> has 21 goals and 12 assists for the Blues. <a href="http://www.espn.com/nhl/player/_/id/4697397/dylan-holloway">Dylan Holloway</a> has four goals and two assists over the past 10 games.
-
-
-              <a href="http://www.espn.com/nhl/player/_/id/4197146/adam-fox">Adam Fox</a> has three goals and 34 assists for the Rangers. <a href="http://www.espn.com/nhl/player/_/id/2562637/mika-zibanejad">Mika Zibanejad</a> has scored six goals and added six assists over the last 10 games.
-
-
-              LAST 10 GAMES: Blues: 6-3-1, averaging 3.6 goals, 5.8 assists, 4.6 penalties and 13.8 penalty minutes while giving up 3.5 goals per game.
-
-
-              Rangers: 4-4-2, averaging 2.4 goals, 4.8 assists, 4.3 penalties and 11 penalty minutes while giving up 3.9 goals per game.
-
-
-              INJURIES: Blues: Torey Krug: out for season (ankle), <a href="http://www.espn.com/nhl/player/_/id/4063268/dillon-dube">Dillon Dube</a>: out (neck).
-
-
-              Rangers: Joseph Veleno: out (lower-body), <a href="http://www.espn.com/nhl/player/_/id/3042095/oliver-bjorkstrand">Oliver Bjorkstrand</a>: out (upper body), <a href="http://www.espn.com/nhl/player/_/id/4233720/eeli-tolvanen">Eeli Tolvanen</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/3151297/igor-shesterkin">Igor Shesterkin</a>: out for season (lower body), <a href="http://www.espn.com/nhl/player/_/id/5136624/aidan-thompson">Aidan Thompson</a>: out (undisclosed), <a href="http://www.espn.com/nhl/player/_/id/5334
-
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
 MECCS: [NHL] Columbus Blue Jackets vs Edmonton Oilers (UTC: 2026-12-27T23:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Columbus Blue Jackets: Adam Fantilli (Day-To-Day - Illness)
+- [ESPN Injury] Columbus Blue Jackets: Adam Fantilli (Out - Illness)
 - [ESPN Injury] Columbus Blue Jackets: Dmitri Voronkov (Out - Lower Body)
-- [ESPN Injury] Edmonton Oilers: Shakir Mukhamadullin (Day-To-Day - Undisclosed)
+- [ESPN Injury] Edmonton Oilers: Shakir Mukhamadullin (Out - Undisclosed)
 - [ESPN Injury] Edmonton Oilers: Trent Frederic (Injured Reserve - Upper Body)
 - [ESPN Injury] Edmonton Oilers: Frederik Andersen (Injured Reserve - Knee)
 - [ESPN Injury] Edmonton Oilers: Zach Hyman (Injured Reserve - Impaired Vision)
@@ -791,8 +740,8 @@ MECCS: [NHL] New Jersey Devils vs Boston Bruins (UTC: 2026-12-28T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] New Jersey Devils: Cody Glass (Out - Upper Body)
 - [ESPN Injury] New Jersey Devils: Brett Pesce (Injured Reserve - Neck)
+- [ESPN Injury] New Jersey Devils: Cody Glass (Out - Upper Body)
 - [ESPN Injury] New Jersey Devils: Johnathan Kovacevic (Injured Reserve - Ankle)
 - [ESPN Injury] Boston Bruins: Jeremy Swayman (Out - Illness)
 - [ESPN Injury] Boston Bruins: Will Borgen (Injured Reserve - Undisclosed)
@@ -849,7 +798,7 @@ MECCS: [NHL] New York Islanders vs Ottawa Senators (UTC: 2026-12-28T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] New York Islanders: Ilya Sorokin (Day-To-Day - Lower Body)
+- [ESPN Injury] New York Islanders: Ilya Sorokin (Out - Lower Body)
 - [ESPN Injury] New York Islanders: Bo Horvat (Injured Reserve - Lower Body)
 - [ESPN Injury] New York Islanders: Mitchell Chaffee (Out - Lower Body)
 - [ESPN Injury] New York Islanders: Ryan Pulock (Injured Reserve - Shoulder)
@@ -906,8 +855,8 @@ MECCS: [NHL] Anaheim Ducks vs Colorado Avalanche (UTC: 2026-12-28T01:00Z)
 - [ESPN Injury] Anaheim Ducks: Troy Terry (Out - Lower Body)
 - [ESPN Injury] Anaheim Ducks: Jeff Malott (Injured Reserve - Lower Body)
 - [ESPN Injury] Anaheim Ducks: Tim Washe (Injured Reserve - Hamstring)
+- [ESPN Injury] Colorado Avalanche: Logan O'Connor (Out - Upper Body)
 - [ESPN Injury] Colorado Avalanche: Josh Manson (Injured Reserve - Ankle)
-- [ESPN Injury] Colorado Avalanche: Logan O'Connor (Day-To-Day - Upper Body)
 - [ESPN Injury] Colorado Avalanche: Mackenzie Blackwood (Out - Ankle)
 - [ESPN Injury] Colorado Avalanche: Trent Miner (Out - Lower Body)
 
@@ -946,105 +895,6 @@ MECCS: [NHL] Anaheim Ducks vs Colorado Avalanche (UTC: 2026-12-28T01:00Z)
 
 
               Avalanche: <a href="http://www.espn.com/nhl/player/_/id/3904177/mackenzie-blackwood">Mackenzie Blackwood</a>: out (ankle), <a href
-
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [NFL] Las Vegas Raiders vs Tennessee Titans (UTC: 2026-12-27T21:05Z)
-==================================================
-
---- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Las Vegas Raiders: Maxx Crosby (Out - Shoulder)
-- [ESPN Injury] Las Vegas Raiders: Dont'e Thornton Jr. (Out - Coach's Decision)
-- [ESPN Injury] Las Vegas Raiders: JJ Pegues (Out - Coach's Decision)
-- [ESPN Injury] Las Vegas Raiders: Darrell Luter Jr. (Out - Coach's Decision)
-- [ESPN Injury] Las Vegas Raiders: Michael Mayer (Out - Knee)
-- [ESPN Injury] Tennessee Titans: Chandler Zavala (Out - Coach's Decision)
-- [ESPN Injury] Tennessee Titans: Carnell Tate (Out - Ankle)
-- [ESPN Injury] Tennessee Titans: Corey Thornton (Out - Coach's Decision)
-- [ESPN Injury] Tennessee Titans: Truman Jones (Out - Hamstring)
-- [ESPN Injury] Tennessee Titans: John Franklin-Myers (Out - Concussion)
-
-[ESPN PREVIEW]:
-LAS VEGAS -- — If their college history is any indication, Sunday's meeting involving quarterbacks <a href="http://www.espn.com/nfl/player/_/id/4688380/cam-ward">Cam Ward</a> of Tennessee and <a href="http://www.espn.com/nfl/player/_/id/4837248/fernando-mendoza">Fernando Mendoza</a> of Las Vegas should make for quite an offensive show.
-
-
-              Both are still trying to find their way in the NFL, but Ward and Mendoza also have flashed why the <a href="https://apnews.com/hub/tennessee-titans">Titans</a> (3-11) and <a href="https://apnews.com/hub/las-vegas-raiders">Raiders</a> (5-9) each drafted them No. 1.
-
-
-              This is just the third time in the common-draft era — but all since 2019 — the two previous No. 1 picks who also were quarterbacks faced each other.
-
-
-              Each player, not surprisingly, downplayed the significance of the individual matchup.
-
-
-              “I think it’s not just the quarterback-versus-quarterback debate," said Mendoza, who went first overall in April. “I think it’s the entire team sport.”
-
-
-              Added Ward, who went No. 1 last year: "I’ve got to play the defense at the end of the day.”
-
-
-              They were involved in a pair of offensive shootouts in college.
-
-
-              Mendoza passed for 150 yards and two touchdowns to lead <a href="https://apnews.com/article/washington-state-california-ott-ward-bfd579d4b8816000cbbb945e129252b7?utm--source=copy&utm--medium=share">California to a 42-39 victory</a> over Washington State in 2023, though Ward (354 yards, three TDs) had the better numbers.
-
-
-              Ward transferred to Miami the following season and got a measure of revenge by rallying the No. 8 Hurricanes from 25 points down to a <a href="https://apnews.com/article/miami-cal-score-5bfa791266d2fb182364aaf53e012494?utm--source=copy&utm--medium=share">39-38 win over the Golden Bears</a>. He passed for 437 yards and two touchdowns, and Mendoza had 285 yards and two TDs.
-
-
-              Then, Ward was off to the NFL and Tennessee, and Mendoza transferred to Indiana, <a href="https://apnews.com/article/heisman-trophy-winner-645f544b5455ee74ec167fa632aa752d?utm--source=copy&utm--medium=share">won the Heisman Trophy</a> and led the Hoosiers <a href="https://apnews.com/article/miami-indiana-college-football-final-8b4fb15e43e10c890e16b57551b48523?utm--source=copy&utm--medium=share">to the national title</a>.
-
-
-              And now here they are, but with each team taking different app
-
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [NFL] Kansas City Chiefs vs San Francisco 49ers (UTC: 2026-12-27T21:25Z)
-==================================================
-
---- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Kansas City Chiefs: Garrett Nussmeier (Out - Coach's Decision)
-- [ESPN Injury] Kansas City Chiefs: Harrison Butker (Out - Coach's Decision)
-- [ESPN Injury] Kansas City Chiefs: Diego Pounds (Out - Coach's Decision)
-- [ESPN Injury] Kansas City Chiefs: Omarr Norman-Lott (Out - Knee)
-- [ESPN Injury] Kansas City Chiefs: Marcus Harris (Out - Coach's Decision)
-- [ESPN Injury] San Francisco 49ers: Dominick Puni (Out - Knee)
-- [ESPN Injury] San Francisco 49ers: Kurtis Rourke (Out - Coach's Decision)
-- [ESPN Injury] San Francisco 49ers: Deebo Samuel Sr. (Out - Shoulder)
-- [ESPN Injury] San Francisco 49ers: Khalid Kareem (Out - Coach's Decision)
-- [ESPN Injury] San Francisco 49ers: Deommodore Lenoir (Out - Knee - MCL)
-
-[ESPN PREVIEW]:
-KANSAS CITY, Mo. -- — The <a href="http://www.espn.com/nfl/team/_/name/sf/san-francisco-49ers">San Francisco 49ers</a> have lost five straight games to the <a href="http://www.espn.com/nfl/team/_/name/kc/kansas-city-chiefs">Kansas City Chiefs</a>, including <a href="https://apnews.com/article/super-bowl-2024-score-chiefs-49ers-49b5dca51c05ab0f259cef0d7da76c2d">two Super Bowls</a> in heartbreaking fashion.
-
-
-              Ending that skid Sunday would go a long way toward helping the Niners get back to the big game.
-
-
-              They <a href="https://apnews.com/article/49ers-chargers-score-597c099a9f71ecc859075f88662e8f6a">already have clinched the NFC West</a>, but a win over the Chiefs and some help in a couple of other games would allow the 49ers to clinch the No. 1 seed. And that would mean not only the lone first-round bye in the NFC, but also a path toward the Super Bowl — to be played down the California coast in Inglewood — that runs entirely through San Francisco.
-
-
-              “I’ve never beat them since I got here,” said 49ers linebacker <a href="http://www.espn.com/nfl/player/_/id/3138826/fred-warner">Fred Warner</a>, who in nine seasons with San Francisco was part of both Super Bowl losses to the Chiefs. "It is a huge challenge and opponent for us in the way of the things that we’re trying to go achieve, so there’s enough on the line as is. To try and make more of the situation I feel like will not help anybody.”
-
-
-              The 49ers (13-1) do need Chicago to lose or tie the Packers on Christmas, and Detroit to do likewise against the Giants on Monday night. But all they are worrying about is beating the Chiefs in Arrowhead Stadium for the first time since Dec. 26, 1982.
-
-
-              “It's going to be a great challenge, with the environment, the team, the history, the quarterback, the head coach, the tight end,” Warner said. “We’ve played in so many big games up to this point that we’re obviously battle-tested and we’re ready for this moment.”
-
-
-              Are the Chiefs?
-
-
-              That might have been an absurd question a few years ago, when the Chiefs beat the 49ers <a href="https://apnews.com/article/super-bowl-mahomes-chiefs-taylor-swift-vegas-14ec9984e04cb9906a29dd1db52315d1">25-22 in overtime in Las Vegas</a> to win the Super Bowl — a title that came on the heels of a second-half comeback to beat San Francisco in <a href="https://apnews.com/article/san-francisco-49ers-sports-general-super-bowl-football-ap-top-
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
