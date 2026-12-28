@@ -1,14 +1,15 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-28 16:50 UTC
-FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 12 (Összes hátralévő: 12)
+UTOLSÓ FRISSÍTÉS: 2026-12-28 20:30 UTC
+FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 11 (Összes hátralévő: 11)
 
 ==================================================
 MECCS: [NBA] Toronto Raptors vs New Orleans Pelicans (UTC: 2026-12-29T00:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Toronto Raptors: Scottie Barnes (Out - Knee)
+- [ESPN Injury] Toronto Raptors: Nate Bittle (Day-To-Day - Lower Leg)
 - [ESPN Injury] Toronto Raptors: Jamison Battle (Day-To-Day - Ankle)
 - [ESPN Injury] Toronto Raptors: Trayce Jackson-Davis (Out - Ankle)
-- [ESPN Injury] Toronto Raptors: Scottie Barnes (Out - Knee)
 - [ESPN Injury] Toronto Raptors: Kawhi Leonard (Out - Knee)
 
 [ESPN PREVIEW]:
@@ -167,15 +168,14 @@ MECCS: [NBA] Denver Nuggets vs Minnesota Timberwolves (UTC: 2026-12-29T03:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Denver Nuggets: Rui Hachimura (Day-To-Day - Illness)
-- [ESPN Injury] Denver Nuggets: Spencer Jones (Out - Thumb)
 - [ESPN Injury] Denver Nuggets: Trevon Brazile (Out - Thumb)
-- [ESPN Injury] Denver Nuggets: DeMar DeRozan (Out - Personal)
-- [ESPN Injury] Minnesota Timberwolves: Donte DiVincenzo (Day-To-Day - Achilles)
-- [ESPN Injury] Minnesota Timberwolves: Bones Hyland (Day-To-Day - Ankle)
-- [ESPN Injury] Minnesota Timberwolves: Jaylen Clark (Day-To-Day - Hamstring)
-- [ESPN Injury] Minnesota Timberwolves: Jonathan Kuminga (Day-To-Day - Shoulder)
+- [ESPN Injury] Denver Nuggets: Spencer Jones (Out - Thumb)
+- [ESPN Injury] Denver Nuggets: Rui Hachimura (Day-To-Day - Illness)
+- [ESPN Injury] Minnesota Timberwolves: Joan Beringer (Out - Knee)
+- [ESPN Injury] Minnesota Timberwolves: Jaylen Clark (Out - Hamstring)
 - [ESPN Injury] Minnesota Timberwolves: Terrence Shannon Jr. (Out - Wrist)
+- [ESPN Injury] Minnesota Timberwolves: Jonathan Kuminga (Out - Shoulder)
+- [ESPN Injury] Minnesota Timberwolves: Bones Hyland (Out - Ankle)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/min/minnesota-timberwolves">Minnesota Timberwolves</a> (21-12, fifth in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/den/denver-nuggets">Denver Nuggets</a> (18-12, seventh in the Western Conference)
@@ -219,75 +219,16 @@ MECCS: [NBA] Denver Nuggets vs Minnesota Timberwolves (UTC: 2026-12-29T03:30Z)
 
 
 ==================================================
-MECCS: [NHL] Minnesota Wild vs Vegas Golden Knights (UTC: 2026-12-28T19:00Z)
-==================================================
-
---- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Minnesota Wild: Marcus Foligno (Day-To-Day - Undisclosed)
-- [ESPN Injury] Minnesota Wild: Zach Bogosian (Out - Lower Body)
-- [ESPN Injury] Minnesota Wild: Yakov Trenin (Injured Reserve - Lower Body)
-- [ESPN Injury] Vegas Golden Knights: Rasmus Andersson (Day-To-Day - Lower Body)
-- [ESPN Injury] Vegas Golden Knights: Victor Olofsson (Day-To-Day - Undisclosed)
-- [ESPN Injury] Vegas Golden Knights: Brett Howden (Injured Reserve - Arm)
-
-[ESPN PREVIEW]:
-<a href="http://www.espn.com/nhl/team/_/name/vgk/vegas-golden-knights">Vegas Golden Knights</a> (20-9-10, in the Pacific Division) vs. <a href="http://www.espn.com/nhl/team/_/name/min/minnesota-wild">Minnesota Wild</a> (24-9-7, in the Central Division)
-
-
-              Saint Paul, Minnesota; Monday, 2 p.m. EST
-
-
-              BOTTOM LINE: The Minnesota Wild play the Vegas Golden Knights as losers of three in a row.
-
-
-              Minnesota has gone 10-3-4 in home games and 24-9-7 overall. The Wild have a 21-3-6 record when scoring three or more goals.
-
-
-              Vegas has a 20-9-10 record overall and a 9-5-4 record on the road. The Golden Knights are 3-3-5 in games they serve more penalty minutes than their opponents.
-
-
-              Monday's game is the second time these teams square off this season. The Wild won the previous matchup 4-2.
-
-
-              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/3942335/kirill-kaprizov">Kirill Kaprizov</a> has scored 23 goals with 33 assists for the Wild. <a href="http://www.espn.com/nhl/player/_/id/4320548/quinn-hughes">Quinn Hughes</a> has two goals and seven assists over the past 10 games.
-
-
-              Mitchell Marner has nine goals and 36 assists for the Golden Knights. <a href="http://www.espn.com/nhl/player/_/id/3042055/shea-theodore">Shea Theodore</a> has scored four goals with one assist over the last 10 games.
-
-
-              LAST 10 GAMES: Wild: 5-4-1, averaging 2.9 goals, 4.9 assists, two penalties and 4.6 penalty minutes while giving up 3.6 goals per game.
-
-
-              Golden Knights: 4-2-4, averaging 3.2 goals, 5.5 assists, 3.4 penalties and 8.2 penalty minutes while giving up 2.6 goals per game.
-
-
-              INJURIES: Wild: <a href="http://www.espn.com/nhl/player/_/id/3904188/yakov-trenin">Yakov Trenin</a>: out (lower body).
-
-
-              Golden Knights: <a href="http://www.espn.com/nhl/player/_/id/4024989/brett-howden">Brett Howden</a>: out (arm), <a href="http://www.espn.com/nhl/player/_/id/3904186/rasmus-andersson">Rasmus Andersson</a>: day to day (lower body), <a href="http://www.espn.com/nhl/player/_/id/3151096/victor-olofsson">Victor Olofsson</a>: day to day (undisclosed).
-
-
-              ------
-
-
-              The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/">Data Skrive</a> and data from <a href="https://www.sportradar.com">Sportradar</a>.
-
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
 MECCS: [NHL] Buffalo Sabres vs Detroit Red Wings (UTC: 2026-12-29T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Buffalo Sabres: Mattias Samuelsson (Injured Reserve - Lower Body)
 - [ESPN Injury] Buffalo Sabres: Ukko-Pekka Luukkonen (Out - Lower Body)
 - [ESPN Injury] Buffalo Sabres: Josh Norris (Out - Leg)
 - [ESPN Injury] Buffalo Sabres: Jason Zucker (Injured Reserve - Upper Body)
-- [ESPN Injury] Buffalo Sabres: Mattias Samuelsson (Injured Reserve - Lower Body)
 - [ESPN Injury] Buffalo Sabres: Noah Ostlund (Injured Reserve - Lower Body)
-- [ESPN Injury] Detroit Red Wings: Viktor Arvidsson (Day-To-Day - Upper Body)
+- [ESPN Injury] Detroit Red Wings: Viktor Arvidsson (Out - Upper Body)
 - [ESPN Injury] Detroit Red Wings: Sam Montembeault (Injured Reserve - Lower Body)
 - [ESPN Injury] Detroit Red Wings: Mason Appleton (Injured Reserve - Undisclosed)
 
@@ -337,7 +278,6 @@ MECCS: [NHL] Florida Panthers vs Nashville Predators (UTC: 2026-12-29T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Nashville Predators: Mavrik Bourque (Day-To-Day - Upper Body)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/nsh/nashville-predators">Nashville Predators</a> (20-10-8, in the Central Division) vs. <a href="http://www.espn.com/nhl/team/_/name/fla/florida-panthers">Florida Panthers</a> (22-11-5, in the Atlantic Division)
@@ -394,7 +334,6 @@ MECCS: [NHL] Washington Capitals vs Edmonton Oilers (UTC: 2026-12-29T00:00Z)
 - [ESPN Injury] Washington Capitals: Matt Roy (Day-To-Day - Undisclosed)
 - [ESPN Injury] Washington Capitals: Jordan Kyrou (Out - Upper Body)
 - [ESPN Injury] Washington Capitals: Boone Jenner (Injured Reserve - Finger)
-- [ESPN Injury] Washington Capitals: Jakob Chychrun (Injured Reserve - Upper Body)
 - [ESPN Injury] Edmonton Oilers: Shakir Mukhamadullin (Day-To-Day - Undisclosed)
 - [ESPN Injury] Edmonton Oilers: Trent Frederic (Injured Reserve - Upper Body)
 - [ESPN Injury] Edmonton Oilers: Frederik Andersen (Injured Reserve - Knee)
@@ -508,13 +447,12 @@ MECCS: [NHL] Winnipeg Jets vs San Jose Sharks (UTC: 2026-12-29T01:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Winnipeg Jets: Vladislav Namestnikov (Day-To-Day - Undisclosed)
+- [ESPN Injury] Winnipeg Jets: Vladislav Namestnikov (Day-To-Day - Illness)
 - [ESPN Injury] Winnipeg Jets: Nico Daws (Injured Reserve - Undisclosed)
 - [ESPN Injury] Winnipeg Jets: Gabriel Vilardi (Injured Reserve - Undisclosed)
-- [ESPN Injury] San Jose Sharks: Michael Misa (Day-To-Day - Upper Body)
+- [ESPN Injury] San Jose Sharks: Zack Ostapchuk (Injured Reserve - Lower Body)
+- [ESPN Injury] San Jose Sharks: Michael Misa (Out - Upper Body)
 - [ESPN Injury] San Jose Sharks: Yaroslav Askarov (Injured Reserve - Hand)
-- [ESPN Injury] San Jose Sharks: Igor Chernyshov (Injured Reserve - Upper Body)
-- [ESPN Injury] San Jose Sharks: Quentin Musty (Injured Reserve - Upper Body)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/sj/san-jose-sharks">San Jose Sharks</a> (20-18-3, in the Pacific Division) vs. <a href="http://www.espn.com/nhl/team/_/name/wpg/winnipeg-jets">Winnipeg Jets</a> (20-15-5, in the Central Division)
@@ -568,6 +506,7 @@ MECCS: [NHL] Vancouver Canucks vs Los Angeles Kings (UTC: 2026-12-29T02:30Z)
 - [ESPN Injury] Vancouver Canucks: Jake DeBrusk (Injured Reserve - Upper Body)
 - [ESPN Injury] Vancouver Canucks: Zeev Buium (Injured Reserve - Lower Body)
 - [ESPN Injury] Los Angeles Kings: Mikey Anderson (Injured Reserve - Lower Body)
+- [ESPN Injury] Los Angeles Kings: Erik Haula (Day-To-Day - Undisclosed)
 - [ESPN Injury] Los Angeles Kings: Darcy Kuemper (Injured Reserve - Lower Body)
 
 [ESPN PREVIEW]:
