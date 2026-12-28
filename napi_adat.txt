@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-28 00:10 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-28 06:15 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 12 (Összes hátralévő: 12)
 
 ==================================================
@@ -73,11 +73,11 @@ MECCS: [NBA] Phoenix Suns vs Golden State Warriors (UTC: 2026-12-29T02:00Z)
 - [ESPN Injury] Phoenix Suns: Dillon Brooks (Out - Knee)
 - [ESPN Injury] Phoenix Suns: Koa Peat (Out - Ankle)
 - [ESPN Injury] Phoenix Suns: Mark Williams (Out - Shoulder)
+- [ESPN Injury] Golden State Warriors: Draymond Green (Out - Rest)
 - [ESPN Injury] Golden State Warriors: De'Anthony Melton (Out - Knee)
-- [ESPN Injury] Golden State Warriors: Stephen Curry (Day-To-Day - Elbow)
+- [ESPN Injury] Golden State Warriors: Al Horford (Out - Rest)
+- [ESPN Injury] Golden State Warriors: Stephen Curry (Out - Knee)
 - [ESPN Injury] Golden State Warriors: Moses Moody (Out - Knee)
-- [ESPN Injury] Golden State Warriors: Jimmy Butler III (Out - Knee)
-- [ESPN Injury] Golden State Warriors: Kristaps Porzingis (Out - Illness)
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -93,10 +93,10 @@ MECCS: [NBA] Denver Nuggets vs Minnesota Timberwolves (UTC: 2026-12-29T03:30Z)
 - [ESPN Injury] Denver Nuggets: Spencer Jones (Out - Thumb)
 - [ESPN Injury] Denver Nuggets: Trevon Brazile (Out - Thumb)
 - [ESPN Injury] Denver Nuggets: DeMar DeRozan (Out - Personal)
+- [ESPN Injury] Minnesota Timberwolves: Jonathan Kuminga (Day-To-Day - Shoulder)
 - [ESPN Injury] Minnesota Timberwolves: Terrence Shannon Jr. (Out - Wrist)
 - [ESPN Injury] Minnesota Timberwolves: Bones Hyland (Out - Ankle)
 - [ESPN Injury] Minnesota Timberwolves: Donte DiVincenzo (Out - Achilles)
-- [ESPN Injury] Minnesota Timberwolves: Jonathan Kuminga (Day-To-Day - Foot)
 - [ESPN Injury] Minnesota Timberwolves: Jaylen Clark (Out - Hamstring)
 
 
@@ -409,7 +409,7 @@ MECCS: [NHL] Vancouver Canucks vs Los Angeles Kings (UTC: 2026-12-29T02:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Vancouver Canucks: Cole Reinhardt (Out - Abdomen)
+- [ESPN Injury] Vancouver Canucks: Cole Reinhardt (Injured Reserve - Abdomen)
 - [ESPN Injury] Vancouver Canucks: Elias Pettersson (Injured Reserve - Upper Body)
 - [ESPN Injury] Vancouver Canucks: Arshdeep Bains (Day-To-Day - Undisclosed)
 - [ESPN Injury] Vancouver Canucks: Jake DeBrusk (Injured Reserve - Upper Body)
