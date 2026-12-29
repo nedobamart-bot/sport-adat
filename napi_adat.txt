@@ -1,16 +1,17 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-29 15:07 UTC
-FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 23 (Összes hátralévő: 23)
+UTOLSÓ FRISSÍTÉS: 2026-12-29 20:31 UTC
+FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 20 (Összes hátralévő: 20)
 
 ==================================================
 MECCS: [NBA] Atlanta Hawks vs Chicago Bulls (UTC: 2026-12-30T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Atlanta Hawks: CJ McCollum (Out - Calf)
 - [ESPN Injury] Atlanta Hawks: Mouhamed Gueye (Out - Foot)
 - [ESPN Injury] Atlanta Hawks: Aaron Wiggins (Out - Achilles)
 - [ESPN Injury] Atlanta Hawks: Jalen Johnson (Out - Ankle)
 - [ESPN Injury] Atlanta Hawks: Corey Kispert (Day-To-Day - Personal)
-- [ESPN Injury] Atlanta Hawks: CJ McCollum (Out - Calf)
+- [ESPN Injury] Chicago Bulls: Zach Collins (Day-To-Day - Illness)
 - [ESPN Injury] Chicago Bulls: Nic Claxton (Day-To-Day - Foot)
 - [ESPN Injury] Chicago Bulls: Jalen Smith (Out - Calf)
 
@@ -60,15 +61,15 @@ MECCS: [NBA] Charlotte Hornets vs Orlando Magic (UTC: 2026-12-30T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Charlotte Hornets: Moussa Diabate (Out - Concussion)
-- [ESPN Injury] Charlotte Hornets: Coby White (Out - Groin)
-- [ESPN Injury] Charlotte Hornets: Naz Reid (Day-To-Day - Knee)
 - [ESPN Injury] Charlotte Hornets: Kon Knueppel (Out - Hamstring)
+- [ESPN Injury] Charlotte Hornets: Coby White (Out - Groin)
+- [ESPN Injury] Charlotte Hornets: Moussa Diabate (Out - Concussion)
+- [ESPN Injury] Charlotte Hornets: Naz Reid (Day-To-Day - Knee)
 - [ESPN Injury] Orlando Magic: Jonathan Isaac (Out - Knee)
 - [ESPN Injury] Orlando Magic: Paolo Banchero (Out - Ankle)
-- [ESPN Injury] Orlando Magic: Jase Richardson (Out - Concussion)
 - [ESPN Injury] Orlando Magic: Franz Wagner (Out - Ankle)
 - [ESPN Injury] Orlando Magic: Goga Bitadze (Out - Pectoral)
+- [ESPN Injury] Orlando Magic: Noah Penda (Out - Hamstring)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/orl/orlando-magic">Orlando Magic</a> (17-14, sixth in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/cha/charlotte-hornets">Charlotte Hornets</a> (13-18, 11th in the Eastern Conference)
@@ -121,8 +122,8 @@ MECCS: [NBA] Indiana Pacers vs LA Clippers (UTC: 2026-12-30T00:00Z)
 - [ESPN Injury] Indiana Pacers: Tyrese Haliburton (Out - Hamstring)
 - [ESPN Injury] Indiana Pacers: Quenton Jackson (Out - Foot)
 - [ESPN Injury] Indiana Pacers: Ben Sheppard (Out - Knee)
-- [ESPN Injury] LA Clippers: Isaiah Jackson (Out - Illness)
 - [ESPN Injury] LA Clippers: Baba Miller (Day-To-Day - Foot)
+- [ESPN Injury] LA Clippers: Isaiah Jackson (Out - Illness)
 - [ESPN Injury] LA Clippers: Darius Garland (Day-To-Day - Ankle)
 - [ESPN Injury] LA Clippers: Bradley Beal (Out - Knee)
 - [ESPN Injury] LA Clippers: Jordan Miller (Out - Shoulder)
@@ -287,6 +288,7 @@ MECCS: [NBA] Oklahoma City Thunder vs Milwaukee Bucks (UTC: 2026-12-30T01:00Z)
 - [ESPN Injury] Oklahoma City Thunder: Jalen Williams (Out - Leg)
 - [ESPN Injury] Oklahoma City Thunder: Thomas Sorber (Out - Knee)
 - [ESPN Injury] Oklahoma City Thunder: Cason Wallace (Out - Shoulder)
+- [ESPN Injury] Milwaukee Bucks: Ryan Rollins (Out - Back)
 - [ESPN Injury] Milwaukee Bucks: Jaime Jaquez Jr. (Out - Ankle)
 - [ESPN Injury] Milwaukee Bucks: Kyle Kuzma (Out - Abdomen)
 - [ESPN Injury] Milwaukee Bucks: Myles Turner (Out - Knee)
@@ -337,8 +339,8 @@ MECCS: [NBA] Portland Trail Blazers vs Brooklyn Nets (UTC: 2026-12-30T03:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Portland Trail Blazers: Donovan Clingan (Day-To-Day - Ankle)
 - [ESPN Injury] Portland Trail Blazers: Damian Lillard (Out - Calf)
+- [ESPN Injury] Portland Trail Blazers: Donovan Clingan (Day-To-Day - Ankle)
 - [ESPN Injury] Portland Trail Blazers: Vit Krejci (Out - Ankle)
 - [ESPN Injury] Portland Trail Blazers: Shaedon Sharpe (Out - Knee)
 - [ESPN Injury] Brooklyn Nets: Nolan Traore (Out - Hamstring)
@@ -389,9 +391,10 @@ MECCS: [NBA] Sacramento Kings vs Philadelphia 76ers (UTC: 2026-12-30T03:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Sacramento Kings: Leaky Black (Out - Ankle)
+- [ESPN Injury] Sacramento Kings: Leaky Black (Out - Foot)
 - [ESPN Injury] Sacramento Kings: Keegan Murray (Out - Ankle)
 - [ESPN Injury] Sacramento Kings: Ben Simmons (Out - Achilles)
+- [ESPN Injury] Philadelphia 76ers: Jaylen Brown (Day-To-Day - Hamstring)
 - [ESPN Injury] Philadelphia 76ers: Joel Embiid (Day-To-Day - Ankle)
 - [ESPN Injury] Philadelphia 76ers: LeBron James (Day-To-Day - Back)
 - [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
@@ -488,11 +491,10 @@ MECCS: [NHL] Montreal Canadiens vs Columbus Blue Jackets (UTC: 2026-12-30T00:00Z
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Montreal Canadiens: Ivan Demidov (Out - Ankle)
 - [ESPN Injury] Montreal Canadiens: Dylan Larkin (Injured Reserve - Lower Body)
 - [ESPN Injury] Montreal Canadiens: Juraj Slafkovsky (Out - Lower Body)
-- [ESPN Injury] Montreal Canadiens: Ivan Demidov (Out - Undisclosed)
 - [ESPN Injury] Montreal Canadiens: Kaiden Guhle (Injured Reserve - Upper Body)
-- [ESPN Injury] Columbus Blue Jackets: Adam Fantilli (Day-To-Day - Illness)
 - [ESPN Injury] Columbus Blue Jackets: Dmitri Voronkov (Out - Lower Body)
 
 [ESPN PREVIEW]:
@@ -595,11 +597,12 @@ MECCS: [NHL] Tampa Bay Lightning vs Nashville Predators (UTC: 2026-12-30T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Tampa Bay Lightning: Charle-Edouard D'Astous (Out - Undisclosed)
 - [ESPN Injury] Tampa Bay Lightning: Brandon Hagel (Day-To-Day - Lower Body)
-- [ESPN Injury] Tampa Bay Lightning: Charle-Edouard D'Astous (Day-To-Day - Undisclosed)
 - [ESPN Injury] Tampa Bay Lightning: Jake Guentzel (Out - Head)
 - [ESPN Injury] Tampa Bay Lightning: Sam O'Reilly (Out - Upper Body)
 - [ESPN Injury] Tampa Bay Lightning: Yanni Gourde (Out - Lower Body)
+- [ESPN Injury] Nashville Predators: Mavrik Bourque (Injured Reserve - Upper Body)
 - [ESPN Injury] Nashville Predators: Ross Colton (Day-To-Day - Upper Body)
 
 [ESPN PREVIEW]:
@@ -649,10 +652,8 @@ MECCS: [NHL] New York Rangers vs Detroit Red Wings (UTC: 2026-12-30T00:00Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] New York Rangers: Eeli Tolvanen (Injured Reserve - Lower Body)
-- [ESPN Injury] New York Rangers: Oliver Bjorkstrand (Injured Reserve - Upper Body)
 - [ESPN Injury] New York Rangers: Alberts Smits (Injured Reserve - Upper Body)
-- [ESPN Injury] New York Rangers: Joe Veleno (Injured Reserve - Lower Body)
-- [ESPN Injury] New York Rangers: Igor Shesterkin (Injured Reserve - Knee)
+- [ESPN Injury] New York Rangers: Aidan Thompson (Injured Reserve - Undisclosed)
 - [ESPN Injury] Detroit Red Wings: Viktor Arvidsson (Day-To-Day - Upper Body)
 - [ESPN Injury] Detroit Red Wings: Michael Brandsegg-Nygard (Day-To-Day - Upper Body)
 - [ESPN Injury] Detroit Red Wings: Sam Montembeault (Injured Reserve - Lower Body)
@@ -756,8 +757,7 @@ MECCS: [NHL] Chicago Blackhawks vs Vegas Golden Knights (UTC: 2026-12-30T01:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Chicago Blackhawks: Patrick Kane (Day-To-Day - Foot)
-- [ESPN Injury] Chicago Blackhawks: Teuvo Teravainen (Day-To-Day - Lower Body)
+- [ESPN Injury] Chicago Blackhawks: Patrick Kane (Out - Foot)
 - [ESPN Injury] Chicago Blackhawks: Bowen Byram (Injured Reserve - Upper Body)
 - [ESPN Injury] Chicago Blackhawks: Connor Bedard (Injured Reserve - Shoulder)
 - [ESPN Injury] Vegas Golden Knights: Rasmus Andersson (Day-To-Day - Lower Body)
@@ -813,7 +813,6 @@ MECCS: [NHL] Calgary Flames vs San Jose Sharks (UTC: 2026-12-30T01:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Calgary Flames: Zayne Parekh (Day-To-Day - Upper Body)
 - [ESPN Injury] Calgary Flames: Kevin Bahl (Injured Reserve - Achilles)
 - [ESPN Injury] San Jose Sharks: Michael Misa (Day-To-Day - Upper Body)
 - [ESPN Injury] San Jose Sharks: Zack Ostapchuk (Injured Reserve - Lower Body)
@@ -869,11 +868,9 @@ MECCS: [NHL] Colorado Avalanche vs St. Louis Blues (UTC: 2026-12-30T02:00Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Colorado Avalanche: Logan O'Connor (Out - Upper Body)
-- [ESPN Injury] Colorado Avalanche: Josh Manson (Injured Reserve - Ankle)
 - [ESPN Injury] Colorado Avalanche: Mackenzie Blackwood (Out - Ankle)
 - [ESPN Injury] Colorado Avalanche: Trent Miner (Out - Lower Body)
 - [ESPN Injury] St. Louis Blues: Dillon Dube (Injured Reserve - Neck)
-- [ESPN Injury] St. Louis Blues: Torey Krug (Injured Reserve - Ankle)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/stl/st-louis-blues">St. Louis Blues</a> (21-15-4, in the Central Division) vs. <a href="http://www.espn.com/nhl/team/_/name/col/colorado-avalanche">Colorado Avalanche</a> (22-10-5, in the Central Division)
@@ -923,9 +920,8 @@ MECCS: [NHL] Utah Mammoth vs New Jersey Devils (UTC: 2026-12-30T02:00Z)
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Utah Mammoth: Michael Carcone (Injured Reserve - Upper Body)
 - [ESPN Injury] Utah Mammoth: Maveric Lamoureux (Injured Reserve - Shoulder)
-- [ESPN Injury] New Jersey Devils: Cody Glass (Day-To-Day - Upper Body)
+- [ESPN Injury] New Jersey Devils: Luke Hughes (Out - Lower Body)
 - [ESPN Injury] New Jersey Devils: Brett Pesce (Injured Reserve - Neck)
-- [ESPN Injury] New Jersey Devils: Johnathan Kovacevic (Injured Reserve - Ankle)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/nj/new-jersey-devils">New Jersey Devils</a> (27-13, in the Metropolitan Division) vs. <a href="http://www.espn.com/nhl/team/_/name/utah/utah-mammoth">Utah Mammoth</a> (20-15-5, in the Central Division)
@@ -980,10 +976,8 @@ MECCS: [NHL] Seattle Kraken vs Philadelphia Flyers (UTC: 2026-12-30T02:40Z)
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Seattle Kraken: Ryker Evans (Injured Reserve - Upper Body)
-- [ESPN Injury] Seattle Kraken: Mackie Samoskevich (Injured Reserve - Upper Body)
 - [ESPN Injury] Seattle Kraken: Berkly Catton (Injured Reserve - Knee)
 - [ESPN Injury] Philadelphia Flyers: Owen Tippett (Injured Reserve - Lower Body)
-- [ESPN Injury] Philadelphia Flyers: Nikita Grebenkin (Injured Reserve - Back)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/phi/philadelphia-flyers">Philadelphia Flyers</a> (15-18-7, in the Metropolitan Division) vs. <a href="http://www.espn.com/nhl/team/_/name/sea/seattle-kraken">Seattle Kraken</a> (15-14-7, in the Pacific Division)
@@ -1037,13 +1031,11 @@ MECCS: [NHL] Anaheim Ducks vs Toronto Maple Leafs (UTC: 2026-12-30T03:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Anaheim Ducks: Ville Husso (Out - Lower Body)
 - [ESPN Injury] Anaheim Ducks: Troy Terry (Injured Reserve - Lower Body)
-- [ESPN Injury] Anaheim Ducks: Ville Husso (Day-To-Day - Lower Body)
 - [ESPN Injury] Anaheim Ducks: Jeff Malott (Injured Reserve - Lower Body)
 - [ESPN Injury] Anaheim Ducks: Tim Washe (Injured Reserve - Hamstring)
-- [ESPN Injury] Toronto Maple Leafs: Miles Wood (Injured Reserve - Undisclosed)
 - [ESPN Injury] Toronto Maple Leafs: Marshall Rifai (Injured Reserve - Lower Body)
-- [ESPN Injury] Toronto Maple Leafs: Max Domi (Injured Reserve - Back)
 - [ESPN Injury] Toronto Maple Leafs: Elvis Merzlikins (Injured Reserve - Shoulder)
 - [ESPN Injury] Toronto Maple Leafs: William Villeneuve (Injured Reserve - Knee)
 
@@ -1083,30 +1075,6 @@ MECCS: [NHL] Anaheim Ducks vs Toronto Maple Leafs (UTC: 2026-12-30T03:00Z)
 
               Maple Leafs: <a href="http://www.espn.com/nhl/player/_/id/4781709/cade-web
 
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Hull City vs Leeds United (UTC: 2026-12-29T19:30Z)
-==================================================
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Tottenham Hotspur vs Brighton & Hove Albion (UTC: 2026-12-29T19:30Z)
-==================================================
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Everton vs Manchester City (UTC: 2026-12-29T20:15Z)
-==================================================
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
 
