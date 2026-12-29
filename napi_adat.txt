@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-29 03:10 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-29 06:15 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 23 (Összes hátralévő: 23)
 
 ==================================================
@@ -595,8 +595,8 @@ MECCS: [NHL] Tampa Bay Lightning vs Nashville Predators (UTC: 2026-12-30T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Tampa Bay Lightning: Charle-Edouard D'Astous (Day-To-Day - Undisclosed)
-- [ESPN Injury] Tampa Bay Lightning: Jake Guentzel (Out - Undisclosed)
+- [ESPN Injury] Tampa Bay Lightning: Charle-Edouard D'Astous (Out - Undisclosed)
+- [ESPN Injury] Tampa Bay Lightning: Jake Guentzel (Out - Head)
 - [ESPN Injury] Tampa Bay Lightning: Sam O'Reilly (Out - Upper Body)
 - [ESPN Injury] Tampa Bay Lightning: Brandon Hagel (Out - Lower Body)
 - [ESPN Injury] Tampa Bay Lightning: Yanni Gourde (Out - Lower Body)
