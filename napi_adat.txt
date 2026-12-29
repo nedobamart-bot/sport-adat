@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-29 06:15 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-29 15:07 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 23 (Összes hátralévő: 23)
 
 ==================================================
@@ -595,12 +595,48 @@ MECCS: [NHL] Tampa Bay Lightning vs Nashville Predators (UTC: 2026-12-30T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Tampa Bay Lightning: Charle-Edouard D'Astous (Out - Undisclosed)
+- [ESPN Injury] Tampa Bay Lightning: Brandon Hagel (Day-To-Day - Lower Body)
+- [ESPN Injury] Tampa Bay Lightning: Charle-Edouard D'Astous (Day-To-Day - Undisclosed)
 - [ESPN Injury] Tampa Bay Lightning: Jake Guentzel (Out - Head)
 - [ESPN Injury] Tampa Bay Lightning: Sam O'Reilly (Out - Upper Body)
-- [ESPN Injury] Tampa Bay Lightning: Brandon Hagel (Out - Lower Body)
 - [ESPN Injury] Tampa Bay Lightning: Yanni Gourde (Out - Lower Body)
-- [ESPN Injury] Nashville Predators: Ross Colton (Out - Upper Body)
+- [ESPN Injury] Nashville Predators: Ross Colton (Day-To-Day - Upper Body)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/nsh/nashville-predators">Nashville Predators</a> (20-10-9, in the Central Division) vs. <a href="http://www.espn.com/nhl/team/_/name/tb/tampa-bay-lightning">Tampa Bay Lightning</a> (20-14-5, in the Atlantic Division)
+
+
+              Tampa, Florida; Tuesday, 7 p.m. EST
+
+
+              LINE: Lightning -157, Predators +129; over/under is 5.5
+
+
+              BOTTOM LINE: The Tampa Bay Lightning aim to break a four-game slide when they play the Nashville Predators.
+
+
+              Tampa Bay is 11-5-3 at home and 20-14-5 overall. The Lightning are 8-4-1 in games they score at least one power-play goal.
+
+
+              Nashville is 20-10-9 overall and 11-4-4 in road games. The Predators are 13-6-2 in games their opponents commit more penalties.
+
+
+              The teams match up Tuesday for the second time this season. The Predators won the previous matchup 5-4 in a shootout.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/3042083/jake-guentzel">Jake Guentzel</a> has 19 goals and 21 assists for the Lightning. <a href="http://www.espn.com/nhl/player/_/id/4065019/brandon-hagel">Brandon Hagel</a> has four goals and three assists over the past 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/5037/steven-stamkos">Steven Stamkos</a> has 19 goals and 22 assists for the Predators. <a href="http://www.espn.com/nhl/player/_/id/5436/roman-josi">Roman Josi</a> has five goals and six assists over the last 10 games.
+
+
+              LAST 10 GAMES: Lightning: 3-5-2, averaging 2.5 goals, 4.2 assists, 6.8 penalties and 23.8 penalty minutes while giving up 2.8 goals per game.
+
+
+              Predators: 5-2-3, averaging 3.4 goals, 5.5 assists, 3.2 penalties and 8.1 penalty minutes while giving up 3.1 goals per game.
+
+
+              INJURIES: Lightning: <a href="http://www.espn.com/nhl/player/_/id/3094261/yanni-gourde">Yanni Gourde</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/4588175/charle-edouard-d'astous">Charle-Edouard D'Astous</a>: day to day (undisclosed), <a href="http://www.espn.com/nhl/player/_/id/5146599/emil-lilleberg">Emil Lilleberg</a>: out (lower-body), <a href="http://www.espn.com/nhl/player/_/id/5216901/sam-o'reilly">Sam O'Reilly</a>: out (upper-body), <a href="http://www.espn.com/nhl/player/_/id/5080155/conor-geekie">Conor Geekie</a>: out (upper body), <a href="http://www.espn.com/nhl/player/_/id/4588205/pontus-holmberg">Pontus Holmberg</a
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -617,10 +653,46 @@ MECCS: [NHL] New York Rangers vs Detroit Red Wings (UTC: 2026-12-30T00:00Z)
 - [ESPN Injury] New York Rangers: Alberts Smits (Injured Reserve - Upper Body)
 - [ESPN Injury] New York Rangers: Joe Veleno (Injured Reserve - Lower Body)
 - [ESPN Injury] New York Rangers: Igor Shesterkin (Injured Reserve - Knee)
+- [ESPN Injury] Detroit Red Wings: Viktor Arvidsson (Day-To-Day - Upper Body)
 - [ESPN Injury] Detroit Red Wings: Michael Brandsegg-Nygard (Day-To-Day - Upper Body)
-- [ESPN Injury] Detroit Red Wings: Viktor Arvidsson (Out - Upper Body)
 - [ESPN Injury] Detroit Red Wings: Sam Montembeault (Injured Reserve - Lower Body)
 - [ESPN Injury] Detroit Red Wings: Mason Appleton (Injured Reserve - Undisclosed)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/det/detroit-red-wings">Detroit Red Wings</a> (15-19-5, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/nyr/new-york-rangers">New York Rangers</a> (20-16-3, in the Metropolitan Division)
+
+
+              New York; Tuesday, 7 p.m. EST
+
+
+              LINE: Rangers -159, Red Wings +131; over/under is 5.5
+
+
+              BOTTOM LINE: The Detroit Red Wings visit the New York Rangers after <a href="http://www.espn.com/nhl/player/_/id/5080152/marco-kasper">Marco Kasper</a>'s two-goal game against the <a href="http://www.espn.com/nhl/team/_/name/buf/buffalo-sabres">Buffalo Sabres</a> in the Red Wings' 6-2 win.
+
+
+              New York has a 13-6-1 record in home games and a 20-16-3 record overall. The Rangers have a 10-5-0 record in games they serve fewer penalty minutes than their opponents.
+
+
+              Detroit has a 15-19-5 record overall and a 6-9-2 record on the road. The Red Wings have gone 1-7-2 in games decided by a goal.
+
+
+              The teams meet Tuesday for the third time this season. The Rangers won the last meeting 5-4 in overtime. <a href="http://www.espn.com/nhl/player/_/id/4697468/will-cuylle">Will Cuylle</a> scored two goals in the victory.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/4697382/alexis-lafreniere">Alexis Lafreniere</a> has 17 goals and 23 assists for the Rangers. <a href="http://www.espn.com/nhl/player/_/id/2562637/mika-zibanejad">Mika Zibanejad</a> has four goals and seven assists over the past 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/3120307/viktor-arvidsson">Viktor Arvidsson</a> has 10 goals and 15 assists for the Red Wings. <a href="http://www.espn.com/nhl/player/_/id/4063433/alex-debrincat">Alex DeBrincat</a> has five goals and six assists over the past 10 games.
+
+
+              LAST 10 GAMES: Rangers: 5-4-1, averaging 2.5 goals, 4.8 assists, 4.3 penalties and 11 penalty minutes while giving up 3.7 goals per game.
+
+
+              Red Wings: 5-3-2, averaging 3.5 goals, 6.2 assists, 3.5 penalties and 7.6 penalty minutes while giving up three goals per game.
+
+
+              INJURIES: Rangers: Joseph Veleno: out (lower-body), <a href="http://www.espn.com/nhl/player/_/id/3042095/oliver-bjorkstrand">Oliver Bjorkstrand</a>: out (upper body), <a href="http://www.espn.com/nhl/player/_/id/4233720/eeli-tolvanen">Eeli Tolvanen</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/i
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -638,6 +710,42 @@ MECCS: [NHL] Pittsburgh Penguins vs Carolina Hurricanes (UTC: 2026-12-30T00:00Z)
 - [ESPN Injury] Pittsburgh Penguins: Owen Pickering (Out - Shoulder)
 - [ESPN Injury] Pittsburgh Penguins: Egor Chinakhov (Injured Reserve - Lower Body)
 
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/car/carolina-hurricanes">Carolina Hurricanes</a> (29-6-3, in the Metropolitan Division) vs. <a href="http://www.espn.com/nhl/team/_/name/pit/pittsburgh-penguins">Pittsburgh Penguins</a> (15-20-3, in the Metropolitan Division)
+
+
+              Pittsburgh; Tuesday, 7 p.m. EST
+
+
+              LINE: Hurricanes -225, Penguins +180; over/under is 6.5
+
+
+              BOTTOM LINE: Metropolitan Division opponents meet when the Pittsburgh Penguins play the Carolina Hurricanes.
+
+
+              Pittsburgh is 15-20-3 overall with a 1-4-1 record against the Metropolitan Division. The Penguins have a 5-3-0 record in games they convert at least one power play.
+
+
+              Carolina has gone 29-6-3 overall with an 11-2-0 record in Metropolitan Division play. The Hurricanes have gone 27-0-1 when scoring at least three goals.
+
+
+              Tuesday's game is the second time these teams square off this season. The Hurricanes won the last matchup 8-2.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/3114/sidney-crosby">Sidney Crosby</a> has 11 goals and 14 assists for the Penguins. <a href="http://www.espn.com/nhl/player/_/id/5080158/rutger-mcgroarty">Rutger McGroarty</a> has five goals and two assists over the last 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/3904173/sebastian-aho">Sebastian Aho</a> has 20 goals and 30 assists for the Hurricanes. <a href="http://www.espn.com/nhl/player/_/id/5103645/jackson-blake">Jackson Blake</a> has scored six goals with six assists over the last 10 games.
+
+
+              LAST 10 GAMES: Penguins: 5-4-1, averaging 3.1 goals, six assists, 3.5 penalties and 7.8 penalty minutes while giving up 3.3 goals per game.
+
+
+              Hurricanes: 8-2-0, averaging 4.4 goals, 6.3 assists, 2.9 penalties and 7.2 penalty minutes while giving up 1.9 goals per game.
+
+
+              INJURIES: Penguins: <a href="http://www.espn.com/nhl/player/_/id/4697404/egor-chinakhov">Egor Chinakhov</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/4316983/blake-lizotte">Blake Lizotte</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/4063401/samuel-girard">Samuel Girard</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/3042122/ryan-graves">Ryan Graves</a>: out (lower-body), <a href="http://www.espn.com/nhl/player/_/id/2562629/rickard-rakell">Rickard Rakell</a>: out (upper body), <a href="http://www.espn.com/n
+
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
 
@@ -652,9 +760,48 @@ MECCS: [NHL] Chicago Blackhawks vs Vegas Golden Knights (UTC: 2026-12-30T01:00Z)
 - [ESPN Injury] Chicago Blackhawks: Teuvo Teravainen (Day-To-Day - Lower Body)
 - [ESPN Injury] Chicago Blackhawks: Bowen Byram (Injured Reserve - Upper Body)
 - [ESPN Injury] Chicago Blackhawks: Connor Bedard (Injured Reserve - Shoulder)
-- [ESPN Injury] Vegas Golden Knights: Rasmus Andersson (Out - Lower Body)
-- [ESPN Injury] Vegas Golden Knights: Victor Olofsson (Out - Undisclosed)
+- [ESPN Injury] Vegas Golden Knights: Rasmus Andersson (Day-To-Day - Lower Body)
+- [ESPN Injury] Vegas Golden Knights: Victor Olofsson (Day-To-Day - Undisclosed)
 - [ESPN Injury] Vegas Golden Knights: Brett Howden (Injured Reserve - Arm)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/vgk/vegas-golden-knights">Vegas Golden Knights</a> (20-9-11, in the Pacific Division) vs. <a href="http://www.espn.com/nhl/team/_/name/chi/chicago-blackhawks">Chicago Blackhawks</a> (14-21-2, in the Central Division)
+
+
+              Chicago; Tuesday, 8 p.m. EST
+
+
+              LINE: Golden Knights -187, Blackhawks +151; over/under is 6.5
+
+
+              BOTTOM LINE: The Chicago Blackhawks host the Vegas Golden Knights after <a href="http://www.espn.com/nhl/player/_/id/5080157/frank-nazar">Frank Nazar</a> scored two goals in the Blackhawks' 3-1 win against the <a href="http://www.espn.com/nhl/team/_/name/phi/philadelphia-flyers">Philadelphia Flyers</a>.
+
+
+              Chicago has gone 9-9-1 in home games and 14-21-2 overall. The Blackhawks are 4-11-1 when they commit more penalties than their opponent.
+
+
+              Vegas has gone 9-5-5 on the road and 20-9-11 overall. The Golden Knights have a 3-2-5 record in games their opponents commit fewer penalties.
+
+
+              Tuesday's game is the second time these teams meet this season. The Golden Knights won the last matchup 5-2.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5149231/roman-kantserov">Roman Kantserov</a> has 15 goals and 12 assists for the Blackhawks. <a href="http://www.espn.com/nhl/player/_/id/5149194/oliver-moore">Oliver Moore</a> has three goals and one assist over the last 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/5545/mark-stone">Mark Stone</a> has 15 goals and 18 assists for the Golden Knights. Mitchell Marner has five goals and seven assists over the last 10 games.
+
+
+              LAST 10 GAMES: Blackhawks: 3-7-0, averaging 2.1 goals, 3.8 assists, 3.8 penalties and 10.3 penalty minutes while giving up 3.4 goals per game.
+
+
+              Golden Knights: 3-2-5, averaging 2.9 goals, 5.3 assists, 3.4 penalties and 8.2 penalty minutes while giving up 2.9 goals per game.
+
+
+              INJURIES: Blackhawks: <a href="http://www.espn.com/nhl/player/_/id/5149125/connor-bedard">Connor Bedard</a>: out (shoulder), <a href="http://www.espn.com/nhl/player/_/id/2592095/teuvo-teravainen">Teuvo Teravainen</a>: day to day (lower body), Ryan Ellis: out for season (back), <a href="http://www.espn.com/nhl/player/_/id/3735/patrick-kane">Patrick Kane</a>: day to day (foot), <a href="http://www.espn.com/nhl/player/_/id/4565225/bowen-byram">Bowen Byram</a>: out (upper-body).
+
+
+              G
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -668,9 +815,48 @@ MECCS: [NHL] Calgary Flames vs San Jose Sharks (UTC: 2026-12-30T01:00Z)
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Calgary Flames: Zayne Parekh (Day-To-Day - Upper Body)
 - [ESPN Injury] Calgary Flames: Kevin Bahl (Injured Reserve - Achilles)
+- [ESPN Injury] San Jose Sharks: Michael Misa (Day-To-Day - Upper Body)
 - [ESPN Injury] San Jose Sharks: Zack Ostapchuk (Injured Reserve - Lower Body)
-- [ESPN Injury] San Jose Sharks: Michael Misa (Out - Upper Body)
 - [ESPN Injury] San Jose Sharks: Yaroslav Askarov (Injured Reserve - Hand)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/sj/san-jose-sharks">San Jose Sharks</a> (21-18-3, in the Pacific Division) vs. <a href="http://www.espn.com/nhl/team/_/name/cgy/calgary-flames">Calgary Flames</a> (15-20-4, in the Pacific Division)
+
+
+              Calgary, Alberta; Tuesday, 8 p.m. EST
+
+
+              LINE: Flames -127, Sharks +105; over/under is 6.5
+
+
+              BOTTOM LINE: The San Jose Sharks seek to extend a seven-game win streak with a victory over the Calgary Flames.
+
+
+              Calgary is 15-20-4 overall with a 6-8-1 record in Pacific Division play. The Flames are 12-4-3 when scoring at least three goals.
+
+
+              San Jose has gone 21-18-3 overall with an 11-6-0 record against the Pacific Division. The Sharks have a -28 scoring differential, with 121 total goals scored and 149 allowed.
+
+
+              Tuesday's game is the third time these teams meet this season. The Flames won the last meeting 5-2. <a href="http://www.espn.com/nhl/player/_/id/5188608/jonathan-castagna">Jonathan Castagna</a> scored two goals in the victory.
+
+
+              TOP PERFORMERS: Matthew Coronato has eight goals and 16 assists for the Flames. <a href="http://www.espn.com/nhl/player/_/id/4352750/joel-farabee">Joel Farabee</a> has four goals and two assists over the last 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/5206628/macklin-celebrini">Macklin Celebrini</a> has 17 goals and 40 assists for the Sharks. <a href="http://www.espn.com/nhl/player/_/id/5149155/will-smith">Will Smith</a> has scored nine goals with five assists over the last 10 games.
+
+
+              LAST 10 GAMES: Flames: 3-5-2, averaging 2.3 goals, 3.7 assists, four penalties and 11.7 penalty minutes while giving up 4.3 goals per game.
+
+
+              Sharks: 8-1-1, averaging 3.8 goals, 6.5 assists, 4.6 penalties and 13.9 penalty minutes while giving up 2.6 goals per game.
+
+
+              INJURIES: Flames: <a href="http://www.espn.com/nhl/player/_/id/4378686/kevin-bahl">Kevin Bahl</a>: out for season (lower body), <a href="http://www.espn.com/nhl/player/_/id/5216878/zayne-parekh">Zayne Parekh</a>: out (upper body).
+
+
+              Sharks: <a href="http://www.espn.com/nhl/player/_/id/4697394/yaroslav-askarov">Yaroslav Askarov</a>: out (hand), <a href="http://www.espn.com/nhl/player/_/id/5291934/michael-misa">Michael Misa</a>: day to day (upper body), <a href="http://www.espn.com/nhl/player/_/id/4874881/zack-ostapchuk">Zack Ostapchuk</a>: out (lower bo
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
