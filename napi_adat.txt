@@ -1,17 +1,18 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-30 14:27 UTC
-FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 18 (Összes hátralévő: 18)
+UTOLSÓ FRISSÍTÉS: 2026-12-30 20:30 UTC
+FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 11 (Összes hátralévő: 11)
 
 ==================================================
 MECCS: [NBA] Detroit Pistons vs New Orleans Pelicans (UTC: 2026-12-31T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Detroit Pistons: Ugonna Onyenso (Day-To-Day - Knee)
 - [ESPN Injury] Detroit Pistons: Tolu Smith (Day-To-Day - Knee)
 - [ESPN Injury] Detroit Pistons: Jalen Duren (Out - Hamstring)
 - [ESPN Injury] Detroit Pistons: John Collins (Out - Ankle)
 - [ESPN Injury] Detroit Pistons: Taurean Prince (Out - Knee)
-- [ESPN Injury] Detroit Pistons: Cade Cunningham (Out - Knee)
-- [ESPN Injury] New Orleans Pelicans: Saddiq Bey (Day-To-Day - Illness)
+- [ESPN Injury] New Orleans Pelicans: Saddiq Bey (Out - Illness)
+- [ESPN Injury] New Orleans Pelicans: Michael Porter Jr. (Day-To-Day - Illness)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/no/new-orleans-pelicans">New Orleans Pelicans</a> (8-26, 13th in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/det/detroit-pistons">Detroit Pistons</a> (19-13, fourth in the Eastern Conference)
@@ -64,11 +65,11 @@ MECCS: [NBA] Toronto Raptors vs Washington Wizards (UTC: 2026-12-31T00:30Z)
 - [ESPN Injury] Toronto Raptors: Scottie Barnes (Out - Knee)
 - [ESPN Injury] Toronto Raptors: Trayce Jackson-Davis (Out - Ankle)
 - [ESPN Injury] Toronto Raptors: Kawhi Leonard (Out - Knee)
-- [ESPN Injury] Washington Wizards: Kyshawn George (Day-To-Day - Groin)
-- [ESPN Injury] Washington Wizards: Will Riley (Day-To-Day - Head)
+- [ESPN Injury] Washington Wizards: Draymond Green (Out - Not Injury Related)
+- [ESPN Injury] Washington Wizards: Will Riley (Out - Head)
+- [ESPN Injury] Washington Wizards: Kyshawn George (Out - Groin)
+- [ESPN Injury] Washington Wizards: Felix Okpara (Day-To-Day - Foot)
 - [ESPN Injury] Washington Wizards: Kristaps Porzingis (Out - Illness)
-- [ESPN Injury] Washington Wizards: Moses Moody (Out - Knee)
-- [ESPN Injury] Washington Wizards: Draymond Green (Day-To-Day - Not Injury Related)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/wsh/washington-wizards">Washington Wizards</a> (12-21, 14th in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/tor/toronto-raptors">Toronto Raptors</a> (13-19, 12th in the Eastern Conference)
@@ -116,8 +117,10 @@ MECCS: [NBA] Chicago Bulls vs Boston Celtics (UTC: 2026-12-31T01:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Chicago Bulls: Zach Collins (Day-To-Day - Illness)
+- [ESPN Injury] Chicago Bulls: Nic Claxton (Day-To-Day - Foot)
 - [ESPN Injury] Chicago Bulls: Jalen Smith (Out - Calf)
-- [ESPN Injury] Boston Celtics: Devin Carter (Day-To-Day - Wrist)
+- [ESPN Injury] Boston Celtics: Devin Carter (Out - Wrist)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/bos/boston-celtics">Boston Celtics</a> (24-8, first in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/chi/chicago-bulls">Chicago Bulls</a> (13-19, 12th in the Eastern Conference)
@@ -171,7 +174,8 @@ MECCS: [NBA] Phoenix Suns vs Philadelphia 76ers (UTC: 2026-12-31T02:00Z)
 - [ESPN Injury] Phoenix Suns: Dillon Brooks (Out - Knee)
 - [ESPN Injury] Phoenix Suns: Koa Peat (Out - Ankle)
 - [ESPN Injury] Phoenix Suns: Mark Williams (Out - Shoulder)
-- [ESPN Injury] Philadelphia 76ers: Jaylen Brown (Day-To-Day - Hamstring)
+- [ESPN Injury] Philadelphia 76ers: Joel Embiid (Out - Ankle)
+- [ESPN Injury] Philadelphia 76ers: LeBron James (Out - Back)
 - [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
 
 [ESPN PREVIEW]:
@@ -223,10 +227,10 @@ MECCS: [NBA] Utah Jazz vs New York Knicks (UTC: 2026-12-31T02:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Utah Jazz: Jaxson Hayes (Day-To-Day - Knee)
 - [ESPN Injury] Utah Jazz: Jusuf Nurkic (Out - Foot)
 - [ESPN Injury] Utah Jazz: Josh Green (Out - Ankle)
 - [ESPN Injury] Utah Jazz: Darryn Peterson (Out - Groin)
-- [ESPN Injury] New York Knicks: Landry Shamet (Day-To-Day - Calf)
 - [ESPN Injury] New York Knicks: Miles McBride (Out - Groin)
 - [ESPN Injury] New York Knicks: Tyler Nickel (Day-To-Day - Hamstring)
 - [ESPN Injury] New York Knicks: Mohamed Diawara (Out - Calf)
@@ -282,6 +286,7 @@ MECCS: [NBA] Golden State Warriors vs Houston Rockets (UTC: 2026-12-31T03:00Z)
 - [ESPN Injury] Golden State Warriors: Stephen Curry (Out - Knee)
 - [ESPN Injury] Golden State Warriors: Anthony Davis (Out - Not Injury Related)
 - [ESPN Injury] Golden State Warriors: Jimmy Butler III (Out - Knee)
+- [ESPN Injury] Houston Rockets: Julian Phillips (Day-To-Day - Hamstring)
 - [ESPN Injury] Houston Rockets: Tari Eason (Day-To-Day - Thigh)
 
 [ESPN PREVIEW]:
@@ -334,6 +339,7 @@ MECCS: [NHL] New York Islanders vs Washington Capitals (UTC: 2026-12-30T21:00Z)
 - [ESPN Injury] New York Islanders: Mitchell Chaffee (Out - Lower Body)
 - [ESPN Injury] New York Islanders: Anthony Duclair (Injured Reserve - Lower Body)
 - [ESPN Injury] New York Islanders: Kyle Palmieri (Injured Reserve - Knee)
+- [ESPN Injury] New York Islanders: Alexander Romanov (Injured Reserve - Knee)
 - [ESPN Injury] Washington Capitals: Jordan Kyrou (Day-To-Day - Upper Body)
 - [ESPN Injury] Washington Capitals: Boone Jenner (Injured Reserve - Finger)
 
@@ -380,10 +386,12 @@ MECCS: [NHL] Florida Panthers vs Buffalo Sabres (UTC: 2026-12-31T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Florida Panthers: Jonah Gadjovich (Injured Reserve - Neck)
+- [ESPN Injury] Buffalo Sabres: Jack Quinn (Out - Undisclosed)
 - [ESPN Injury] Buffalo Sabres: Josh Norris (Out - Lower Body)
 - [ESPN Injury] Buffalo Sabres: Mattias Samuelsson (Injured Reserve - Lower Body)
-- [ESPN Injury] Buffalo Sabres: Jason Zucker (Injured Reserve - Upper Body)
 - [ESPN Injury] Buffalo Sabres: Noah Ostlund (Injured Reserve - Lower Body)
+- [ESPN Injury] Buffalo Sabres: Matt Grzelcyk (Injured Reserve - Lower Body)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/buf/buffalo-sabres">Buffalo Sabres</a> (20-14-5, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/fla/florida-panthers">Florida Panthers</a> (23-11-5, in the Atlantic Division)
@@ -435,7 +443,7 @@ MECCS: [NHL] Boston Bruins vs Edmonton Oilers (UTC: 2026-12-31T00:30Z)
 - [ESPN Injury] Boston Bruins: Hampus Lindholm (Injured Reserve - Upper Body)
 - [ESPN Injury] Boston Bruins: Nikita Zadorov (Injured Reserve - Forearm)
 - [ESPN Injury] Boston Bruins: Elias Lindholm (Injured Reserve - Wrist)
-- [ESPN Injury] Edmonton Oilers: Shakir Mukhamadullin (Day-To-Day - Undisclosed)
+- [ESPN Injury] Edmonton Oilers: Shakir Mukhamadullin (Injured Reserve - Undisclosed)
 - [ESPN Injury] Edmonton Oilers: Trent Frederic (Injured Reserve - Upper Body)
 - [ESPN Injury] Edmonton Oilers: Frederik Andersen (Injured Reserve - Knee)
 - [ESPN Injury] Edmonton Oilers: Zach Hyman (Injured Reserve - Impaired Vision)
@@ -543,7 +551,9 @@ MECCS: [NHL] Los Angeles Kings vs Toronto Maple Leafs (UTC: 2026-12-31T03:00Z)
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Los Angeles Kings: Mikey Anderson (Injured Reserve - Lower Body)
 - [ESPN Injury] Los Angeles Kings: Darcy Kuemper (Injured Reserve - Lower Body)
+- [ESPN Injury] Toronto Maple Leafs: Miles Wood (Injured Reserve - Undisclosed)
 - [ESPN Injury] Toronto Maple Leafs: Marshall Rifai (Injured Reserve - Lower Body)
+- [ESPN Injury] Toronto Maple Leafs: Max Domi (Injured Reserve - Back)
 - [ESPN Injury] Toronto Maple Leafs: Elvis Merzlikins (Injured Reserve - Shoulder)
 - [ESPN Injury] Toronto Maple Leafs: William Villeneuve (Injured Reserve - Knee)
 
@@ -586,62 +596,6 @@ MECCS: [NHL] Los Angeles Kings vs Toronto Maple Leafs (UTC: 2026-12-31T03:00Z)
 
               Maple Leafs: <a href="http://www.espn.com/nhl/player/_/id/4781709/cade-webber">Cade Webber</a>: out (elbow), <a href="http://www.espn.com/nhl/player/_/id/3151038/elvis-merzlikins">Elvis Merzlikins</a>: out (shoulder), Max Domi: out for season (back), <a href="http://www.espn.com/nhl/player/_/id/3042110/miles-wood">Miles Wood</a>: out (undisclosed), <a href="http://ww
 
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Coventry City vs Brentford (UTC: 2026-12-30T19:30Z)
-==================================================
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Crystal Palace vs AFC Bournemouth (UTC: 2026-12-30T19:30Z)
-==================================================
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Fulham vs Arsenal (UTC: 2026-12-30T19:30Z)
-==================================================
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Manchester United vs Sunderland (UTC: 2026-12-30T19:30Z)
-==================================================
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Newcastle United vs Nottingham Forest (UTC: 2026-12-30T19:30Z)
-==================================================
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Aston Villa vs Liverpool (UTC: 2026-12-30T20:15Z)
-==================================================
-
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
-
-
-
-==================================================
-MECCS: [Premier League] Ipswich Town vs Chelsea (UTC: 2026-12-30T20:15Z)
-==================================================
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
 
