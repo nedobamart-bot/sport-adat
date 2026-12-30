@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-30 00:24 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-30 01:30 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 18 (Összes hátralévő: 18)
 
 ==================================================
@@ -201,11 +201,11 @@ MECCS: [NBA] Golden State Warriors vs Houston Rockets (UTC: 2026-12-31T03:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Golden State Warriors: Anthony Davis (Out - Not Injury Related)
-- [ESPN Injury] Golden State Warriors: Al Horford (Day-To-Day - Rest)
-- [ESPN Injury] Golden State Warriors: Stephen Curry (Day-To-Day - Knee)
 - [ESPN Injury] Golden State Warriors: Will Richard (Day-To-Day - Back)
 - [ESPN Injury] Golden State Warriors: De'Anthony Melton (Out - Knee)
+- [ESPN Injury] Golden State Warriors: Stephen Curry (Out - Knee)
+- [ESPN Injury] Golden State Warriors: Anthony Davis (Out - Not Injury Related)
+- [ESPN Injury] Golden State Warriors: Jimmy Butler III (Out - Knee)
 - [ESPN Injury] Houston Rockets: Tari Eason (Day-To-Day - Thigh)
 
 
@@ -222,7 +222,6 @@ MECCS: [NHL] New York Islanders vs Washington Capitals (UTC: 2026-12-30T21:00Z)
 - [ESPN Injury] New York Islanders: Mitchell Chaffee (Out - Lower Body)
 - [ESPN Injury] New York Islanders: Anthony Duclair (Injured Reserve - Lower Body)
 - [ESPN Injury] New York Islanders: Kyle Palmieri (Injured Reserve - Knee)
-- [ESPN Injury] New York Islanders: Alexander Romanov (Injured Reserve - Knee)
 - [ESPN Injury] Washington Capitals: Jordan Kyrou (Day-To-Day - Upper Body)
 - [ESPN Injury] Washington Capitals: Boone Jenner (Injured Reserve - Finger)
 
@@ -269,12 +268,10 @@ MECCS: [NHL] Florida Panthers vs Buffalo Sabres (UTC: 2026-12-31T00:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Florida Panthers: Jonah Gadjovich (Injured Reserve - Neck)
 - [ESPN Injury] Buffalo Sabres: Josh Norris (Out - Lower Body)
 - [ESPN Injury] Buffalo Sabres: Mattias Samuelsson (Injured Reserve - Lower Body)
 - [ESPN Injury] Buffalo Sabres: Jason Zucker (Injured Reserve - Upper Body)
 - [ESPN Injury] Buffalo Sabres: Noah Ostlund (Injured Reserve - Lower Body)
-- [ESPN Injury] Buffalo Sabres: Matt Grzelcyk (Injured Reserve - Lower Body)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nhl/team/_/name/buf/buffalo-sabres">Buffalo Sabres</a> (20-14-5, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/fla/florida-panthers">Florida Panthers</a> (23-11-5, in the Atlantic Division)
@@ -398,9 +395,7 @@ MECCS: [NHL] Los Angeles Kings vs Toronto Maple Leafs (UTC: 2026-12-31T03:00Z)
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Los Angeles Kings: Mikey Anderson (Injured Reserve - Lower Body)
 - [ESPN Injury] Los Angeles Kings: Darcy Kuemper (Injured Reserve - Lower Body)
-- [ESPN Injury] Toronto Maple Leafs: Miles Wood (Injured Reserve - Undisclosed)
 - [ESPN Injury] Toronto Maple Leafs: Marshall Rifai (Injured Reserve - Lower Body)
-- [ESPN Injury] Toronto Maple Leafs: Max Domi (Injured Reserve - Back)
 - [ESPN Injury] Toronto Maple Leafs: Elvis Merzlikins (Injured Reserve - Shoulder)
 - [ESPN Injury] Toronto Maple Leafs: William Villeneuve (Injured Reserve - Knee)
 
