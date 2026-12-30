@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-30 06:15 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-30 14:27 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 18 (Összes hátralévő: 18)
 
 ==================================================
@@ -119,6 +119,45 @@ MECCS: [NBA] Chicago Bulls vs Boston Celtics (UTC: 2026-12-31T01:00Z)
 - [ESPN Injury] Chicago Bulls: Jalen Smith (Out - Calf)
 - [ESPN Injury] Boston Celtics: Devin Carter (Day-To-Day - Wrist)
 
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nba/team/_/name/bos/boston-celtics">Boston Celtics</a> (24-8, first in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/chi/chicago-bulls">Chicago Bulls</a> (13-19, 12th in the Eastern Conference)
+
+
+              Chicago; Wednesday, 8 p.m. EST
+
+
+              LINE: Celtics -11.5; over/under is 225.5
+
+
+              BOTTOM LINE: Boston will try to keep its four-game road win streak alive when the Celtics take on Chicago.
+
+
+              The Bulls are 9-16 in Eastern Conference games. Chicago is seventh in the league averaging 115.4 points and is shooting 46.4% from the field.
+
+
+              The Celtics are 20-3 against Eastern Conference opponents. Boston is fourth in the Eastern Conference scoring 114.8 points per game and is shooting 45.7%.
+
+
+              The Bulls' 14.1 made 3-pointers per game this season are just 0.4 more made shots on average than the 13.7 per game the Celtics allow. The Celtics average 114.8 points per game, 3.7 fewer than the 118.5 the Bulls allow.
+
+
+              The teams play for the third time this season. In the last matchup on Oct. 30 the Celtics won 125-111 led by 30 points from <a href="http://www.espn.com/nba/player/_/id/4066354/payton-pritchard">Payton Pritchard</a>, while <a href="http://www.espn.com/nba/player/_/id/5095151/caleb-wilson">Caleb Wilson</a> scored 23 points for the Bulls.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/4871145/josh-giddey">Josh Giddey</a> is averaging 10.5 points, 6.8 rebounds and nine assists for the Bulls. <a href="http://www.espn.com/nba/player/_/id/2990984/buddy-hield">Buddy Hield</a> is averaging 2.5 made 3-pointers over the last 10 games.
+
+
+              <a href="http://www.espn.com/nba/player/_/id/3078576/derrick-white">Derrick White</a> is averaging 13.8 points and 5.2 assists for the Celtics. <a href="http://www.espn.com/nba/player/_/id/4065648/jayson-tatum">Jayson Tatum</a> is averaging 28.0 points and 5.8 rebounds while shooting 45.3% over the last 10 games.
+
+
+              LAST 10 GAMES: Bulls: 5-5, averaging 117.2 points, 43.9 rebounds, 29.3 assists, 8.0 steals and 5.1 blocks per game while shooting 48.9% from the field. Their opponents have averaged 112.9 points per game.
+
+
+              Celtics: 10-0, averaging 123.0 points, 46.9 rebounds, 29.1 assists, 9.1 steals and 5.1 blocks per game while shooting 48.0% from the field. Their opponents have averaged 107.5 points.
+
+
+             
+
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
 
@@ -134,6 +173,45 @@ MECCS: [NBA] Phoenix Suns vs Philadelphia 76ers (UTC: 2026-12-31T02:00Z)
 - [ESPN Injury] Phoenix Suns: Mark Williams (Out - Shoulder)
 - [ESPN Injury] Philadelphia 76ers: Jaylen Brown (Day-To-Day - Hamstring)
 - [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nba/team/_/name/phi/philadelphia-76ers">Philadelphia 76ers</a> (22-11, second in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/phx/phoenix-suns">Phoenix Suns</a> (16-16, 10th in the Western Conference)
+
+
+              Phoenix; Wednesday, 9 p.m. EST
+
+
+              LINE: Suns -4.5; over/under is 219.5
+
+
+              BOTTOM LINE: Philadelphia visits Phoenix looking to continue its three-game road winning streak.
+
+
+              The Suns have gone 8-9 in home games. Phoenix gives up 113.5 points to opponents and has been outscored by 1.6 points per game.
+
+
+              The 76ers have gone 11-5 away from home. Philadelphia is seventh in the Eastern Conference scoring 111.5 points per game and is shooting 46.1%.
+
+
+              The Suns' 12.4 made 3-pointers per game this season are only 0.6 fewer made shots on average than the 13.0 per game the 76ers give up. The 76ers average 111.5 points per game, 2.0 fewer than the 113.5 the Suns give up to opponents.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/3136193/devin-booker">Devin Booker</a> is averaging 26.8 points and 4.9 assists for the Suns. <a href="http://www.espn.com/nba/player/_/id/4066383/miles-bridges">Miles Bridges</a> is averaging 18.1 points over the last 10 games.
+
+
+              <a href="http://www.espn.com/nba/player/_/id/4431678/tyrese-maxey">Tyrese Maxey</a> is averaging 24.5 points and 5.3 assists for the 76ers. <a href="http://www.espn.com/nba/player/_/id/1966/lebron-james">LeBron James</a> is averaging 2.4 made 3-pointers over the last 10 games.
+
+
+              LAST 10 GAMES: Suns: 6-4, averaging 111.1 points, 39.4 rebounds, 21.8 assists, 8.9 steals and 3.9 blocks per game while shooting 46.8% from the field. Their opponents have averaged 112.5 points per game.
+
+
+              76ers: 4-6, averaging 106.9 points, 37.0 rebounds, 23.3 assists, 9.9 steals and 5.8 blocks per game while shooting 45.4% from the field. Their opponents have averaged 111.3 points.
+
+
+              INJURIES: Suns: <a href="http://www.espn.com/nba/player/_/id/4701232/mark-williams">Mark Williams</a>: out (shoulder), <a href="http://www.espn.com/nba/player/_/id/5041953/koa-peat">Koa Peat</a>: out (ankle), <a href="http://www.espn.com/nba/player/_/id/3155526/dillon-brooks">Dillon Brooks</a>: out (knee).
+
+
+              76ers: <a href="http://www.espn.com/nba/player/_/id/5091702/ariel-hukporti">Ariel Hukporti</a>: out for seas
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -204,7 +282,43 @@ MECCS: [NBA] Golden State Warriors vs Houston Rockets (UTC: 2026-12-31T03:00Z)
 - [ESPN Injury] Golden State Warriors: Stephen Curry (Out - Knee)
 - [ESPN Injury] Golden State Warriors: Anthony Davis (Out - Not Injury Related)
 - [ESPN Injury] Golden State Warriors: Jimmy Butler III (Out - Knee)
-- [ESPN Injury] Houston Rockets: Tari Eason (Out - Thigh)
+- [ESPN Injury] Houston Rockets: Tari Eason (Day-To-Day - Thigh)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nba/team/_/name/hou/houston-rockets">Houston Rockets</a> (22-9, third in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/gs/golden-state-warriors">Golden State Warriors</a> (16-17, 11th in the Western Conference)
+
+
+              San Francisco; Wednesday, 10 p.m. EST
+
+
+              LINE: Rockets -6.5; over/under is 219.5
+
+
+              BOTTOM LINE: <a href="http://www.espn.com/nba/player/_/id/4871144/alperen-sengun">Alperen Sengun</a> and the Houston Rockets visit <a href="http://www.espn.com/nba/player/_/id/6583/anthony-davis">Anthony Davis</a> and the Golden State Warriors in Western Conference play.
+
+
+              The Warriors are 11-15 in Western Conference games. Golden State is seventh in the Western Conference in rebounding averaging 43.8 rebounds. Davis leads the Warriors with 11.3 boards.
+
+
+              The Rockets are 12-5 in Western Conference play. Houston ranks fourth in the league with 28.4 assists per game led by Sengun averaging 7.3.
+
+
+              The Warriors average 112.6 points per game, 3.2 more points than the 109.4 the Rockets allow. The Rockets are shooting 49.0% from the field, 2.1% higher than the 46.9% the Warriors' opponents have shot this season.
+
+
+              The two teams square off for the second time this season. The Rockets defeated the Warriors 115-108 in their last meeting on Nov. 12. <a href="http://www.espn.com/nba/player/_/id/3202/kevin-durant">Kevin Durant</a> led the Rockets with 20 points, and <a href="http://www.espn.com/nba/player/_/id/5175737/yaxel-lendeborg">Yaxel Lendeborg</a> led the Warriors with 25 points.
+
+
+              TOP PERFORMERS: Davis is averaging 24.2 points, 11.3 rebounds and 1.6 blocks for the Warriors. <a href="http://www.espn.com/nba/player/_/id/4709138/brandin-podziemski">Brandin Podziemski</a> is averaging 17.9 points and 4.2 assists over the last 10 games.
+
+
+              Sengun is averaging 23 points, 9.2 rebounds and 7.3 assists for the Rockets. Durant is averaging 22.6 points and 4.3 assists over the past 10 games.
+
+
+              LAST 10 GAMES: Warriors: 3-7, averaging 112.6 points, 41.3 rebounds, 29.4 assists, 8.0 steals and 4.8 blocks per game while shooting 45.8% from the field. Their opponents have averaged 115.8 points per game.
+
+
+              Rockets: 6-4, averaging 116.6 points, 45.5 rebounds, 27.5 assists, 9.0 steals and 5.1 blocks per game while shooting 48.3% from the field. Their opponents have averaged 1
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -381,6 +495,42 @@ MECCS: [NHL] Vancouver Canucks vs Seattle Kraken (UTC: 2026-12-31T02:30Z)
 - [ESPN Injury] Seattle Kraken: Ryker Evans (Injured Reserve - Upper Body)
 - [ESPN Injury] Seattle Kraken: Berkly Catton (Injured Reserve - Knee)
 
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/sea/seattle-kraken">Seattle Kraken</a> (16-14-7, in the Pacific Division) vs. <a href="http://www.espn.com/nhl/team/_/name/van/vancouver-canucks">Vancouver Canucks</a> (8-31-2, in the Pacific Division)
+
+
+              Vancouver, British Columbia; Wednesday, 9:30 p.m. EST
+
+
+              LINE: Canucks -109, Kraken -113; over/under is 6.5
+
+
+              BOTTOM LINE: The Seattle Kraken will attempt to break their three-game road slide in a matchup against the Vancouver Canucks.
+
+
+              Vancouver has gone 8-31-2 overall with a 5-11-0 record against the Pacific Division. The Canucks have a 3-15-0 record when they serve more penalty minutes than their opponent.
+
+
+              Seattle has a 6-6-2 record in Pacific Division games and a 16-14-7 record overall. The Kraken have a 6-7-3 record when they serve more penalty minutes than their opponent.
+
+
+              The teams match up Wednesday for the second time this season. The Kraken won 5-1 in the last meeting. <a href="http://www.espn.com/nhl/player/_/id/5216877/berkly-catton">Berkly Catton</a> led the Kraken with three goals.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5080159/jonathan-lekkerimaki">Jonathan Lekkerimaki</a> has 11 goals and 13 assists for the Canucks. <a href="http://www.espn.com/nhl/player/_/id/4712146/drew-o'connor">Drew O'Connor</a> has three goals and two assists over the past 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/5032/jordan-eberle">Jordan Eberle</a> has 16 goals and 15 assists for the Kraken. Matthew Beniers has scored six goals and added six assists over the past 10 games.
+
+
+              LAST 10 GAMES: Canucks: 2-8-0, averaging 2.1 goals, 3.2 assists, 3.8 penalties and 11.2 penalty minutes while giving up three goals per game.
+
+
+              Kraken: 3-2-5, averaging 3.8 goals, 6.2 assists, 2.9 penalties and 6.3 penalty minutes while giving up 3.8 goals per game.
+
+
+              INJURIES: Canucks: <a href="http://www.espn.com/nhl/player/_/id/3096217/thatcher-demko">Thatcher Demko</a>: out (hip), <a href="http://www.espn.com/nhl/player/_/id/4233643/filip-chytil">Filip Chytil</a>: out (upper body), <a href="http://www.espn.com/nhl/player/_/id/4894702/cole-reinhardt">Cole Reinhardt</a>: out (abdomen), <a href="http://www.espn.com/nhl/player/_/id/5206642/zeev-buium">Zeev Buium</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/3942866/guillaume-
+
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
 
@@ -396,6 +546,45 @@ MECCS: [NHL] Los Angeles Kings vs Toronto Maple Leafs (UTC: 2026-12-31T03:00Z)
 - [ESPN Injury] Toronto Maple Leafs: Marshall Rifai (Injured Reserve - Lower Body)
 - [ESPN Injury] Toronto Maple Leafs: Elvis Merzlikins (Injured Reserve - Shoulder)
 - [ESPN Injury] Toronto Maple Leafs: William Villeneuve (Injured Reserve - Knee)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/tor/toronto-maple-leafs">Toronto Maple Leafs</a> (13-21-7, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/la/los-angeles-kings">Los Angeles Kings</a> (17-17-3, in the Pacific Division)
+
+
+              Los Angeles; Wednesday, 10 p.m. EST
+
+
+              LINE: Kings -180, Maple Leafs +146; over/under is 6.5
+
+
+              BOTTOM LINE: The Los Angeles Kings host the Toronto Maple Leafs as winners of three straight games.
+
+
+              Los Angeles has a 7-10-0 record at home and a 17-17-3 record overall. The Kings have a -3 scoring differential, with 115 total goals scored and 118 conceded.
+
+
+              Toronto is 13-21-7 overall and 6-7-5 in road games. The Maple Leafs are 5-9-4 in games their opponents serve fewer penalty minutes.
+
+
+              The teams meet Wednesday for the second time this season. The Kings won the previous matchup 4-3 in a shootout.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/3891952/artemi-panarin">Artemi Panarin</a> has 15 goals and 30 assists for the Kings. <a href="http://www.espn.com/nhl/player/_/id/4697725/alex-laferriere">Alex Laferriere</a> has eight goals and eight assists over the past 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/4024123/auston-matthews">Auston Matthews</a> has 18 goals and 23 assists for the Maple Leafs. <a href="http://www.espn.com/nhl/player/_/id/5149211/easton-cowan">Easton Cowan</a> has scored three goals with two assists over the past 10 games.
+
+
+              LAST 10 GAMES: Kings: 5-4-1, averaging 3.6 goals, 5.9 assists, 4.5 penalties and 14.6 penalty minutes while giving up 2.8 goals per game.
+
+
+              Maple Leafs: 2-6-2, averaging 2.1 goals, 3.6 assists, 3.5 penalties and 8.2 penalty minutes while giving up 3.1 goals per game.
+
+
+              INJURIES: Kings: <a href="http://www.espn.com/nhl/player/_/id/2610321/darcy-kuemper">Darcy Kuemper</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/4588178/mikey-anderson">Mikey Anderson</a>: out (lower-body).
+
+
+              Maple Leafs: <a href="http://www.espn.com/nhl/player/_/id/4781709/cade-webber">Cade Webber</a>: out (elbow), <a href="http://www.espn.com/nhl/player/_/id/3151038/elvis-merzlikins">Elvis Merzlikins</a>: out (shoulder), Max Domi: out for season (back), <a href="http://www.espn.com/nhl/player/_/id/3042110/miles-wood">Miles Wood</a>: out (undisclosed), <a href="http://ww
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
