@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-30 01:30 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-30 06:15 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 18 (Összes hátralévő: 18)
 
 ==================================================
@@ -132,9 +132,7 @@ MECCS: [NBA] Phoenix Suns vs Philadelphia 76ers (UTC: 2026-12-31T02:00Z)
 - [ESPN Injury] Phoenix Suns: Dillon Brooks (Out - Knee)
 - [ESPN Injury] Phoenix Suns: Koa Peat (Out - Ankle)
 - [ESPN Injury] Phoenix Suns: Mark Williams (Out - Shoulder)
-- [ESPN Injury] Philadelphia 76ers: Jaylen Brown (Out - Hamstring)
-- [ESPN Injury] Philadelphia 76ers: Joel Embiid (Day-To-Day - Ankle)
-- [ESPN Injury] Philadelphia 76ers: LeBron James (Day-To-Day - Back)
+- [ESPN Injury] Philadelphia 76ers: Jaylen Brown (Day-To-Day - Hamstring)
 - [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
 
 
@@ -206,7 +204,7 @@ MECCS: [NBA] Golden State Warriors vs Houston Rockets (UTC: 2026-12-31T03:00Z)
 - [ESPN Injury] Golden State Warriors: Stephen Curry (Out - Knee)
 - [ESPN Injury] Golden State Warriors: Anthony Davis (Out - Not Injury Related)
 - [ESPN Injury] Golden State Warriors: Jimmy Butler III (Out - Knee)
-- [ESPN Injury] Houston Rockets: Tari Eason (Day-To-Day - Thigh)
+- [ESPN Injury] Houston Rockets: Tari Eason (Out - Thigh)
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
