@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-31 06:15 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-31 14:39 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 18 (Összes hátralévő: 18)
 
 ==================================================
@@ -334,6 +334,45 @@ MECCS: [NBA] New Orleans Pelicans vs Los Angeles Lakers (UTC: 2027-01-01T01:00Z)
 - [ESPN Injury] New Orleans Pelicans: Saddiq Bey (Day-To-Day - Illness)
 - [ESPN Injury] Los Angeles Lakers: Cameron Carr (Day-To-Day - Hip)
 
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nba/team/_/name/lal/los-angeles-lakers">Los Angeles Lakers</a> (25-8, second in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/no/new-orleans-pelicans">New Orleans Pelicans</a> (8-27, 13th in the Western Conference)
+
+
+              New Orleans; Thursday, 8 p.m. EST
+
+
+              LINE: Lakers -12.5; over/under is 226.5
+
+
+              BOTTOM LINE: Los Angeles visits the New Orleans Pelicans after <a href="http://www.espn.com/nba/player/_/id/3945274/luka-doncic">Luka Doncic</a> scored 40 points in the Lakers' 131-113 victory against the <a href="http://www.espn.com/nba/team/_/name/hou/houston-rockets">Houston Rockets</a>.
+
+
+              The Pelicans have gone 7-19 against Western Conference opponents. New Orleans has a 3-18 record against teams over .500.
+
+
+              The Lakers are 18-7 against conference opponents. Los Angeles ranks seventh in the Western Conference shooting 36.3% from 3-point range.
+
+
+              The Pelicans are shooting 44.6% from the field this season, 1.7 percentage points lower than the 46.3% the Lakers allow to opponents. The Lakers average 13.9 made 3-pointers per game this season, 0.3 more makes per game than the Pelicans give up.
+
+
+              The teams meet for the third time this season. The Lakers won 111-103 in the last matchup on Dec. 15.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/5144091/jeremiah-fears">Jeremiah Fears</a> is shooting 40.7% and averaging 14.9 points for the Pelicans. <a href="http://www.espn.com/nba/player/_/id/4395628/zion-williamson">Zion Williamson</a> is averaging 17.8 points over the last 10 games.
+
+
+              Doncic is averaging 36.2 points, 6.3 rebounds, 7.9 assists and 1.7 steals for the Lakers. <a href="http://www.espn.com/nba/player/_/id/4397014/quentin-grimes">Quentin Grimes</a> is averaging 2.8 made 3-pointers over the last 10 games.
+
+
+              LAST 10 GAMES: Pelicans: 1-9, averaging 103.6 points, 41.6 rebounds, 20.4 assists, 8.6 steals and 5.6 blocks per game while shooting 43.4% from the field. Their opponents have averaged 111.3 points per game.
+
+
+              Lakers: 7-3, averaging 116.0 points, 41.5 rebounds, 26.0 assists, 9.4 steals and 5.7 blocks per game while shooting 48.1% from the field. Their opponents have averaged 114.0 points.
+
+
+              INJURIES: Pelicans: <a href="http://www.espn.com/nba/player/_/id/4397136/saddiq-bey">Saddiq Bey</a>: day to day (illness),
+
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
 
@@ -402,6 +441,45 @@ MECCS: [NBA] Phoenix Suns vs New York Knicks (UTC: 2027-01-01T02:00Z)
 - [ESPN Injury] New York Knicks: Miles McBride (Out - Groin)
 - [ESPN Injury] New York Knicks: Mohamed Diawara (Out - Calf)
 - [ESPN Injury] New York Knicks: Tyler Nickel (Day-To-Day - Hamstring)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nba/team/_/name/ny/new-york-knicks">New York Knicks</a> (17-16, seventh in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/phx/phoenix-suns">Phoenix Suns</a> (17-16, 10th in the Western Conference)
+
+
+              Phoenix; Thursday, 9 p.m. EST
+
+
+              LINE: Knicks -2.5; over/under is 212.5
+
+
+              BOTTOM LINE: New York takes on Phoenix for a non-conference matchup.
+
+
+              The Suns are 9-9 in home games. Phoenix has an 8-10 record in games decided by 10 or more points.
+
+
+              The Knicks are 9-8 on the road. New York averages 109.0 points while outscoring opponents by 2.1 points per game.
+
+
+              The Suns average 12.7 made 3-pointers per game this season, 1.3 fewer makes per game than the Knicks give up (14.0). The Knicks' 45.0% shooting percentage from the field this season is 2.2 percentage points lower than the Suns have given up to their opponents (47.2%).
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/3136193/devin-booker">Devin Booker</a> is averaging 27.1 points and 4.9 assists for the Suns. <a href="http://www.espn.com/nba/player/_/id/4066383/miles-bridges">Miles Bridges</a> is averaging 20.3 points and 5.7 rebounds over the past 10 games.
+
+
+              <a href="http://www.espn.com/nba/player/_/id/3136195/karl-anthony-towns">Karl-Anthony Towns</a> is averaging 21.2 points, 13.4 rebounds and 4.1 assists for the Knicks. <a href="http://www.espn.com/nba/player/_/id/3934672/jalen-brunson">Jalen Brunson</a> is averaging 22.7 points and 5.5 assists over the last 10 games.
+
+
+              LAST 10 GAMES: Suns: 7-3, averaging 113.0 points, 39.7 rebounds, 22.3 assists, 8.9 steals and 4.0 blocks per game while shooting 47.5% from the field. Their opponents have averaged 111.9 points per game.
+
+
+              Knicks: 5-5, averaging 107.9 points, 42.5 rebounds, 25.6 assists, 6.6 steals and 3.7 blocks per game while shooting 44.9% from the field. Their opponents have averaged 107.9 points.
+
+
+              INJURIES: Suns: <a href="http://www.espn.com/nba/player/_/id/4701232/mark-williams">Mark Williams</a>: out (shoulder), <a href="http://www.espn.com/nba/player/_/id/5041953/koa-peat">Koa Peat</a>: out (ankle), <a href="http://www.espn.com/nba/player/_/id/3155526/dillon-brooks">Dillon Brooks</a>: out (knee).
+
+
+              Knicks: <a href="http://www.espn.com/nba/player/_/id/5289900/mohamed-diawara">Mohamed Diawara</a>: out (c
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -578,6 +656,45 @@ MECCS: [NHL] Columbus Blue Jackets vs Washington Capitals (UTC: 2026-12-31T19:00
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
 - [ESPN Injury] Columbus Blue Jackets: Dmitri Voronkov (Out - Lower Body)
 - [ESPN Injury] Washington Capitals: Boone Jenner (Injured Reserve - Finger)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/wsh/washington-capitals">Washington Capitals</a> (22-15, in the Metropolitan Division) vs. <a href="http://www.espn.com/nhl/team/_/name/cbj/columbus-blue-jackets">Columbus Blue Jackets</a> (19-18-2, in the Metropolitan Division)
+
+
+              Columbus, Ohio; Thursday, 2 p.m. EST
+
+
+              LINE: Capitals -116, Blue Jackets -106; over/under is 6.5
+
+
+              BOTTOM LINE: The Washington Capitals visit the Columbus Blue Jackets after <a href="http://www.espn.com/nhl/player/_/id/4024833/pierre-luc-dubois">Pierre-Luc Dubois</a>' two-goal game against the <a href="http://www.espn.com/nhl/team/_/name/nyi/new-york-islanders">New York Islanders</a> in the Capitals' 4-2 win.
+
+
+              Columbus is 19-18-2 overall with a 6-7-1 record in Metropolitan Division games. The Blue Jackets have a 13-4-1 record in games they score three or more goals.
+
+
+              Washington has a 22-15 record overall and a 7-3-0 record in Metropolitan Division play. The Capitals are 9-3-0 in games their opponents commit more penalties.
+
+
+              The matchup Thursday is the second time these teams square off this season. The Capitals won 6-4 in the last meeting. <a href="http://www.espn.com/nhl/player/_/id/3114766/alex-tuch">Alex Tuch</a> led the Capitals with three goals.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/4781553/kent-johnson">Kent Johnson</a> has 14 goals and 20 assists for the Blue Jackets. <a href="http://www.espn.com/nhl/player/_/id/4874919/matthew-knies">Matthew Knies</a> has five goals and five assists over the last 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/3899933/dylan-strome">Dylan Strome</a> has eight goals and 22 assists for the Capitals. Tuch has scored four goals and added three assists over the last 10 games.
+
+
+              LAST 10 GAMES: Blue Jackets: 5-4-1, averaging 3.3 goals, 5.6 assists, 2.7 penalties and 7.6 penalty minutes while giving up four goals per game.
+
+
+              Capitals: 8-2-0, averaging 3.5 goals, six assists, 2.5 penalties and 6.1 penalty minutes while giving up two goals per game.
+
+
+              INJURIES: Blue Jackets: <a href="http://www.espn.com/nhl/player/_/id/4064781/mathieu-olivier">Mathieu Olivier</a>: out (upper body), <a href="http://www.espn.com/nhl/player/_/id/4915856/dmitri-voronkov">Dmitri Voronkov</a>: out (lower body).
+
+
+              Capitals: <a href="http://www.espn.com/nhl/player/_/
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
