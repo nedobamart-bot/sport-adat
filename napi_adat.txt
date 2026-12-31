@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-31 01:16 UTC
+UTOLSÓ FRISSÍTÉS: 2026-12-31 06:15 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 18 (Összes hátralévő: 18)
 
 ==================================================
@@ -277,10 +277,10 @@ MECCS: [NBA] Sacramento Kings vs Brooklyn Nets (UTC: 2026-12-31T23:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Sacramento Kings: Leaky Black (Out - Foot)
 - [ESPN Injury] Sacramento Kings: Gabe Vincent (Out - Knee)
 - [ESPN Injury] Sacramento Kings: De'Andre Hunter (Day-To-Day - Hip)
 - [ESPN Injury] Sacramento Kings: Keegan Murray (Out - Ankle)
-- [ESPN Injury] Sacramento Kings: Leaky Black (Out - Foot)
 - [ESPN Injury] Sacramento Kings: Ben Simmons (Out - Achilles)
 - [ESPN Injury] Brooklyn Nets: Nolan Traore (Out - Hamstring)
 
@@ -330,8 +330,8 @@ MECCS: [NBA] New Orleans Pelicans vs Los Angeles Lakers (UTC: 2027-01-01T01:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] New Orleans Pelicans: Michael Porter Jr. (Out - Illness)
-- [ESPN Injury] New Orleans Pelicans: Saddiq Bey (Out - Illness)
+- [ESPN Injury] New Orleans Pelicans: Michael Porter Jr. (Day-To-Day - Illness)
+- [ESPN Injury] New Orleans Pelicans: Saddiq Bey (Day-To-Day - Illness)
 - [ESPN Injury] Los Angeles Lakers: Cameron Carr (Day-To-Day - Hip)
 
 
@@ -399,8 +399,8 @@ MECCS: [NBA] Phoenix Suns vs New York Knicks (UTC: 2027-01-01T02:00Z)
 - [ESPN Injury] Phoenix Suns: Koa Peat (Out - Ankle)
 - [ESPN Injury] Phoenix Suns: Dillon Brooks (Out - Knee)
 - [ESPN Injury] Phoenix Suns: Mark Williams (Out - Shoulder)
-- [ESPN Injury] New York Knicks: Mohamed Diawara (Out - Calf)
 - [ESPN Injury] New York Knicks: Miles McBride (Out - Groin)
+- [ESPN Injury] New York Knicks: Mohamed Diawara (Out - Calf)
 - [ESPN Injury] New York Knicks: Tyler Nickel (Day-To-Day - Hamstring)
 
 
@@ -844,10 +844,10 @@ Everything is set up for the Bengals to make it one of the best New Year's Eve c
               <a href="http://www.espn.com/nfl/player/_/id/3915511/joe-burrow">Joe Burrow</a> leads the league with 36 touchdown passes and is second in passing yards (4,133). Cincinnati's offense has also benefited from an improved running game, which is averaging 141.7 yards and 5.0 yards per carry in the past three games.
 
 
-              <a href="http://www.espn.com/nfl/player/_/id/3116389/samaje-perine">Samaje Perine</a>, who rushed for a career-high 137 yards on 20 carries in <a href="https://apnews.com/article/cincinnati-bengals-indianapolis-colts-score-8e724be9a60c3de54bf2d2df540d5f67">last Saturday’s 41-23 win</a> over the <a href="http://www.espn.com/nfl/team/_/name/ind/indianapolis-colts">Indianapolis Colts</a>, could be the featured back again if <a href="http://www.espn.com/nfl/player/_/id/4362238/chase-brown">Chase Brown</a> misses a second straight game because of an ankle injury.
+              <a href="http://www.espn.com/nfl/player/_/id/3116389/samaje-perine">Samaje Perine</a>, who rushed for a career-high 137 yards on 20 carries in <a href="https://apnews.com/article/cincinnati-bengals-indianapolis-colts-score-8e724be9a60c3de54bf2d2df540d5f67">last Saturday’s 41-23 win</a> over the <a href="http://www.espn.com/nfl/team/_/name/ind/indianapolis-colts">Indianapolis Colts</a>, could be the featured back again even though <a href="http://www.espn.com/nfl/player/_/id/4362238/chase-brown">Chase Brown</a> is expected to play after he missed last week's game because of an ankle injury.
 
 
-              “I think it’s been huge. It will make defenses play us a little differently and if they don’t, then we’ll continue to run the ball like that,” Burrow said about the run game. "I think we’re in a real
+              “I think it’s been huge. It will make defenses play us a little differently and if they don’t, then we’ll continue to run the ball like that,” Burrow said about the ru
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
