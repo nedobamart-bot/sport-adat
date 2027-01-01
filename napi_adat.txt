@@ -1,56 +1,20 @@
-UTOLSÓ FRISSÍTÉS: 2026-12-31 20:30 UTC
-FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 9 (Összes hátralévő: 9)
+UTOLSÓ FRISSÍTÉS: 2027-01-01 00:17 UTC
+FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 12 (Összes hátralévő: 12)
 
 ==================================================
-MECCS: [NBA] Minnesota Timberwolves vs Denver Nuggets (UTC: 2026-12-31T21:00Z)
+MECCS: [NBA] Washington Wizards vs San Antonio Spurs (UTC: 2027-01-01T22:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Minnesota Timberwolves: Jaylen Clark (Out - Hamstring)
-- [ESPN Injury] Minnesota Timberwolves: Bones Hyland (Out - Ankle)
-- [ESPN Injury] Minnesota Timberwolves: Jonathan Kuminga (Out - Shoulder)
-- [ESPN Injury] Minnesota Timberwolves: Joan Beringer (Out - Knee)
-- [ESPN Injury] Minnesota Timberwolves: Terrence Shannon Jr. (Out - Wrist)
-- [ESPN Injury] Denver Nuggets: Rui Hachimura (Out - Illness)
-- [ESPN Injury] Denver Nuggets: Derrick Jones Jr. (Out - Groin)
-- [ESPN Injury] Denver Nuggets: Trevon Brazile (Out - Thumb)
-- [ESPN Injury] Denver Nuggets: Spencer Jones (Out - Thumb)
-
-[ESPN PREVIEW]:
-<a href="http://www.espn.com/nba/team/_/name/den/denver-nuggets">Denver Nuggets</a> (18-13, seventh in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/min/minnesota-timberwolves">Minnesota Timberwolves</a> (22-12, fourth in the Western Conference)
-
-
-              Minneapolis; Thursday, 4 p.m. EST
-
-
-              BOTTOM LINE: Minnesota hosts Denver looking to break its four-game home skid.
-
-
-              The Timberwolves are 16-9 against Western Conference opponents. Minnesota ranks third in the Western Conference in rebounding averaging 46.6 rebounds. <a href="http://www.espn.com/nba/player/_/id/3032976/rudy-gobert">Rudy Gobert</a> leads the Timberwolves with 10.9 boards.
-
-
-              The Nuggets are 3-3 against the rest of the division. Denver is 7-10 against opponents with a winning record.
-
-
-              The Timberwolves are shooting 47.9% from the field this season, 1.3 percentage points higher than the 46.6% the Nuggets allow to opponents. The Nuggets score 7.6 more points per game (115.9) than the Timberwolves give up (108.3).
-
-
-              The two teams play for the second time this season. The Timberwolves defeated the Nuggets 113-101 in their last matchup on Dec. 29. <a href="http://www.espn.com/nba/player/_/id/4431671/jaden-mcdaniels">Jaden McDaniels</a> led the Timberwolves with 25 points, and <a href="http://www.espn.com/nba/player/_/id/3112335/nikola-jokic">Nikola Jokic</a> led the Nuggets with 32 points.
-
-
-              TOP PERFORMERS: Gobert is scoring 9.9 points per game and averaging 10.9 rebounds for the Timberwolves. <a href="http://www.espn.com/nba/player/_/id/4432816/lamelo-ball">LaMelo Ball</a> is averaging 17.9 points and 3.5 rebounds over the last 10 games.
-
-
-              <a href="http://www.espn.com/nba/player/_/id/4431767/christian-braun">Christian Braun</a> is shooting 50.9% and averaging 12.3 points for the Nuggets. <a href="http://www.espn.com/nba/player/_/id/3936299/jamal-murray">Jamal Murray</a> is averaging 3.4 made 3-pointers over the last 10 games.
-
-
-              LAST 10 GAMES: Timberwolves: 4-6, averaging 113.1 points, 45.8 rebounds, 28.1 assists, 6.9 steals and 4.9 blocks per game while shooting 47.8% from the field. Their opponents have averaged 113.0 points per game.
-
-
-              Nuggets: 6-4, averaging 119.5 points, 41.1 rebounds, 30.0 assists, 11.7 steals and 4.7 blocks per game while shooting 48.8% from the field. Their opponents have averaged 113.3 points.
-
-
-         
+- [ESPN Injury] Washington Wizards: Draymond Green (Out - Not Injury Related)
+- [ESPN Injury] Washington Wizards: Tristan Vukcevic (Out - Hip)
+- [ESPN Injury] Washington Wizards: Kristaps Porzingis (Out - Illness)
+- [ESPN Injury] Washington Wizards: Will Riley (Day-To-Day - Head)
+- [ESPN Injury] Washington Wizards: Alex Sarr (Day-To-Day - Thumb)
+- [ESPN Injury] San Antonio Spurs: Jayden Quaintance (Out - Knee)
+- [ESPN Injury] San Antonio Spurs: Keldon Johnson (Out - Hamstring)
+- [ESPN Injury] San Antonio Spurs: Maliq Brown (Day-To-Day - Lower Leg)
+- [ESPN Injury] San Antonio Spurs: De'Aaron Fox (Out - Hamstring)
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -58,51 +22,19 @@ MECCS: [NBA] Minnesota Timberwolves vs Denver Nuggets (UTC: 2026-12-31T21:00Z)
 
 
 ==================================================
-MECCS: [NBA] Sacramento Kings vs Brooklyn Nets (UTC: 2026-12-31T23:00Z)
+MECCS: [NBA] Detroit Pistons vs Orlando Magic (UTC: 2027-01-02T00:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Sacramento Kings: De'Andre Hunter (Out - Hip)
-- [ESPN Injury] Sacramento Kings: Leaky Black (Out - Foot)
-- [ESPN Injury] Sacramento Kings: Gabe Vincent (Out - Knee)
-- [ESPN Injury] Sacramento Kings: Ben Simmons (Out - Achilles)
-- [ESPN Injury] Brooklyn Nets: Nolan Traore (Out - Hamstring)
-
-[ESPN PREVIEW]:
-<a href="http://www.espn.com/nba/team/_/name/bkn/brooklyn-nets">Brooklyn Nets</a> (12-21, 13th in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/sac/sacramento-kings">Sacramento Kings</a> (4-27, 15th in the Western Conference)
-
-
-              Sacramento, California; Thursday, 6 p.m. EST
-
-
-              BOTTOM LINE: Sacramento aims to break its five-game skid when the Kings play Brooklyn.
-
-
-              The Kings have gone 2-16 in home games. Sacramento is 2-20 in games decided by at least 10 points.
-
-
-              The Nets have gone 7-10 away from home. Brooklyn allows 114.6 points to opponents and has been outscored by 4.5 points per game.
-
-
-              The Kings are shooting 44.5% from the field this season, 2.7 percentage points lower than the 47.2% the Nets allow to opponents. The Kings average 110.1 points per game, 9.0 fewer points than the 119.1 the Kings allow.
-
-
-              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/5142620/darius-acuff-jr">Darius Acuff Jr</a>. is averaging 24.6 points and 7.1 assists for the Kings. <a href="http://www.espn.com/nba/player/_/id/4065732/de'andre-hunter">De'Andre Hunter</a> is averaging 14.5 points over the last 10 games.
-
-
-              <a href="http://www.espn.com/nba/player/_/id/3064514/julius-randle">Julius Randle</a> is averaging 22.6 points, 6.7 rebounds and 4.2 assists for the Nets. <a href="http://www.espn.com/nba/player/_/id/5101761/mikel-brown-jr">Mikel Brown Jr</a>. is averaging 15.9 points and 3.6 assists over the past 10 games.
-
-
-              LAST 10 GAMES: Kings: 2-8, averaging 106.9 points, 44.8 rebounds, 24.0 assists, 7.2 steals and 4.2 blocks per game while shooting 43.6% from the field. Their opponents have averaged 119.0 points per game.
-
-
-              Nets: 4-6, averaging 107.2 points, 42.8 rebounds, 24.2 assists, 6.9 steals and 4.1 blocks per game while shooting 41.6% from the field. Their opponents have averaged 109.4 points.
-
-
-              INJURIES: Kings: <a href="http://www.espn.com/nba/player/_/id/4395650/leaky-black">Leaky Black</a>: day to day (ankle), <a href="http://www.espn.com/nba/player/_/id/3907387/ben-simmons">Ben Simmons</a>: out for season (achilles), <a href="http://www.espn.com/nba/player/_/id/4594327/keegan-murray">Keegan Murray</a>: out (ankle), <a href="http://www.espn.com/nba/player/_/id/3137259/gabe-vincent">Gabe Vincent</a>: day to day (knee).
-
-
-              Nets: <a href="http://www.espn.com/nba/player/_/id/
+- [ESPN Injury] Detroit Pistons: Ugonna Onyenso (Day-To-Day - Knee)
+- [ESPN Injury] Detroit Pistons: John Collins (Out - Ankle)
+- [ESPN Injury] Detroit Pistons: Taurean Prince (Out - Knee)
+- [ESPN Injury] Detroit Pistons: Cade Cunningham (Out - Knee)
+- [ESPN Injury] Orlando Magic: Franz Wagner (Out - Ankle)
+- [ESPN Injury] Orlando Magic: Noah Penda (Out - Hamstring)
+- [ESPN Injury] Orlando Magic: Jonathan Isaac (Out - Knee)
+- [ESPN Injury] Orlando Magic: Paolo Banchero (Out - Ankle)
+- [ESPN Injury] Orlando Magic: Goga Bitadze (Out - Pectoral)
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -110,55 +42,18 @@ MECCS: [NBA] Sacramento Kings vs Brooklyn Nets (UTC: 2026-12-31T23:00Z)
 
 
 ==================================================
-MECCS: [NBA] New Orleans Pelicans vs Los Angeles Lakers (UTC: 2027-01-01T01:00Z)
+MECCS: [NBA] Toronto Raptors vs LA Clippers (UTC: 2027-01-02T00:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] New Orleans Pelicans: Herbert Jones (Day-To-Day - Ankle)
-- [ESPN Injury] New Orleans Pelicans: Zion Williamson (Out - Back)
-- [ESPN Injury] New Orleans Pelicans: Saddiq Bey (Day-To-Day - Illness)
-- [ESPN Injury] New Orleans Pelicans: Michael Porter Jr. (Day-To-Day - Illness)
-- [ESPN Injury] Los Angeles Lakers: Walker Kessler (Day-To-Day - Illness)
-- [ESPN Injury] Los Angeles Lakers: Chris Manon (Day-To-Day - Knee)
-
-[ESPN PREVIEW]:
-<a href="http://www.espn.com/nba/team/_/name/lal/los-angeles-lakers">Los Angeles Lakers</a> (25-8, second in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/no/new-orleans-pelicans">New Orleans Pelicans</a> (8-27, 13th in the Western Conference)
-
-
-              New Orleans; Thursday, 8 p.m. EST
-
-
-              LINE: Lakers -12.5; over/under is 226.5
-
-
-              BOTTOM LINE: Los Angeles visits the New Orleans Pelicans after <a href="http://www.espn.com/nba/player/_/id/3945274/luka-doncic">Luka Doncic</a> scored 40 points in the Lakers' 131-113 victory against the <a href="http://www.espn.com/nba/team/_/name/hou/houston-rockets">Houston Rockets</a>.
-
-
-              The Pelicans have gone 7-19 against Western Conference opponents. New Orleans has a 3-18 record against teams over .500.
-
-
-              The Lakers are 18-7 against conference opponents. Los Angeles ranks seventh in the Western Conference shooting 36.3% from 3-point range.
-
-
-              The Pelicans are shooting 44.6% from the field this season, 1.7 percentage points lower than the 46.3% the Lakers allow to opponents. The Lakers average 13.9 made 3-pointers per game this season, 0.3 more makes per game than the Pelicans give up.
-
-
-              The teams meet for the third time this season. The Lakers won 111-103 in the last matchup on Dec. 15.
-
-
-              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/5144091/jeremiah-fears">Jeremiah Fears</a> is shooting 40.7% and averaging 14.9 points for the Pelicans. <a href="http://www.espn.com/nba/player/_/id/4395628/zion-williamson">Zion Williamson</a> is averaging 17.8 points over the last 10 games.
-
-
-              Doncic is averaging 36.2 points, 6.3 rebounds, 7.9 assists and 1.7 steals for the Lakers. <a href="http://www.espn.com/nba/player/_/id/4397014/quentin-grimes">Quentin Grimes</a> is averaging 2.8 made 3-pointers over the last 10 games.
-
-
-              LAST 10 GAMES: Pelicans: 1-9, averaging 103.6 points, 41.6 rebounds, 20.4 assists, 8.6 steals and 5.6 blocks per game while shooting 43.4% from the field. Their opponents have averaged 111.3 points per game.
-
-
-              Lakers: 7-3, averaging 116.0 points, 41.5 rebounds, 26.0 assists, 9.4 steals and 5.7 blocks per game while shooting 48.1% from the field. Their opponents have averaged 114.0 points.
-
-
-              INJURIES: Pelicans: <a href="http://www.espn.com/nba/player/_/id/4397136/saddiq-bey">Saddiq Bey</a>: day to day (illness),
+- [ESPN Injury] Toronto Raptors: Jakob Poeltl (Day-To-Day - Ribs)
+- [ESPN Injury] Toronto Raptors: Immanuel Quickley (Day-To-Day - Finger)
+- [ESPN Injury] Toronto Raptors: Scottie Barnes (Out - Knee)
+- [ESPN Injury] Toronto Raptors: Trayce Jackson-Davis (Out - Ankle)
+- [ESPN Injury] Toronto Raptors: Kawhi Leonard (Out - Knee)
+- [ESPN Injury] LA Clippers: Baba Miller (Day-To-Day - Foot)
+- [ESPN Injury] LA Clippers: Bradley Beal (Out - Knee)
+- [ESPN Injury] LA Clippers: Jordan Miller (Out - Shoulder)
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -166,52 +61,17 @@ MECCS: [NBA] New Orleans Pelicans vs Los Angeles Lakers (UTC: 2027-01-01T01:00Z)
 
 
 ==================================================
-MECCS: [NBA] Oklahoma City Thunder vs Miami Heat (UTC: 2027-01-01T01:00Z)
+MECCS: [NBA] Milwaukee Bucks vs Philadelphia 76ers (UTC: 2027-01-02T01:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Oklahoma City Thunder: Chet Holmgren (Out - Knee)
-- [ESPN Injury] Oklahoma City Thunder: Ajay Mitchell (Out - Knee)
-- [ESPN Injury] Oklahoma City Thunder: Jalen Williams (Out - Leg)
-- [ESPN Injury] Oklahoma City Thunder: Thomas Sorber (Out - Knee)
-- [ESPN Injury] Oklahoma City Thunder: Cason Wallace (Out - Shoulder)
-- [ESPN Injury] Miami Heat: Tim Hardaway Jr. (Day-To-Day - Illness)
-
-[ESPN PREVIEW]:
-<a href="http://www.espn.com/nba/team/_/name/mia/miami-heat">Miami Heat</a> (20-13, third in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/okc/oklahoma-city-thunder">Oklahoma City Thunder</a> (19-14, eighth in the Western Conference)
-
-
-              Oklahoma City; Thursday, 8 p.m. EST
-
-
-              BOTTOM LINE: Oklahoma City hosts the Miami Heat after <a href="http://www.espn.com/nba/player/_/id/4278073/shai-gilgeous-alexander">Shai Gilgeous-Alexander</a> scored 40 points in the Oklahoma City Thunder's 116-104 win over the <a href="http://www.espn.com/nba/team/_/name/mil/milwaukee-bucks">Milwaukee Bucks</a>.
-
-
-              The Thunder have gone 9-5 at home. Oklahoma City is third in the Western Conference with 51.0 points per game in the paint led by Gilgeous-Alexander averaging 10.6.
-
-
-              The Heat are 7-8 in road games. Miami is second in the NBA scoring 117.0 points per game while shooting 46.9%.
-
-
-              The Thunder score 113.5 points per game, 4.0 fewer points than the 117.5 the Heat allow. The Heat average 14.4 made 3-pointers per game this season, 0.7 fewer makes per game than the Thunder allow.
-
-
-              The teams play for the second time this season. The Heat won the last meeting 123-113 on Nov. 22, with <a href="http://www.espn.com/nba/player/_/id/4066261/bam-adebayo">Bam Adebayo</a> scoring 24 points in the win.
-
-
-              TOP PERFORMERS: Gilgeous-Alexander is averaging 31 points and 5.3 assists for the Thunder. <a href="http://www.espn.com/nba/player/_/id/4683778/jared-mccain">Jared McCain</a> is averaging 3.6 made 3-pointers over the last 10 games.
-
-
-              Adebayo is averaging 19.4 points, 8.5 rebounds, 3.5 assists and 1.6 steals for the Heat. <a href="http://www.espn.com/nba/player/_/id/3032977/giannis-antetokounmpo">Giannis Antetokounmpo</a> is averaging 23.8 points over the last 10 games.
-
-
-              LAST 10 GAMES: Thunder: 8-2, averaging 115.5 points, 41.3 rebounds, 24.2 assists, 7.1 steals and 4.8 blocks per game while shooting 49.6% from the field. Their opponents have averaged 108.5 points per game.
-
-
-              Heat: 5-5, averaging 111.6 points, 42.2 rebounds, 27.0 assists, 7.6 steals and 4.6 blocks per game while shooting 45.2% from the field. Their opponents have averaged 118.4 points.
-
-
-              INJURIES: Thunder: <a href="http://www.espn.com/nba/player/_/id/4683692/cason-wallace">Cason Wallace</a>: out (shoulder), <a href="http://www.espn.com/n
+- [ESPN Injury] Milwaukee Bucks: Ryan Rollins (Day-To-Day - Back)
+- [ESPN Injury] Milwaukee Bucks: Kyle Kuzma (Out - Abdomen)
+- [ESPN Injury] Milwaukee Bucks: Jaime Jaquez Jr. (Out - Ankle)
+- [ESPN Injury] Milwaukee Bucks: Myles Turner (Out - Knee)
+- [ESPN Injury] Philadelphia 76ers: Kentavious Caldwell-Pope (Day-To-Day - Toe)
+- [ESPN Injury] Philadelphia 76ers: VJ Edgecombe (Day-To-Day - Back)
+- [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -219,57 +79,53 @@ MECCS: [NBA] Oklahoma City Thunder vs Miami Heat (UTC: 2027-01-01T01:00Z)
 
 
 ==================================================
-MECCS: [NBA] Phoenix Suns vs New York Knicks (UTC: 2027-01-01T02:00Z)
+MECCS: [NBA] Houston Rockets vs Dallas Mavericks (UTC: 2027-01-02T01:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Phoenix Suns: Koa Peat (Out - Ankle)
-- [ESPN Injury] Phoenix Suns: Dillon Brooks (Out - Knee)
-- [ESPN Injury] Phoenix Suns: Mark Williams (Out - Shoulder)
-- [ESPN Injury] New York Knicks: Landry Shamet (Out - Calf)
-- [ESPN Injury] New York Knicks: Jalen Brunson (Day-To-Day - Neck)
-- [ESPN Injury] New York Knicks: OG Anunoby (Out - Toe)
-- [ESPN Injury] New York Knicks: Miles McBride (Out - Groin)
-- [ESPN Injury] New York Knicks: Mohamed Diawara (Out - Calf)
+- [ESPN Injury] Houston Rockets: Tari Eason (Day-To-Day - Thigh)
+- [ESPN Injury] Houston Rockets: Julian Phillips (Day-To-Day - Hamstring)
+- [ESPN Injury] Dallas Mavericks: Tobi Lawal (Out - Ankle)
+- [ESPN Injury] Dallas Mavericks: Cooper Flagg (Day-To-Day - Arm)
+- [ESPN Injury] Dallas Mavericks: Caleb Martin (Day-To-Day - Ankle)
+- [ESPN Injury] Dallas Mavericks: Daniel Gafford (Day-To-Day - Knee)
+- [ESPN Injury] Dallas Mavericks: Kyrie Irving (Out - Knee)
 
 [ESPN PREVIEW]:
-<a href="http://www.espn.com/nba/team/_/name/ny/new-york-knicks">New York Knicks</a> (17-16, seventh in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/phx/phoenix-suns">Phoenix Suns</a> (17-16, 10th in the Western Conference)
+<a href="http://www.espn.com/nba/team/_/name/dal/dallas-mavericks">Dallas Mavericks</a> (20-11, fifth in the Western Conference) vs. <a href="http://www.espn.com/nba/team/_/name/hou/houston-rockets">Houston Rockets</a> (22-11, third in the Western Conference)
 
 
-              Phoenix; Thursday, 9 p.m. EST
+              Houston; Friday, 8:30 p.m. EST
 
 
-              LINE: Knicks -2.5; over/under is 212.5
+              BOTTOM LINE: Houston comes into the matchup with Dallas after losing three games in a row.
 
 
-              BOTTOM LINE: New York takes on Phoenix for a non-conference matchup.
+              The Rockets are 3-1 against opponents in the Southwest Division. Houston is sixth in the Western Conference with 15.3 fast break points per game led by <a href="http://www.espn.com/nba/player/_/id/793/jabari-smith">Jabari Smith</a> Jr. averaging 2.8.
 
 
-              The Suns are 9-9 in home games. Phoenix has an 8-10 record in games decided by 10 or more points.
+              The Mavericks are 1-4 against opponents from the Southwest Division. Dallas averages 114.5 points while outscoring opponents by 3.1 points per game.
 
 
-              The Knicks are 9-8 on the road. New York averages 109.0 points while outscoring opponents by 2.1 points per game.
+              The 117.2 points per game the Rockets score are 5.8 more points than the Mavericks allow (111.4). The Mavericks average 12.2 made 3-pointers per game this season, 0.4 fewer makes per game than the Rockets give up.
 
 
-              The Suns average 12.7 made 3-pointers per game this season, 1.3 fewer makes per game than the Knicks give up (14.0). The Knicks' 45.0% shooting percentage from the field this season is 2.2 percentage points lower than the Suns have given up to their opponents (47.2%).
+              The teams meet for the third time this season. The Mavericks won 116-111 in the last matchup on Oct. 31.
 
 
-              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/3136193/devin-booker">Devin Booker</a> is averaging 27.1 points and 4.9 assists for the Suns. <a href="http://www.espn.com/nba/player/_/id/4066383/miles-bridges">Miles Bridges</a> is averaging 20.3 points and 5.7 rebounds over the past 10 games.
+              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/4871144/alperen-sengun">Alperen Sengun</a> is averaging 23 points, 9.2 rebounds and 7.3 assists for the Rockets. <a href="http://www.espn.com/nba/player/_/id/4684740/amen-thompson">Amen Thompson</a> is averaging 16 points, 7.8 rebounds and 3.6 assists over the last 10 games.
 
 
-              <a href="http://www.espn.com/nba/player/_/id/3136195/karl-anthony-towns">Karl-Anthony Towns</a> is averaging 21.2 points, 13.4 rebounds and 4.1 assists for the Knicks. <a href="http://www.espn.com/nba/player/_/id/3934672/jalen-brunson">Jalen Brunson</a> is averaging 22.7 points and 5.5 assists over the last 10 games.
+              <a href="http://www.espn.com/nba/player/_/id/5041939/cooper-flagg">Cooper Flagg</a> is scoring 28.0 points per game with 7.0 rebounds and 8.2 assists for the Mavericks. <a href="http://www.espn.com/nba/player/_/id/4278049/daniel-gafford">Daniel Gafford</a> is averaging 14.4 points and 8.2 rebounds while shooting 67.9% over the last 10 games.
 
 
-              LAST 10 GAMES: Suns: 7-3, averaging 113.0 points, 39.7 rebounds, 22.3 assists, 8.9 steals and 4.0 blocks per game while shooting 47.5% from the field. Their opponents have averaged 111.9 points per game.
+              LAST 10 GAMES: Rockets: 4-6, averaging 114.4 points, 45.4 rebounds, 27.2 assists, 9.3 steals and 5.6 blocks per game while shooting 46.2% from the field. Their opponents have averaged 111.7 points per game.
 
 
-              Knicks: 5-5, averaging 107.9 points, 42.5 rebounds, 25.6 assists, 6.6 steals and 3.7 blocks per game while shooting 44.9% from the field. Their opponents have averaged 107.9 points.
+              Mavericks: 8-2, averaging 120.7 points, 44.1 rebounds, 27.7 assists, 8.6 steals and 6.0 blocks per game while shooting 51.3% from the field. Their opponents have averaged 110.1 points.
 
 
-              INJURIES: Suns: <a href="http://www.espn.com/nba/player/_/id/4701232/mark-williams">Mark Williams</a>: out (shoulder), <a href="http://www.espn.com/nba/player/_/id/5041953/koa-peat">Koa Peat</a>: out (ankle), <a href="http://www.espn.com/nba/player/_/id/3155526/dillon-brooks">Dillon Brooks</a>: out (knee).
-
-
-              Knicks: <a href="http://www.espn.com/nba/player/_/id/5289900/mohamed-diawara">Mohamed Diawara</a>: out (c
+              INJURIES: Rockets: <a href="http://www.espn.com/nba/player/_/id/4433192/tari-eason">Tari Eason</a>: day to day (thigh), <a href="http://www
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -277,59 +133,108 @@ MECCS: [NBA] Phoenix Suns vs New York Knicks (UTC: 2027-01-01T02:00Z)
 
 
 ==================================================
-MECCS: [NHL] Utah Mammoth vs Colorado Avalanche (UTC: 2026-12-31T23:00Z)
+MECCS: [NBA] Utah Jazz vs Boston Celtics (UTC: 2027-01-02T02:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Utah Mammoth: Michael Carcone (Injured Reserve - Upper Body)
-- [ESPN Injury] Utah Mammoth: Maveric Lamoureux (Injured Reserve - Shoulder)
-- [ESPN Injury] Colorado Avalanche: Mackenzie Blackwood (Injured Reserve - Ankle)
-- [ESPN Injury] Colorado Avalanche: Trent Miner (Out - Lower Body)
+- [ESPN Injury] Utah Jazz: Jaxson Hayes (Out - Knee)
+- [ESPN Injury] Utah Jazz: Chucky Hepburn (Day-To-Day - Undisclosed)
+- [ESPN Injury] Utah Jazz: Harrison Ingram (Day-To-Day - Undisclosed)
+- [ESPN Injury] Utah Jazz: Jusuf Nurkic (Out - Foot)
+- [ESPN Injury] Utah Jazz: Josh Green (Out - Ankle)
+- [ESPN Injury] Boston Celtics: Jayson Tatum (Day-To-Day - Rest)
+- [ESPN Injury] Boston Celtics: Devin Carter (Day-To-Day - Wrist)
 
 [ESPN PREVIEW]:
-<a href="http://www.espn.com/nhl/team/_/name/col/colorado-avalanche">Colorado Avalanche</a> (23-10-5, in the Central Division) vs. <a href="http://www.espn.com/nhl/team/_/name/utah/utah-mammoth">Utah Mammoth</a> (21-15-5, in the Central Division)
+<a href="http://www.espn.com/nba/team/_/name/bos/boston-celtics">Boston Celtics</a> (25-8, first in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/utah/utah-jazz">Utah Jazz</a> (9-25, 12th in the Western Conference)
 
 
-              Salt Lake City; Thursday, 6 p.m. EST
+              Salt Lake City; Friday, 9:30 p.m. EST
 
 
-              LINE: Avalanche -130, Mammoth +100; over/under is 6
+              BOTTOM LINE: Boston will try to keep its five-game road win streak alive when the Celtics play Utah.
 
 
-              BOTTOM LINE: The Colorado Avalanche visit the Utah Mammoth for a matchup within the Central Division Thursday.
+              The Jazz have gone 3-14 in home games. Utah averages 16.3 turnovers per game and is 2-5 when it turns the ball over less than its opponents.
 
 
-              Utah is 21-15-5 overall with an 8-3-1 record in Central Division games. The Mammoth have conceded 134 goals while scoring 127 for a -7 scoring differential.
+              The Celtics are 11-6 on the road. Boston is the Eastern Conference leader with 45.4 rebounds per game led by <a href="http://www.espn.com/nba/player/_/id/4397424/neemias-queta">Neemias Queta</a> averaging 7.6.
 
 
-              Colorado is 23-10-5 overall and 4-4-3 against the Central Division. The Avalanche have a 21-3-2 record when scoring three or more goals.
+              The 111.7 points per game the Jazz score are 7.5 more points than the Celtics give up (104.2). The Celtics are shooting 45.6% from the field, 0.6% lower than the 46.2% the Jazz's opponents have shot this season.
 
 
-              The matchup Thursday is the third time these teams meet this season. The Mammoth won 3-2 in overtime in the previous meeting. Dmitriy Simashev led the Mammoth with two goals.
+              The teams square off for the second time this season. The Celtics won the last matchup 144-129 on Dec. 19, with <a href="http://www.espn.com/nba/player/_/id/4065648/jayson-tatum">Jayson Tatum</a> scoring 35 points in the victory.
 
 
-              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5080143/logan-cooley">Logan Cooley</a> has 19 goals and 22 assists for the Mammoth. <a href="http://www.espn.com/nhl/player/_/id/4874723/dylan-guenther">Dylan Guenther</a> has five goals and one assist over the past 10 games.
+              TOP PERFORMERS: <a href="http://www.espn.com/nba/player/_/id/4433627/keyonte-george">Keyonte George</a> is averaging 20.2 points and 7.4 assists for the Jazz. <a href="http://www.espn.com/nba/player/_/id/4066336/lauri-markkanen">Lauri Markkanen</a> is averaging 19.4 points over the last 10 games.
 
 
-              <a href="http://www.espn.com/nhl/player/_/id/4233586/martin-necas">Martin Necas</a> has 13 goals and 23 assists for the Avalanche. <a href="http://www.espn.com/nhl/player/_/id/4233563/cale-makar">Cale Makar</a> has two goals and 10 assists over the past 10 games.
+              <a href="http://www.espn.com/nba/player/_/id/3078576/derrick-white">Derrick White</a> is shooting 41.4% and averaging 13.5 points for the Celtics. Tatum is averaging 3.8 made 3-pointers over the last 10 games.
 
 
-              LAST 10 GAMES: Mammoth: 5-3-2, averaging 2.5 goals, four assists, 3.7 penalties and 8.3 penalty minutes while giving up 2.3 goals per game.
+              LAST 10 GAMES: Jazz: 3-7, averaging 117.2 points, 40.0 rebounds, 29.5 assists, 7.6 steals and 3.7 blocks per game while shooting 47.8% from the field. Their opponents have averaged 123.3 points per game.
 
 
-              Avalanche: 5-3-2, averaging three goals, five assists, 2.9 penalties and six penalty minutes while giving up 3.1 goals per game.
+              Celtics: 10-0, averaging 122.8 points, 47.2 rebounds, 28.3 assists, 9.8 steals and 4.9 blocks per game while shooting 47.0% from the field. Their opponents have averaged 107.2 points.
 
 
-              INJURIES: Mammoth: <a href="http://www.espn.com/nhl/player/_/id/5080177/maveric-lamoureux">Maveric Lamoureux</a>: out (shoulder), <a href="http://www.espn.com/nhl/player/_/id/4031645/michael-carcone">Michael Carcone</a>: out (upper body).
+              INJURIES: Jazz: <a href="http://www.espn.com/nba/player/_/id/4432811/josh-green">Josh Green</a>: out (ankle), <a href="http://www.espn.com/nba/player/_/id/5041955/darryn-peterson">Darryn Peterson</a>: out (groin), <a href="http://www.espn.com/
 
 
-              Avalanche: <a href="http://www.espn.com/nhl/player/_/id/3904177/mackenzie-blackwood">Mackenzie Blackwood</a>: out (ankle), <a href="http://www.espn.com/nhl/player/_/id/3988782/logan-o'connor">Logan O'Connor</a>: day to day (upper body).
+[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+
+
+
+==================================================
+MECCS: [NHL] Nashville Predators vs Florida Panthers (UTC: 2027-01-01T19:00Z)
+==================================================
+
+--- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Nashville Predators: Ross Colton (Day-To-Day - Upper Body)
+- [ESPN Injury] Florida Panthers: Jonah Gadjovich (Injured Reserve - Neck)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/fla/florida-panthers">Florida Panthers</a> (24-11-5, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/nsh/nashville-predators">Nashville Predators</a> (21-10-9, in the Central Division)
+
+
+              Nashville, Tennessee; Friday, 2 p.m. EST
+
+
+              BOTTOM LINE: The Nashville Predators host the Florida Panthers after the Predators defeated the <a href="http://www.espn.com/nhl/team/_/name/tb/tampa-bay-lightning">Tampa Bay Lightning</a> 5-4 in a shootout.
+
+
+              Nashville has a 9-6-4 record in home games and a 21-10-9 record overall. The Predators have gone 3-3-3 when they serve more penalty minutes than their opponent.
+
+
+              Florida has an 11-6-5 record on the road and a 24-11-5 record overall. The Panthers serve 14.1 penalty minutes per game to rank first in NHL play.
+
+
+              The teams square off Friday for the second time this season. The Panthers won 3-2 in overtime in the last meeting.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5436/roman-josi">Roman Josi</a> has nine goals and 30 assists for the Predators. <a href="http://www.espn.com/nhl/player/_/id/5208/ryan-o'reilly">Ryan O'Reilly</a> has four goals and four assists over the last 10 games.
+
+
+              <a href="http://www.espn.com/nhl/player/_/id/3114722/sam-reinhart">Sam Reinhart</a> has 19 goals and 19 assists for the Panthers. <a href="http://www.espn.com/nhl/player/_/id/4319858/brady-tkachuk">Brady Tkachuk</a> has five goals and five assists over the last 10 games.
+
+
+              LAST 10 GAMES: Predators: 6-2-2, averaging 3.4 goals, 5.4 assists, 2.8 penalties and 7.3 penalty minutes while giving up three goals per game.
+
+
+              Panthers: 7-1-2, averaging 3.8 goals, 6.4 assists, 5.5 penalties and 17.2 penalty minutes while giving up 2.7 goals per game.
+
+
+              INJURIES: Predators: <a href="http://www.espn.com/nhl/player/_/id/4697413/mavrik-bourque">Mavrik Bourque</a>: out (upper-body), <a href="http://www.espn.com/nhl/player/_/id/4392471/ross-colton">Ross Colton</a>: day to day (upper body).
+
+
+              Panthers: <a href="http://www.espn.com/nhl/player/_/id/4233890/jonah-gadjovich">Jonah Gadjovich</a>: out (neck).
 
 
               ------
 
 
-              The Associated Press created this story usi
+              The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/">Data Skrive</a> and data from <a href="https://www.sportradar.com
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -337,56 +242,113 @@ MECCS: [NHL] Utah Mammoth vs Colorado Avalanche (UTC: 2026-12-31T23:00Z)
 
 
 ==================================================
-MECCS: [NHL] Calgary Flames vs Winnipeg Jets (UTC: 2027-01-01T01:00Z)
+MECCS: [NHL] Chicago Blackhawks vs Boston Bruins (UTC: 2027-01-01T20:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Calgary Flames: Devin Cooley (Out - Undisclosed)
-- [ESPN Injury] Calgary Flames: Kevin Bahl (Injured Reserve - Achilles)
-- [ESPN Injury] Winnipeg Jets: Gabriel Vilardi (Injured Reserve - Undisclosed)
-- [ESPN Injury] Winnipeg Jets: Nick Bjugstad (Injured Reserve - Pectoral)
+- [ESPN Injury] Chicago Blackhawks: Patrick Kane (Day-To-Day - Foot)
+- [ESPN Injury] Chicago Blackhawks: Bowen Byram (Injured Reserve - Upper Body)
+- [ESPN Injury] Chicago Blackhawks: Connor Bedard (Injured Reserve - Shoulder)
+- [ESPN Injury] Boston Bruins: Will Borgen (Injured Reserve - Undisclosed)
+- [ESPN Injury] Boston Bruins: Hampus Lindholm (Injured Reserve - Upper Body)
+- [ESPN Injury] Boston Bruins: Nikita Zadorov (Injured Reserve - Forearm)
+- [ESPN Injury] Boston Bruins: Elias Lindholm (Injured Reserve - Wrist)
 
 [ESPN PREVIEW]:
-<a href="http://www.espn.com/nhl/team/_/name/wpg/winnipeg-jets">Winnipeg Jets</a> (20-16-5, in the Central Division) vs. <a href="http://www.espn.com/nhl/team/_/name/cgy/calgary-flames">Calgary Flames</a> (16-20-4, in the Pacific Division)
+<a href="http://www.espn.com/nhl/team/_/name/bos/boston-bruins">Boston Bruins</a> (21-18-1, in the Atlantic Division) vs. <a href="http://www.espn.com/nhl/team/_/name/chi/chicago-blackhawks">Chicago Blackhawks</a> (14-22-2, in the Central Division)
 
 
-              Calgary, Alberta; Thursday, 8 p.m. EST
+              Chicago; Friday, 3 p.m. EST
 
 
-              BOTTOM LINE: The Calgary Flames host the Winnipeg Jets after Matthew Coronato's two-goal game against the <a href="http://www.espn.com/nhl/team/_/name/sj/san-jose-sharks">San Jose Sharks</a> in the Flames' 5-1 win.
+              BOTTOM LINE: The Chicago Blackhawks host the Boston Bruins after <a href="http://www.espn.com/nhl/player/_/id/3115033/ryan-donato">Ryan Donato</a> scored two goals in the Blackhawks' 5-2 loss to the <a href="http://www.espn.com/nhl/team/_/name/vgk/vegas-golden-knights">Vegas Golden Knights</a>.
 
 
-              Calgary has gone 8-8-1 in home games and 16-20-4 overall. The Flames have allowed 140 goals while scoring 101 for a -39 scoring differential.
+              Chicago is 14-22-2 overall and 9-10-1 in home games. The Blackhawks have a 7-2-1 record in one-goal games.
 
 
-              Winnipeg is 20-16-5 overall and 10-8-3 in road games. The Jets have a -7 scoring differential, with 121 total goals scored and 128 given up.
+              Boston has gone 8-7-1 in road games and 21-18-1 overall. The Bruins have a 4-1-1 record in games decided by one goal.
 
 
-              The teams meet Thursday for the first time this season.
+              The matchup Friday is the second meeting between these teams this season. The Bruins won 5-4 in overtime in the last meeting.
 
 
-              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5216897/matvei-gridin">Matvei Gridin</a> has scored nine goals with 16 assists for the Flames. <a href="http://www.espn.com/nhl/player/_/id/4352750/joel-farabee">Joel Farabee</a> has four goals and three assists over the past 10 games.
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5080157/frank-nazar">Frank Nazar</a> has 15 goals and nine assists for the Blackhawks. <a href="http://www.espn.com/nhl/player/_/id/5149194/oliver-moore">Oliver Moore</a> has three goals and two assists over the last 10 games.
 
 
-              <a href="http://www.espn.com/nhl/player/_/id/3899952/kyle-connor">Kyle Connor</a> has 27 goals and 21 assists for the Jets. <a href="http://www.espn.com/nhl/player/_/id/4316970/morgan-barron">Morgan Barron</a> has scored five goals with two assists over the last 10 games.
+              <a href="http://www.espn.com/nhl/player/_/id/5080207/fraser-minten">Fraser Minten</a> has 13 goals and nine assists for the Bruins. <a href="http://www.espn.com/nhl/player/_/id/3899949/pavel-zacha">Pavel Zacha</a> has scored three goals with four assists over the past 10 games.
 
 
-              LAST 10 GAMES: Flames: 4-4-2, averaging 2.8 goals, 4.7 assists, 4.3 penalties and 12.3 penalty minutes while giving up four goals per game.
+              LAST 10 GAMES: Blackhawks: 2-8-0, averaging two goals, 3.6 assists, 3.8 penalties and 10 penalty minutes while giving up 3.6 goals per game.
 
 
-              Jets: 6-4-0, averaging 2.6 goals, 4.5 assists, 3.1 penalties and 7.9 penalty minutes while giving up 2.8 goals per game.
+              Bruins: 3-7-0, averaging 2.6 goals, 4.4 assists, 4.4 penalties and 11.4 penalty minutes while giving up 3.5 goals per game.
 
 
-              INJURIES: Flames: <a href="http://www.espn.com/nhl/player/_/id/4378686/kevin-bahl">Kevin Bahl</a>: out for season (lower body).
+              INJURIES: Blackhawks: <a href="http://www.espn.com/nhl/player/_/id/5149125/connor-bedard">Connor Bedard</a>: out (shoulder), Ryan Ellis: out for season (back), <a href="http://www.espn.com/nhl/player/_/id/3735/patrick-kane">Patrick Kane</a>: day to day (foot), <a href="http://www.espn.com/nhl/player/_/id/4565225/bowen-byram">Bowen Byram</a>: out (upper-body).
 
 
-              Jets: <a href="http://www.espn.com/nhl/player/_/id/5828/nick-bjugstad">Nick Bjugstad</a>: out (pectoral), <a href="http://www.espn.com/nhl/player/_/id/4233583/gabriel-vilardi">Gabriel Vilardi</a>: out (undisclosed).
+              Bruins: <a href="http://www.espn.com/nhl/player/_/id/2968818/hampus-lindholm">Hampus Lindholm</a>: out (upper body), <a href="http://www.espn.com/nhl/player/_/id/3041994/elias-lindholm">Elias Lin
+
+
+[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+
+
+
+==================================================
+MECCS: [NHL] Anaheim Ducks vs New Jersey Devils (UTC: 2027-01-01T21:00Z)
+==================================================
+
+--- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
+- [ESPN Injury] Anaheim Ducks: Ville Husso (Out - Lower Body)
+- [ESPN Injury] Anaheim Ducks: Troy Terry (Injured Reserve - Lower Body)
+- [ESPN Injury] Anaheim Ducks: Jeff Malott (Injured Reserve - Lower Body)
+- [ESPN Injury] Anaheim Ducks: Tim Washe (Injured Reserve - Hamstring)
+- [ESPN Injury] New Jersey Devils: Anton Silaev (Injured Reserve - Concussion)
+- [ESPN Injury] New Jersey Devils: Luke Hughes (Day-To-Day - Lower Body)
+- [ESPN Injury] New Jersey Devils: Brett Pesce (Injured Reserve - Neck)
+
+[ESPN PREVIEW]:
+<a href="http://www.espn.com/nhl/team/_/name/nj/new-jersey-devils">New Jersey Devils</a> (27-14, in the Metropolitan Division) vs. <a href="http://www.espn.com/nhl/team/_/name/ana/anaheim-ducks">Anaheim Ducks</a> (19-19-3, in the Pacific Division)
+
+
+              Anaheim, California; Friday, 4 p.m. EST
+
+
+              BOTTOM LINE: The New Jersey Devils, on a five-game losing streak, take on the Anaheim Ducks.
+
+
+              Anaheim has a 10-8-2 record in home games and a 19-19-3 record overall. The Ducks are 10th in the league serving 10.2 penalty minutes per game.
+
+
+              New Jersey is 27-14 overall and 11-8-0 in road games. The Devils are 10-4-0 in games they score one or more power-play goals.
+
+
+              Friday's game is the second time these teams meet this season. The Devils won 4-1 in the last matchup.
+
+
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5149153/leo-carlsson">Leo Carlsson</a> has 12 goals and 29 assists for the Ducks. <a href="http://www.espn.com/nhl/player/_/id/5080145/cutter-gauthier">Cutter Gauthier</a> has seven goals and three assists over the past 10 games.
+
+
+              Arseni Gritsyuk has 16 goals and 22 assists for the Devils. <a href="http://www.espn.com/nhl/player/_/id/4874719/luke-hughes">Luke Hughes</a> has three goals and five assists over the last 10 games.
+
+
+              LAST 10 GAMES: Ducks: 5-4-1, averaging 2.8 goals, 4.1 assists, 3.5 penalties and nine penalty minutes while giving up 3.1 goals per game.
+
+
+              Devils: 4-6-0, averaging 2.9 goals, 4.5 assists, 3.9 penalties and 10.3 penalty minutes while giving up three goals per game.
+
+
+              INJURIES: Ducks: <a href="http://www.espn.com/nhl/player/_/id/4895214/jeff-malott">Jeff Malott</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/4996085/tim-washe">Tim Washe</a>: out (hamstring), <a href="http://www.espn.com/nhl/player/_/id/3151137/ville-husso">Ville Husso</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/3942905/troy-terry">Troy Terry</a>: out (lower body).
+
+
+              Devils: <a href="http://www.espn.com/nhl/player/_/id/3025535/brett-pesce">Brett Pesce</a>: out (neck), Luke Hughes: day to day (lower body), <a href="http://www.espn.com/nhl/player/_/id/5216879/anton-silaev">Anton Silaev</a>: out (upper-body).
 
 
               ------
 
 
-              The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/">Data Skrive</a> and data from <a href="https://www.sportradar.com">Sportradar</a>.
+              The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/"
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -394,56 +356,57 @@ MECCS: [NHL] Calgary Flames vs Winnipeg Jets (UTC: 2027-01-01T01:00Z)
 
 
 ==================================================
-MECCS: [NHL] Dallas Stars vs New York Rangers (UTC: 2027-01-01T02:00Z)
+MECCS: [NHL] San Jose Sharks vs Philadelphia Flyers (UTC: 2027-01-01T21:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Dallas Stars: Arttu Hyry (Day-To-Day - Lower Body)
-- [ESPN Injury] Dallas Stars: Jason Robertson (Injured Reserve - Lower Body)
-- [ESPN Injury] Dallas Stars: Mikko Rantanen (Injured Reserve - Finger)
-- [ESPN Injury] Dallas Stars: Radek Faksa (Injured Reserve - Lower Body)
-- [ESPN Injury] Dallas Stars: Matt Duchene (Injured Reserve - Abdomen)
-- [ESPN Injury] New York Rangers: Eeli Tolvanen (Injured Reserve - Lower Body)
-- [ESPN Injury] New York Rangers: Oliver Bjorkstrand (Injured Reserve - Upper Body)
-- [ESPN Injury] New York Rangers: Alberts Smits (Injured Reserve - Upper Body)
-- [ESPN Injury] New York Rangers: Igor Shesterkin (Injured Reserve - Knee)
-- [ESPN Injury] New York Rangers: Aidan Thompson (Injured Reserve - Undisclosed)
+- [ESPN Injury] San Jose Sharks: Yaroslav Askarov (Injured Reserve - Hand)
+- [ESPN Injury] San Jose Sharks: Michael Misa (Day-To-Day - Upper Body)
+- [ESPN Injury] San Jose Sharks: Zack Ostapchuk (Injured Reserve - Lower Body)
+- [ESPN Injury] Philadelphia Flyers: Owen Tippett (Injured Reserve - Lower Body)
+- [ESPN Injury] Philadelphia Flyers: Nikita Grebenkin (Injured Reserve - Back)
 
 [ESPN PREVIEW]:
-<a href="http://www.espn.com/nhl/team/_/name/nyr/new-york-rangers">New York Rangers</a> (21-16-3, in the Metropolitan Division) vs. <a href="http://www.espn.com/nhl/team/_/name/dal/dallas-stars">Dallas Stars</a> (22-13-3, in the Central Division)
+<a href="http://www.espn.com/nhl/team/_/name/phi/philadelphia-flyers">Philadelphia Flyers</a> (15-19-7, in the Metropolitan Division) vs. <a href="http://www.espn.com/nhl/team/_/name/sj/san-jose-sharks">San Jose Sharks</a> (21-19-3, in the Pacific Division)
 
 
-              Dallas; Thursday, 9 p.m. EST
+              San Jose, California; Friday, 4 p.m. EST
 
 
-              BOTTOM LINE: The New York Rangers will try to continue a three-game win streak with a victory over the Dallas Stars.
+              BOTTOM LINE: The Philadelphia Flyers aim to stop their three-game losing streak with a victory against the San Jose Sharks.
 
 
-              Dallas has a 22-13-3 record overall and a 13-7-0 record in home games. The Stars have gone 11-3-0 in games they score one or more power-play goals.
+              San Jose is 11-7-1 at home and 21-19-3 overall. The Sharks serve 11.6 penalty minutes per game to rank fourth in the league.
 
 
-              New York is 7-10-2 on the road and 21-16-3 overall. The Rangers are 17-3-2 when scoring at least three goals.
+              Philadelphia has a 6-12-3 record on the road and a 15-19-7 record overall. The Flyers are 5-9-6 in games decided by a goal.
 
 
-              Thursday's game is the first time these teams meet this season.
+              Friday's game is the first time these teams square off this season.
 
 
-              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/4874740/wyatt-johnston">Wyatt Johnston</a> has scored 21 goals with 23 assists for the Stars. <a href="http://www.espn.com/nhl/player/_/id/5229176/justin-hryckowian">Justin Hryckowian</a> has two goals and six assists over the last 10 games.
+              TOP PERFORMERS: <a href="http://www.espn.com/nhl/player/_/id/5149155/will-smith">Will Smith</a> has 19 goals and 17 assists for the Sharks. <a href="http://www.espn.com/nhl/player/_/id/5361709/ivar-stenberg">Ivar Stenberg</a> has five goals and six assists over the past 10 games.
 
 
-              <a href="http://www.espn.com/nhl/player/_/id/4697382/alexis-lafreniere">Alexis Lafreniere</a> has 18 goals and 23 assists for the Rangers. <a href="http://www.espn.com/nhl/player/_/id/2562637/mika-zibanejad">Mika Zibanejad</a> has scored four goals and added seven assists over the past 10 games.
+              <a href="http://www.espn.com/nhl/player/_/id/4697387/jamie-drysdale">Jamie Drysdale</a> has three goals and 19 assists for the Flyers. <a href="http://www.espn.com/nhl/player/_/id/3115035/christian-dvorak">Christian Dvorak</a> has scored five goals and added two assists over the past 10 games.
 
 
-              LAST 10 GAMES: Stars: 5-4-1, averaging 3.4 goals, 6.1 assists, 3.6 penalties and 7.8 penalty minutes while giving up 2.9 goals per game.
+              LAST 10 GAMES: Sharks: 8-2-0, averaging 3.7 goals, 6.3 assists, 4.9 penalties and 15.6 penalty minutes while giving up 2.8 goals per game.
 
 
-              Rangers: 6-3-1, averaging 2.8 goals, 5.4 assists, 4.3 penalties and 11 penalty minutes while giving up 3.2 goals per game.
+              Flyers: 5-4-1, averaging 2.9 goals, 4.5 assists, 3.2 penalties and 7.5 penalty minutes while giving up 2.2 goals per game.
 
 
-              INJURIES: Stars: <a href="http://www.espn.com/nhl/player/_/id/3025540/casey-desmith">Casey DeSmith</a>: day to day (personal), <a href="http://www.espn.com/nhl/player/_/id/5430/tyler-seguin">Tyler Seguin</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/2976842/radek-faksa">Radek Faksa</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/4233875/jason-robertson">Jason Robertson</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/5161/matt-duchene">Matt Duchene</a>: out (abdomen), <a href="http://www.espn.com/nhl/player/_/id/3899938/mikko-rantanen">Mikko Rantanen</a>: out (finger).
+              INJURIES: Sharks: <a href="http://www.espn.com/nhl/player/_/id/4697394/yaroslav-askarov">Yaroslav Askarov</a>: out (hand), <a href="http://www.espn.com/nhl/player/_/id/5291934/michael-misa">Michael Misa</a>: day to day (upper body), <a href="http://www.espn.com/nhl/player/_/id/4874881/zack-ostapchuk">Zack Ostapchuk</a>: out (lower body).
 
 
-              Rangers: Joseph Veleno: out (lower-body), <a href="http://www.espn.com/nhl/player/_/id/3042095/oliver
+              Flyers: <a href="http://www.espn.com/nhl/player/_/id/4392072/owen-tippett">Owen Tippett</a>: out (lower body), <a href="http://www.espn.com/nhl/player/_/id/5188490/nikita-grebenkin">Nikita Grebenkin</a>: out (upper-body).
+
+
+              ------
+
+
+              The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/">Data Skrive</a> and data 
 
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
@@ -451,45 +414,26 @@ MECCS: [NHL] Dallas Stars vs New York Rangers (UTC: 2027-01-01T02:00Z)
 
 
 ==================================================
-MECCS: [NFL] Cincinnati Bengals vs Baltimore Ravens (UTC: 2027-01-01T01:15Z)
+MECCS: [NHL] Pittsburgh Penguins vs Minnesota Wild (UTC: 2027-01-01T23:00Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Cincinnati Bengals: Dalton Risner (Out - Knee)
-- [ESPN Injury] Cincinnati Bengals: Cedric Johnson (Out - Shoulder)
-- [ESPN Injury] Cincinnati Bengals: Shemar Stewart (Out - Knee)
-- [ESPN Injury] Cincinnati Bengals: Swayze Bozeman (Out - Neck)
-- [ESPN Injury] Cincinnati Bengals: Dax Hill (Out - Concussion)
-- [ESPN Injury] Baltimore Ravens: Chidobe Awuzie (Out - Neck)
-- [ESPN Injury] Baltimore Ravens: Ronnie Stanley (Out - Ankle)
-- [ESPN Injury] Baltimore Ravens: Kyle Hamilton (Out - Groin)
-- [ESPN Injury] Baltimore Ravens: Marlon Humphrey (Out - Neck)
-- [ESPN Injury] Baltimore Ravens: Mike Green (Injured Reserve - Foot)
-
-[ESPN PREVIEW]:
-Everything is set up for the Bengals to make it one of the best New Year's Eve celebrations in the city of Cincinnati's history on Thursday night.
+- [ESPN Injury] Pittsburgh Penguins: Rickard Rakell (Injured Reserve - Upper Body)
+- [ESPN Injury] Pittsburgh Penguins: Blake Lizotte (Injured Reserve - Lower Body)
+- [ESPN Injury] Pittsburgh Penguins: Owen Pickering (Out - Shoulder)
+- [ESPN Injury] Pittsburgh Penguins: Egor Chinakhov (Injured Reserve - Lower Body)
+- [ESPN Injury] Pittsburgh Penguins: Ryan Graves (Injured Reserve - Knee)
+- [ESPN Injury] Minnesota Wild: Zach Bogosian (Injured Reserve - Lower Body)
+- [ESPN Injury] Minnesota Wild: Yakov Trenin (Injured Reserve - Lower Body)
 
 
-              The only thing remaining is for the Bengals to beat the <a href="https://apnews.com/hub/baltimore-ravens"><a href="http://www.espn.com/nfl/team/_/name/bal/baltimore-ravens">Baltimore Ravens</a></a> and clinch their first AFC North title since 2022.
+[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
 
 
-              “An all-time great experience from our fan base. And it’s a playoff atmosphere for the division, New Year’s Eve. It can’t get any better than that,” coach Zac Taylor said. “Our guys have got to come out the gate hungry and with a lot of energy. I know that this is an opportunity to be one of the greatest experiences we’ve ever had here.”
 
-
-              <a href="https://apnews.com/hub/cincinnati-bengals">Cincinnati</a> (10-5) has a 1 1/2-game lead on Pittsburgh and is two up on Cleveland going into the final two weeks of the regular season. Baltimore (5-9-1) snapped a nine-game winless skid last Sunday with a <a href="https://apnews.com/article/browns-ravens-score-36150a44a6d18b52dfad172a4789f095">23-20 overtime win</a> over the Browns.
-
-
-              Even though the Bengals have had control of the division since mid-November, they are 3-3 after winning five straight and having a 7-2 record at the midway point of the season.
-
-
-              <a href="http://www.espn.com/nfl/player/_/id/3915511/joe-burrow">Joe Burrow</a> leads the league with 36 touchdown passes and is second in passing yards (4,133). Cincinnati's offense has also benefited from an improved running game, which is averaging 141.7 yards and 5.0 yards per carry in the past three games.
-
-
-              <a href="http://www.espn.com/nfl/player/_/id/3116389/samaje-perine">Samaje Perine</a>, who rushed for a career-high 137 yards on 20 carries in <a href="https://apnews.com/article/cincinnati-bengals-indianapolis-colts-score-8e724be9a60c3de54bf2d2df540d5f67">last Saturday’s 41-23 win</a> over the <a href="http://www.espn.com/nfl/team/_/name/ind/indianapolis-colts">Indianapolis Colts</a>, could be the featured back again even though <a href="http://www.espn.com/nfl/player/_/id/4362238/chase-brown">Chase Brown</a> is expected to play after he missed last week's game because of an ankle injury.
-
-
-              “I think it’s been huge. It will make defenses play us a little differently and if they don’t, then we’ll continue to run the ball like that,” Burrow said about the ru
-
+==================================================
+MECCS: [Premier League] Leeds United vs Everton (UTC: 2027-01-01T20:00Z)
+==================================================
 
 [KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
 
