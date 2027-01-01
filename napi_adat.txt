@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2027-01-01 00:17 UTC
+UTOLSÓ FRISSÍTÉS: 2027-01-01 01:35 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 12 (Összes hátralévő: 12)
 
 ==================================================
@@ -137,13 +137,14 @@ MECCS: [NBA] Utah Jazz vs Boston Celtics (UTC: 2027-01-02T02:30Z)
 ==================================================
 
 --- HIVATALOS ESPN ADATOK & SÉRÜLÉSEK ---
-- [ESPN Injury] Utah Jazz: Jaxson Hayes (Out - Knee)
-- [ESPN Injury] Utah Jazz: Chucky Hepburn (Day-To-Day - Undisclosed)
-- [ESPN Injury] Utah Jazz: Harrison Ingram (Day-To-Day - Undisclosed)
-- [ESPN Injury] Utah Jazz: Jusuf Nurkic (Out - Foot)
 - [ESPN Injury] Utah Jazz: Josh Green (Out - Ankle)
-- [ESPN Injury] Boston Celtics: Jayson Tatum (Day-To-Day - Rest)
+- [ESPN Injury] Utah Jazz: Ace Bailey (Out - Hip)
+- [ESPN Injury] Utah Jazz: Jaxson Hayes (Out - Knee)
+- [ESPN Injury] Utah Jazz: Jusuf Nurkic (Out - Foot)
+- [ESPN Injury] Utah Jazz: Chucky Hepburn (Day-To-Day - Undisclosed)
+- [ESPN Injury] Boston Celtics: Mitchell Robinson (Day-To-Day - Rest)
 - [ESPN Injury] Boston Celtics: Devin Carter (Day-To-Day - Wrist)
+- [ESPN Injury] Boston Celtics: Jayson Tatum (Day-To-Day - Rest)
 
 [ESPN PREVIEW]:
 <a href="http://www.espn.com/nba/team/_/name/bos/boston-celtics">Boston Celtics</a> (25-8, first in the Eastern Conference) vs. <a href="http://www.espn.com/nba/team/_/name/utah/utah-jazz">Utah Jazz</a> (9-25, 12th in the Western Conference)
