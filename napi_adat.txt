@@ -1,4 +1,4 @@
-UTOLSÓ FRISSÍTÉS: 2027-01-01 01:35 UTC
+UTOLSÓ FRISSÍTÉS: 2027-01-01 06:15 UTC
 FELDOLGOZOTT JÖVŐBELI MÉRKŐZÉSEK SZÁMA: 12 (Összes hátralévő: 12)
 
 ==================================================
@@ -17,8 +17,232 @@ MECCS: [NBA] Washington Wizards vs San Antonio Spurs (UTC: 2027-01-01T22:00Z)
 - [ESPN Injury] San Antonio Spurs: De'Aaron Fox (Out - Hamstring)
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Spurs at Wizards Prediction, Odds & Lineups (Jan. 1, 2027) - OG.com (https://og.com/learn/spurs-at-wizards-prediction-jan-1-2027)
+TARTALOM:
+# San Antonio Spurs at Washington Wizards prediction: Wembanyama faces a frontcourt in transition on Jan. 1, 2027
+## What is the latest team news?
+### What is the latest on the Wizards?
+Porzingis (illness) and Moody (knee surgery recovery) are out, each with an estimated return date of January 15. Kyshawn George (groin) and Will Riley (migraine) are questionable for the Wizards' December 30 game at Toronto.
 
+## What are the projected starting lineups?
+
+### How could the Spurs line up?
+
+Projected starting five:
+- Dylan Harper
+- Stephon Castle
+- Devin Vassell
+- Julian Champagnie
+- Victor Wembanyama [...] 
+This projection follows the group that started at Memphis on December 29 and assumes Wembanyama is available. Tobias Harris, Luke Kornet and Carter Bryant came off the bench there, with Bryant scoring 18 points.
+
+### How could the Wizards line up?
+
+Projected starting five:
+- Trae Young
+- Bilal Coulibaly
+- Kyshawn George
+- AJ Dybantsa
+- Alex Sarr [...] 
+Young, Dybantsa and Sarr started each of Washington's last four games. This projection assumes George returns and Davis has left the roster, while Coulibaly, Riley and Bub Carrington each started at least one of those games.
+
+## What could decide Spurs at Wizards?
+
+### Who controls the glass?
+
+San Antonio averages 12.3 offensive rebounds to Washington's 10.1. Sarr and the new arrivals will need to close that gap.
+----------------------------------------
+FORRÁS: Washington Wizards Injury Report 2026-27: Who Is Out vs Spurs (https://statz.ai/nba/teams/washington-wizards/injuries)
+TARTALOM:
+# Washington Wizards injury report and the Spurs injuries
+SAS Spurs
+
+The Washington Wizards list 5 players on the injury report: Tristan Vukcevic (Out, expected back 5 Jan), Jamir Watkins (Out, expected back 2 Apr), Justin Champagnie (Out, expected back 25 Feb), KyShawn George (Questionable, expected back 30 Dec) and Will Riley (Questionable, expected back 30 Dec). [...] Their next game is against the San Antonio Spurs on Friday 1 January 2027, who list 5 players: Jayden Quaintance (Out, expected back 1 Jan), Keldon Johnson (Out, expected back 1 Jan), De'Aaron Fox (Out, expected back 6 Jan), Maliq Brown (Out) and David Jones (Out). The report was last updated Tuesday 29 December at 7:20 PM ET.
+
+Updated Tue, Dec 29 7:20 PM ET [...] 
+## San Antonio Spurs injury report
+A second-round pick out of Duke in the 2026 NBA Draft, Brown isn't expected to have a big role with the Spurs in 2026-27, and it wouldn't be surprising if he spent most of his rookie year in the G League.
+- David Jones
+G League - Two-Way (2026-12-29, SAS@MEM).
+
+## Expected starting five vs Spurs
+
+Depth chart →
+
+PGYoung34.5 min proj
+
+Trae Young
+
+SGCoulibaly19.1 min proj
+
+Bilal Coulibaly
+
+SFDybantsa34.9 min proj
+
+AJ Dybantsa
+
+PFDavis36.0 min proj
+
+Anthony Davis
+
+CSarr28.7 min proj
+----------------------------------------
+FORRÁS: Spurs vs Wizards Prediction: 56% Model vs Road B2B (Jan 1) (https://saintpicks.com/blog/spurs-vs-wizards-prediction-picks-jan-1-2027)
+TARTALOM:
+# Spurs vs Wizards Prediction: 56% Model vs Road B2B (Jan 1)
+## Injury watch and lineup status
+No January 1 injury report exists yet. On the latest official NBA injury report (Dec. 25, 2:00 PM ET PDF, checked Dec 25, 2:12 PM ET), San Antonio listed De'Aaron Fox (right hamstring strain), Keldon Johnson (right hamstring strain) and Jayden Quaintance (right knee surgery) out for Christmas Day at New York; Washington's December 26 report was not yet submitted.
+
+From the final December 23 report (11:45 PM ET PDF, checked Dec 25, 2:12 PM ET): [...] 
+- San Antonio Spurs: Fox, Keldon Johnson and Quaintance were out; Wembanyama started alongside Vassell, Julian Champagnie, Castle and Harper at Brooklyn.
+- Washington Wizards: Anthony Davis (mid-back soreness), Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair/surgery) were out. Trae Young, AJ Dybantsa, Kyshawn George, Bilal Coulibaly and Alex Sarr started against Cleveland. [...] 
+## FAQ
+### What time is Spurs vs Wizards on January 1?
+Tip-off is Friday, January 1, 2027, at 5:00 PM ET at Capital One Arena in Washington, DC, on NBA TV and regional TV (MNMT/Monumental+ and DAZN-SAS), per the NBA.com game page.
+
+### When will injuries and odds be updated for Spurs vs Wizards?
+
+We will update this same page on the morning of January 1 before tip-off with the official NBA injury report, confirmed starting lineups and live odds.
+----------------------------------------
+FORRÁS: Spurs vs Wizards Preview, Injuries & Stats | Jan 1 (https://statchasers.com/nba/san-antonio-spurs-vs-washington-wizards/2027-01-01)
+TARTALOM:
+2026-27 · Regular Season
+
+San Antonio Spurs29-6 · Away, team hub
+
+Washington Wizards12-21 · Home, team hub
+
+Fri, Jan 1, 2027 · 5:00 PM ET · NBA TV
+
+Capital One Arena, Washington
+
+Net rtg SAS +10.6 · WAS -6.0Compare →
+
+# Spurs vs Wizards Game Preview: January 1, 2027
+
+Team comparison, keys to the game, recent form, injuries, rest and fantasy impact.
+
+## Spurs vs Wizards Game Preview
+
+Fri, Jan 1, 2027
+
+Can the Wizards force mistakes from the careful Spurs? [...] San Antonio holds the advantage in season-long efficiency, but Washington has home-court advantage. De'Aaron Fox is out with a hamstring injury, a significant absence for the Spurs. Kyshawn George is listed as day-to-day with a groin injury, so that availability remains an important storyline. The Wizards will need to pressure the ball without gambling out of position, while the Spurs must protect the ball and get into their half-court sets.
+
+Projected game script
+
+San Antonio controls [...] 
+## Spurs vs Wizards Keys to the Game
+Ranks are among 30 NBA teams; 1st is best. Games before January 1, 2027.
+
+## Spurs vs Wizards Fantasy Basketball Impact
+
+NBA Standard points
+
+Matchup Takeaways
+1.  Kyshawn George DTDInjury Watch
+F · WAS · 33.4 FP/G
+   
+   George is listed as day-to-day. George has averaged 31.1 over the last five games against 33.4 for the season. The Spurs allow 15.5% fewer fantasy points than average to forwards (1st toughest of 30). Check the status before lineups lock.
+2.  Stephon CastleFavorable Matchup
+----------------------------------------
+FORRÁS: Spurs at Wizards, January 1, 2027 · Hoops Menu (https://hoopsmenu.com/games/0022600486)
+TARTALOM:
+# San Antonio SpursSan Antonio Spurs logo23-6atWashington WizardsWashington Wizards logo10-18
+Fri, Jan 1, 5:00 PM ESTDAZN-SAS · MNMT/Monumental+ · NBA TV·Capital One Arena, Washington, DC·DAZN-SAS · MNMT/Monumental+ · NBA TV
+
+Injury report · Anthony Davis · Questionable. De'Aaron Fox · Out. Full report
+
+### Why 70?
+
+What the model saw — 70 [...] 
+## Who's in, who's out
+### SAS
+Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.
+- OutTobias HarrisCalf · targeting Dec 21
+- OutKeldon JohnsonHamstring — Strain · targeting Jan 1
+Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.
+- OutJayden QuaintanceKnee — Surgery · targeting Jan 1 [...] 
+
+### WAS
+3 out
+- OutJustin ChampagnieFoot — Not Specified · targeting Feb 25
+Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.
+- OutJamir WatkinsKnee — Surgery · targeting Apr 2
+- OutTristan VukcevicHip — Pinched Nerve · targeting Dec 26
+- QuestionableAnthony DavisBack · targeting Dec 20
+- QuestionableTre JohnsonKnee — Bruise · targeting Dec 20
+----------------------------------------
+FORRÁS: Spurs vs Wizards Prediction, Picks & Odds (Jan 1) | Wise Guy Team (https://wiseguyteam.com/nba/spurs-vs-wizards-prediction)
+TARTALOM:
+# Injuries: Who Is Out for the Wizards and Spurs?
+Washington lists eight players out: Draymond Green, Kristaps Porzingis, Kyshawn George, Will Riley, Jamir Watkins, Justin Champagnie, Moses Moody and Tristan Vukcevic. Felix Okpara is day-to-day. San Antonio is without De'Aaron Fox, Keldon Johnson and Jayden Quaintance, while Maliq Brown is day-to-day.
+----------------------------------------
+FORRÁS: Preview: Wizards host Spurs on New Year’s Day - Yahoo Sports (https://sports.yahoo.com/nba/articles/preview-wizards-host-spurs-day-231950643.html)
+TARTALOM:
+# Preview: Wizards host Spurs on New Year’s Day
+When: Friday, January 1st at 5:00 p.m. ET
+
+How to watch: Monumental Sports Network, NBATV
+
+Where: Capital One Arena, Washington, D.C.
+
+Wizards: Will Riley – Game Time Decision – (Migrane), Alex Sarr – Game Time Decision (Thumb), Kyshawn George – Groin (Out), Draymond Green – Not Injury Related (out), Kristaps Porzingis – Illness (Out)
+
+Spurs: Jayden Quaintance – Knee (Out), Keldon Johnson – Hamstring (Out), Maliq Brown – Lower Leg (Out), De'Aaron Fox – Hamstring (Out)
+
+New year, new Wizards?
+----------------------------------------
+FORRÁS: Washington Wizards vs. San Antonio Spurs - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/san-antonio-spurs-vs-washington-wizards-2027-1-1-17-00)
+TARTALOM:
+# Washington Wizards vs. San Antonio Spurs - January 01, 2027
+Spurs logo Wizards logo
+
+Capital One Arena
+
+Injuries logoD. Fox-avatar
+
+D. Fox
+
+J. Quaintance-avatar
+
+J. Quaintance
+
+K. Johnson-avatar
+
+K. Johnson
+
+Injuries logoD. Green-avatar
+
+D. Green
+
+J. Champagnie-avatar
+
+J. Champagnie
+
+K. George-avatar
+
+K. George
+
+K. Porziņģis-avatar
+
+K. Porziņģis
+
+M. Moody-avatar
+
+M. Moody
+
+T. Vukcevic-avatar
+
+T. Vukcevic
+
+W. Riley-avatar
+
+W. Riley
+
+J. Watkins-avatar
+
+J. Watkins
+----------------------------------------
 
 
 ==================================================
@@ -37,8 +261,296 @@ MECCS: [NBA] Detroit Pistons vs Orlando Magic (UTC: 2027-01-02T00:30Z)
 - [ESPN Injury] Orlando Magic: Goga Bitadze (Out - Pectoral)
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Magic vs Pistons Prediction: 59% Pistons, Stars Out (Jan 1) (https://saintpicks.com/blog/magic-vs-pistons-prediction-picks-jan-1-2027)
+TARTALOM:
+# Magic vs Pistons Prediction: 59% Pistons, Stars Out (Jan 1)
+## Key matchup factors
+Orlando's size on the glass (Vučević and Carter Jr.) is its path to control, but chasing Detroit's perimeter shooters on the second night of a road back-to-back is a difficult spot for a thin Magic rotation.
 
+## Injury watch and lineup status
+
+No January 1 injury report exists yet. On the latest official NBA injury report (Dec. 25, 2:00 PM ET PDF, checked Dec 25, 2:12 PM ET), neither Orlando nor Detroit had submitted its December 26 report. [...] From the final December 23 report (11:45 PM ET PDF, checked Dec 25, 2:12 PM ET):
+- Orlando Magic: Paolo Banchero (right high ankle sprain), Franz Wagner (left ankle sprain), Goga Bitadze (left ruptured pectoral tendon), Jonathan Isaac (left knee injury management), Noah Penda (right partially torn hamstring), Jase Richardson (concussion) and Izaiyah Nelson (left ankle injury recovery) were out. Suggs, Bane, da Silva, Carter Jr. and Vučević started against Charlotte. [...] 
+- Detroit Pistons: Cade Cunningham (right knee tendinopathy), Jalen Duren (right hamstring injury management) and Taurean Prince (right knee arthroscopy) were out, along with two-way players Isaac Jones and Ugonna Onyenso. Jenkins, Joe, Robinson, Thompson and Collins started at Atlanta.
+----------------------------------------
+FORRÁS: Detroit Pistons vs. Orlando Magic - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/orlando-magic-vs-detroit-pistons-2027-1-1-19-30)
+TARTALOM:
+# Detroit Pistons vs. Orlando Magic - January 01, 2027
+Magic logo Pistons logo
+
+Little Caesars Arena
+
+Injuries logoJ. Richardson-avatar
+
+J. Richardson
+
+F. Wagner-avatar
+
+F. Wagner
+
+I. Nelson-avatar
+
+I. Nelson
+
+J. Isaac-avatar
+
+J. Isaac
+
+N. Penda-avatar
+
+N. Penda
+
+P. Banchero-avatar
+
+P. Banchero
+
+G. Bitadze-avatar
+
+G. Bitadze
+
+Injuries logoJ. Collins-avatar
+
+J. Collins
+
+J. Duren-avatar
+
+J. Duren
+
+C. Cunningham-avatar
+
+C. Cunningham
+
+T. Prince-avatar
+
+T. Prince
+
+T. Smith-avatar
+
+T. Smith
+----------------------------------------
+FORRÁS: Magic at Pistons: Full injury report, streaming, odds for NBA Cup (https://therookiewire.usatoday.com/story/sports/nba/rookie/2025/11/28/magic-pistons-full-injury-report-streaming-odds-nba-cup/87508971007)
+TARTALOM:
+# Magic at Pistons: Full injury report, streaming, odds for NBA Cup
+## Betting Lines
+Point Spread: Pistons -3.5
+
+Money Line: Magic +125, Pistons -155
+
+Over/Under: 231.5
+
+NBA Odds via BetMGM
+
+## Jerseys
+
+Orlando: Association Edition (white)
+
+Detroit: City Edition (black)
+
+Source: LockerVision
+
+## Magic at Pistons Injury Report
+
+Orlando: Paolo Banchero (groin), Jamal Cain (two-way contract), Colin Castleton (two-way contract), Orlando Robinson (two-way contract) and Moe Wagner (knee) are out. [...] Detroit: Jaden Ivey (return to competition reconditioning) is questionable. Isaac Jones (G League assignment), Bobi Klintman (ankle), Wendell Moore Jr. (two-way contract), Marcus Sasser (hip) and Tolu Smith (two-way contract) are out.
+
+## Projected Starting Lineups
+
+Orlando Magic:
+* Franz Wagner
+* Tristan da Silva
+* Wendell Carter Jr.
+* Desmond Bane
+* Jalen Suggs
+Detroit Pistons:
+* Ausar Thompson
+* Tobias Harris
+* Jalen Duren
+* Duncan Robinson
+* Cade Cunningham
+----------------------------------------
+FORRÁS: Detroit Pistons Injury Report Today: Who Is Out vs Magic (https://statz.ai/nba/teams/detroit-pistons/injuries)
+TARTALOM:
+# Detroit Pistons injury report and the Magic injuries
+## Detroit Pistons injury report
+Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks. Cunningham hasn't played since Nov. 22 due to right knee tendinopathy. He'll miss at least the next couple of weeks while he continues the recovery process, and Detroit will provide another update in two weeks. Daniss Jenkins and Ausar Thompson will keep operating as the primary playmakers until Cunningham returns to game action.
+  
+  Expected back 10 Jan
+- John Collins [...] 
+## Orlando Magic injury report
+Expected back 3 Jan
+- Goga Bitadze
+Injury/Illness - Left ruptured pectoral tendon (2026-12-31, ORL@IND). Prior reporting (2026-12-20): Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports. Bitadze exited Saturday's 99-91 loss to the Hawks. He underwent an MRI on Sunday, revealing a ruptured left pectoral tendon. [...] With Franz Wagner (ankle) and Paolo Banchero (ankle) both sidelined, Bitadze had started Orlando's previous 10 games. However, now that he is done for the remainder of the season, Nikola Vucevic and Tristan da Silva should be more involved, at least until Wagner and Banchero are cleared to get back on the floor. The Magic will presumably provide an update on Bitadze's condition at some point, though it's unclear if he will be ready to play come the start of the 2027-28 campaign.
+----------------------------------------
+FORRÁS: How To Watch Orlando Magic-Detroit Pistons Lineups, Injury Report, Betting Lines & More (https://www.si.com/nba/magic/onsi/news/how-to-watch-orlando-magic-detroit-pistons-lineups-injury-report-betting-lines-more-01kjnry26h28)
+TARTALOM:
+# How To Watch Orlando Magic-Detroit Pistons Lineups, Injury Report, Betting Lines & More
+## Magic look to snap home skid and Pistons’ five-game road win streak
+Game odds refresh periodically and are subject to change. If you or someone you know has a gambling problem and wants help, call 1-800-GAMBLER.
+
+PROJECTED STARTERS
+
+PISTONS
+
+F Duncan Robinson
+
+F Tobias Harris
+
+C Jalen Duren
+
+G Cade Cunningham
+
+G Ausar Thompson
+
+MAGIC
+
+F Tristan da Silva
+
+F Paolo Banchero
+
+C Wendell Carter Jr.
+
+G Jalen Suggs
+
+G Desmond Bane
+
+INJURY REPORT
+
+PISTONS
+
+Isaiah Stewart: Out - League Suspension
+
+Bobi Klintman: Out - G League (On Assignment) [...] Chaz Lanier: Out - G League (On Assignment)
+
+Isaac Jones.: Out - G League (Two-way)
+
+Wendell Moore Jr.: Out - G League (Two-way)
+
+MAGIC
+
+Anthony Black: Out - RIght Calf Contusion
+
+Franz Wagner: Out - Left High Ankle Sprain Injury Management
+
+Alex Morales: Out - G League (Two-way)
+
+Colin Castleton: Out - G League (Two-way)
+
+Add to favorites
+
+Tony Mejia
+
+TONY MEJIA
+----------------------------------------
+FORRÁS: Orlando Magic-Detroit Pistons Injury Report: Pistons Could Be Without Key Reserve (https://roundtable.io/sports/nba/magic/news/orlando-magic-detroit-pistons-injury-report-pistons-could-be-without-key-reserve)
+TARTALOM:
+# Orlando Magic-Detroit Pistons Injury Report: Pistons Could Be Without Key Reserve
+## The latest injury updates for tonight's game between the Detroit Pistons and Orlando Magic
+The Detroit Pistons are facing the possibility of being without guard Kevin Huerter for tonight's game against the Orlando Magic in the Eastern Conference playoffs.
+
+Huerter is listed as questionable because of a hip injury. He only played 15 minutes in Game 3 before leaving with the injury.
+
+The Magic lead 2-1 in the best-of-seven series.
+
+Here's the full injury report:
+
+## Related stories
+
+MAGIC [...] Jonathan Isaac: Doubtful (Knee)
+
+PISTONS
+
+Kevin Huerter: Questionable (Hip)
+
+Here's the game preview:
+
+Game time: 8 p.m., Kia Center, Orlando
+
+TV: Peacock
+
+Betting line: Magic +2.5
+
+VITALS:
+
+Orlando is 61-73 all-time vs. Detroit (42-26 at home, 19-47 on the road) during regular season action, including 2-2 this season. The Magic went 2-1 last season against the Pistons. Orlando is 7-12 vs. [...] The Magic would respond by closing the game with a 9-0 spurt, keyed by a jumper by Wagner, a three-pointer by Wagner and another three-pointer by Banchero.
+
+PROJECTED STARTERS
+
+MAGIC
+
+F Franz Wagner
+
+F Paolo Banchero
+
+C Wendell Carter Jr.
+
+G Desmond Bane
+
+G Jalen Suggs
+
+PISTONS
+
+F Ausar Thompson
+
+F Tobias Harris
+
+C Jalen Duren
+
+G Cade Cunningham
+
+G Duncan Robinson
+
+QUOTABLE
+----------------------------------------
+FORRÁS: Orlando Magic vs. Detroit Pistons (Jan. 25, 2025): 3 Things to Watch, Odds, and Prediction (https://orlandomagicdaily.com/orlando-magic-detroit-pistons-jan-25-2025-3-things-watch-odds-and-prediction)
+TARTALOM:
+# Detroit Pistons vs. Orlando Magic: Injury Report & Projected Lineups
+## Detroit Pistons Injury Report
+- Jaden Ivey - OUT (Left Fibula Fracture)
+- Bobi Klintmann - OUT (G-League On Assignment)
+- Ron Harper Jr. - OUT (G-League Two-Way)
+- Tolu Smith - OUT (G-League Two-Way)
+- Daniss Jenkins - OUT (G-League Two-Way) [...] 
+
+## Orlando Magic Injury Report
+- Jalen Suggs - QUESTIONABLE (Low Back Strain)
+- Goga Bitadze - QUESTIONABLE (Concussion Protocol)
+- Moe Wagner - OUT (Torn Left ACL)
+- Cole Anthony - QUESTIONABLE (Illness)
+- Gary Harris - OUT (Left Hamstring Strain)
+- Mac McClung - OUT (G-League Two-Way) [...] 
+
+## Projected Lineups
+| Detroit |  | Orlando |
+|---|---|---|
+| Cade Cunningham | PG | Anthony Black |
+| Tim Hardaway Jr. | SG | Kentavious Caldwell-Pope |
+| Ausar Thompson | SF | Franz Wagner |
+| Tobias Harris | PF | Paolo Banchero |
+| Jalen Duren | C | Wendell Carter |
+----------------------------------------
+FORRÁS: Detroit Pistons vs Orlando Magic Predictions: Injury Report, TV Channel, Where and How to Watch Today - Bangla news (https://inews.zoombangla.com/detroit-pistons-vs-orlando-magic-predictions-injury-report-tv-channel-where-and-how-to-watch-today)
+TARTALOM:
+# Detroit Pistons vs Orlando Magic Predictions: Injury Report, TV Channel, Where and How to Watch Today
+## Injury Report for Pistons and Magic
+Orlando will be without Paolo Banchero, who remains out with a groin strain. This will mark his eighth straight missed game. The Magic are also without Moritz Wagner, and Collin Castleton remains day-to-day. Orlando will rely on Wagner, Desmond Bane, and Black to carry scoring and playmaking duties. [...] Detroit lists Jaden Ivey as questionable as he continues conditioning work after returning from knee recovery. Marcus Sasser and Bobi Klintman remain out. If Ivey does not play, Daniss Jenkins may see more minutes in the backcourt.
+
+Despite the injuries, Detroit retains strong depth with Cunningham, Jalen Duren, Ausar Thompson, and Simone Fontecchio contributing at high levels. Orlando’s depth will be tested again, especially in the frontcourt. [...] 
+## How to Watch Pistons vs Magic
+#### FYI (keeping you in the loop)-
+
+ Q1: What time does the Pistons vs Magic game start?
+
+The game begins at 7:30 p.m. EST at Little Caesars Arena in Detroit.
+
+  Q2: Is Paolo Banchero playing tonight?
+
+No. Paolo Banchero remains out with a groin injury and will miss his eighth straight game.
+
+  Q3: Is Jaden Ivey available for Detroit?
+
+Jaden Ivey is listed as questionable due to conditioning. His final status will be determined closer to tipoff.
+
+  Q4: How can fans watch the game?
+----------------------------------------
 
 
 ==================================================
@@ -56,8 +568,205 @@ MECCS: [NBA] Toronto Raptors vs LA Clippers (UTC: 2027-01-02T00:30Z)
 - [ESPN Injury] LA Clippers: Jordan Miller (Out - Shoulder)
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Clippers vs Raptors Preview, Injuries & Stats | Jan 1 (https://statchasers.com/nba/la-clippers-vs-toronto-raptors/2027-01-01)
+TARTALOM:
+# Clippers vs Raptors Game Preview: January 1, 2027
+## Clippers vs Raptors Game Preview
+Toronto holds the advantage in season-long efficiency and leads the season series 1-0, and has home-court advantage. Darius Garland is listed as day-to-day with an ankle injury, so that availability remains an important storyline. Scottie Barnes is out with a knee injury, a significant absence for the Raptors. The Clippers will need to get back and force half-court possessions, while the Raptors must secure the defensive rebound before looking to run.
 
+Projected game script
+
+Toronto controls [...] 
+## Clippers vs Raptors Fantasy Basketball Impact
+G · TOR · 34.4 FP/G
+   
+   Quickley is listed as day-to-day. Quickley has averaged 39.4 over the last five games against 34.4 for the season. The Clippers allow 5.2% more fantasy points than average to guards (25th toughest of 30). Check the status before lineups lock.
+2.  Darius Garland DTDInjury Watch [...] 
+G · LAC · 30.6 FP/G
+   
+   Garland is listed as day-to-day. Garland has averaged 28.7 over the last five games against 30.6 for the season. The Raptors allow 0.2% more fantasy points than average to guards (16th toughest of 30). Check the status before lineups lock. The Clippers are also on the second night of a back-to-back.
+3.  RJ BarrettFavorable Matchup
+----------------------------------------
+FORRÁS: LA Clippers Injury Report Today: Who Is Out vs Raptors (https://statz.ai/nba/teams/la-clippers/injuries)
+TARTALOM:
+# LA Clippers injury report and the Raptors injuries
+## Toronto Raptors injury report
+Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports. Quickley went through an individual workout Thursday but is in danger of missing a second consecutive contest due to a sprained finger. Jamal Shead and Ja'Kobe Walter would be candidates for increased minutes if Quickley remains sidelined.
+  
+  Expected back 1 Jan
+
+## Expected starting five vs Raptors
+
+Depth chart →
+
+PGWagler23.6 min proj
+
+Keaton Wagler
+
+SGSanders23.4 min proj [...] Read the analysis:Beal, Ingram and Niederhauser All Share an 8 November Return Date. Here's Why That Isn't a Promise
+
+### Quick answers3 questions
+
+## Who is injured for the LA Clippers?
+
+The LA Clippers list 4 players on the injury report: Bradley Beal (Out, expected back 5 Jan), Jordan Miller (Out, expected back 2 Mar), Nick Martinelli (Out) and Baba Miller (Out, expected back 1 Jan). [...] 
+
+## Who is injured for the Toronto Raptors?
+The Toronto Raptors list 4 players: Trayce Jackson-Davis (Out, expected back 5 Jan), Kawhi Leonard (Out, expected back 26 Feb), Scottie Barnes (Out, expected back 5 Jan) and Immanuel Quickley (Day-to-Day, expected back 1 Jan).
+
+## Is Baba Miller playing tomorrow?
+
+Baba Miller is listed as Out for the LA Clippers, so he is not expected to play tomorrow. Inj
+----------------------------------------
+FORRÁS: Toronto Raptors vs. LA Clippers - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/los-angeles-clippers-vs-toronto-raptors-2027-1-1-19-30)
+TARTALOM:
+# Toronto Raptors vs. LA Clippers - January 01, 2027
+Clippers logo Raptors logo
+
+Scotiabank Arena
+
+Injuries logoD. Garland-avatar
+
+D. Garland
+
+B. Beal-avatar
+
+B. Beal
+
+J. Miller-avatar
+
+J. Miller
+
+Injuries logoI. Quickley-avatar
+
+I. Quickley
+
+K. Leonard-avatar
+
+K. Leonard
+
+S. Barnes-avatar
+
+S. Barnes
+
+T. Jackson-Davis-avatar
+
+T. Jackson-Davis
+
+Team Comparison LAC logo TOR logo
+
+LAC logo
+
+LAC
+
+TOR
+
+TOR logo
+
+League Rankings
+
+LAC logo
+
+TOR TOR logo
+
+TOR logo
+----------------------------------------
+FORRÁS: LA Clippers vs Toronto Raptors Injury Report: Is Kawhi Leonard Playing? (https://roundtable.io/sports/nba/clippers/news/la-clippers-vs-toronto-raptors-injury-report-is-kawhi-leonard-playing)
+TARTALOM:
+# LA Clippers vs Toronto Raptors Injury Report: Is Kawhi Leonard Playing?
+## Is Kawhi Leonard Playing?
+Until that review happens, Toronto has no set return date for him, and there is no reason for the Raptors to rush him back on a back-to-back.
+
+The Raptors host the Clippers on Jan. 1, so Monday's game is the one scheduled chance for fans in Los Angeles to see Leonard face his old team.
+
+## Clippers Injury Report
+
+The Clippers' list was long on Sunday, but guard Darius Garland will play on Monday after being noticeably banged up over the last few games.
+----------------------------------------
+FORRÁS: LA Clippers vs Toronto Raptors Injury Report: Is Kawhi Leonard Playing? - Yahoo Sports (https://sports.yahoo.com/articles/la-clippers-vs-toronto-raptors-203051795.html)
+TARTALOM:
+# LA Clippers vs Toronto Raptors Injury Report: Is Kawhi Leonard Playing?
+Leonard has played just two games this season and has now missed four straight.
+
+NBA.com reported that he was dealing with swelling in his left knee and that tests showed no acute injury, while Chris Haynes reported that he could miss around three to four weeks.
+
+After practice last Thursday, Raptors coach Darko Rajakovic said the team would review Leonard's progress in seven days, according to Eurohoops. [...] "At this point, we don't have an exact date, we don't have an exact timeline," Rajakovic said.
+
+Until that review happens, Toronto has no set return date for him, and there is no reason for the Raptors to rush him back on a back-to-back.
+
+The Raptors host the Clippers on Jan. 1, so Monday's game is the one scheduled chance for fans in Los Angeles to see Leonard face his old team. [...] The Clippers' list was long on Sunday, but guard Darius Garland will play on Monday after being noticeably banged up over the last few games.
+
+Guard Bradley Beal was out with right knee injury management, Ingram was out after right heel surgery, guard Max Strus was out with a right plantar fascia tear, center Yanic Konan Niederhauser was out after right Lisfranc surgery, and guard Jordan Miller was out after left rotator cuff surgery.
+----------------------------------------
+FORRÁS: Raptors vs. Clippers Prediction: Preview, Injury Report, Advantages, X-Factors - Fadeaway World (https://fadeawayworld.net/nba/la-clippers/raptors-vs-clippers-prediction-preview-injury-report-advantages-x-factors)
+TARTALOM:
+# Raptors vs. Clippers Prediction: Preview, Injury Report, Advantages, X-Factors
+For the Clippers, Kawhi Leonard is at 28.2 points per game, and James Harden is at 25.6 points per game. For the Raptors, Brandon Ingram is at 21.9 points per game, and Scottie Barnes is at 19.4 points per game.
+
+## Injury Report
+
+## Raptors
+
+RJ Barrett: Out (left ankle sprain)
+
+Jakob Poeltl: Out (lower back strain)
+
+Ja’Kobe Walter: Out (right hip pointer)
+
+Jamison Battle: Doubtful (left ankle sprain)
+
+Immanuel Quickley: Questionable (back spasms)
+
+Garrett Temple: Questionable (back spasms) [...] Sandro Mamukelashvili: Questionable (illness)
+
+## Clippers
+
+Bradley Beal: Out (left hip fracture)
+
+Bogdan Bogdanovic: Out (left hamstring, injury management)
+
+Derrick Jones Jr.: Out (right knee sprain)
+
+Chris Paul: Out (not with team)
+
+John Collins: Questionable (right groin soreness)
+
+Kawhi Leonard: Questionable (right ankle sprain)
+
+Ivica Zubac: Questionable (left ankle sprain)
+----------------------------------------
+FORRÁS: Clippers at Raptors: Full injury report, streaming, odds for Jan. 16 (https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/01/16/clippers-raptors-full-injury-report-streaming-odds-jan-16/88215399007)
+TARTALOM:
+# Clippers at Raptors: Full injury report, streaming, odds for Jan. 16
+## Clippers at Raptors Injury Report
+Los Angeles: John Collins (groin), Kawhi Leonard (ankle) and Ivica Zubac (ankle) are questionable. Bradley Beal (hip), Bogdan Bogdanović (hamstring), Derrick Jones Jr. (knee) and Chris Paul (not with team) are out.
+
+Toronto: Immanuel Quickley (back) and Garrett Temple (back) are questionable. RJ Barrett (ankle), Jamison Battle (ankle), Chucky Hepburn (two-way contract), Jakob Poeltl (back) and Ja'Kobe Walter (hip) are out. [...] 
+
+## Projected Starting Lineups
+LA Clippers:
+* Kawhi Leonard
+* Kobe Sanders
+* Brook Lopez
+* Kris Dunn
+* James Harden
+Toronto Raptors:
+* Brandon Ingram
+* Scottie Barnes
+* Collin Murray-Boyles
+* Immanuel Quickley
+* Jamal Shead
+----------------------------------------
+FORRÁS: Thursday's Projected NBA Starting Lineups & Injury News | The Action Network (https://www.actionnetwork.com/nba/projected-nba-starting-lineups-injury-news-thursday-january-30)
+TARTALOM:
+# Injury News
+- LA Clippers: Patrick Beverley (groin) and Paul George (hamstring) are probable.
+- Philadelphia 76ers: Mike Scott (knee) and Al Horford (knee) are questionable.
+- Sacramento Kings: Marvin Bagley (foot) is out.
+- Toronto Raptors: Rondae Hollis-Jefferson (ankle) remains out. Pat McCaw (nose) is questionable. OG Anunoby (shoulder) is not on the injury report.
+- Utah Jazz: Nothing new.
+- Washington Wizards: Jordan McRae (ankle) is out.
+----------------------------------------
 
 
 ==================================================
@@ -74,8 +783,377 @@ MECCS: [NBA] Milwaukee Bucks vs Philadelphia 76ers (UTC: 2027-01-02T01:00Z)
 - [ESPN Injury] Philadelphia 76ers: Ariel Hukporti (Out - Achilles)
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: 76ers vs Bucks Prediction: 57% Model for 5-27 Bucks (Jan 1) (https://saintpicks.com/blog/76ers-vs-bucks-prediction-picks-jan-1-2027)
+TARTALOM:
+# 76ers vs Bucks Prediction: 57% Model for 5-27 Bucks (Jan 1)
+## Key matchup factors
+With Joel Embiid sidelined by a left ankle sprain and bone bruise, Philadelphia's offense depends on Tyrese Maxey (22.0 points over his last five), LeBron James (18.0 points, 6.5 assists across four of the last five; listed probable for Christmas Day) and Jaylen Brown (17.0 points across three games; 20 against Houston), per official NBA.com box scores (checked Dec 25, 2:12 PM ET). Without Embiid's interior presence, Philadelphia's rebounding cratered to 37.8 per game over the last five. [...] 
+## Injury watch and lineup status
+No January 1 injury report exists yet. On the latest official NBA injury report (Dec. 25, 2:00 PM ET PDF, checked Dec 25, 2:12 PM ET), Philadelphia listed Joel Embiid (left ankle sprain/bone bruise) and Ariel Hukporti (right Achilles tendon rupture/tear) out for Christmas Day at the Lakers, while LeBron James (low back/sciatica management) and Adem Bona (right hamstring tightness/soreness) were probable. Milwaukee does not play until December 27. [...] 
+- Philadelphia 76ers: Embiid, Hukporti and LeBron James were out; Maxey, VJ Edgecombe, Jaylen Brown, Dean Wade and Adem Bona started against Houston.
+- Milwaukee Bucks: Tyler Herro (lumbar spine spasm), Jaime Jaquez Jr. (left ankle synovitis), Myles Turner (right MCL sprain), Caris LeVert (left patellar tendinopathy) and Nate Ament (lumbar spine spasm) were out. Rollins, Burries, Kuzma, Pete Nance and Ware started against Minnesota.
+----------------------------------------
+FORRÁS: 76ers vs Bucks win probability and player projections, January 1 | Huddlefield (https://huddlefield.com/live/nba/76ers-bucks-401910238)
+TARTALOM:
+# Philadelphia 76ersatMilwaukee Bucks
+PHI
 
+MILFri, Jan 1, 8:00 PM ET
+
+Philadelphia
+
+21-1176ers
+
+Milwaukee
+
+5-28Bucks
+
+Fri, Jan 1, 8:00 PM ETFiserv Forum, Milwaukee · PHI leads series 2-0
+
+## Player tracker
+
+Player prices aren’t up yet. They usually arrive the day before.
+## Injury report
+
+###  76ers
+- LeBron James FDay-To-Day, back
+- Ariel Hukporti COut, achilles
+###  Bucks
+- Ousmane Dieng FDay-To-Day, finger
+- Kyle Kuzma FOut, abdomen
+- Jaime Jaquez Jr. FOut, ankle
+- Myles Turner COut, knee [...] 
+Win chancesand projectionscome from prediction market prices and refresh every few seconds. They can run behind the broadcast.
+----------------------------------------
+FORRÁS: Milwaukee Bucks Injury Report Today: Who Is Out vs 76ers (https://statz.ai/nba/teams/milwaukee-bucks/injuries)
+TARTALOM:
+# Milwaukee Bucks injury report and the 76ers injuries
+## Philadelphia 76ers injury report
+James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports. The future Hall of Famer is getting Wednesday night off for the second leg of this back-to-back set. Tyrese Maxey and Jaylen Brown should do the heavy lifting offensively for the 76ers, while Dean Wade and Kentavious Caldwell-Pope are candidates for added run.
+  
+  Expected back 1 Jan
+- VJ Edgecombe [...] 
+Philadelphia plays in Milwaukee on Friday, so the Sixers will have some form of an update Thursday at the earliest.
+  
+  Expected back 1 Jan
+
+## Expected starting five vs 76ers
+
+Depth chart →
+
+PGHerro32.7 min proj
+
+Tyler Herro
+
+SGBurries30.7 min proj
+
+Brayden Burries
+
+SFGreen19.6 min proj
+
+A.J. Green
+
+PFNance19.0 min proj
+
+Pete Nance
+
+CWare31.2 min proj [...] 
+## Who is injured for the Philadelphia 76ers?
+The Philadelphia 76ers list 4 players: Ariel Hukporti (Out, expected back 1 Oct), Joel Embiid (Day-to-Day, expected back 1 Jan), LeBron James (Day-to-Day, expected back 1 Jan) and VJ Edgecombe (Day-to-Day, expected back 1 Jan).
+----------------------------------------
+FORRÁS: Milwaukee Bucks vs. Philadelphia 76ers - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/philadelphia-76ers-vs-milwaukee-bucks-2027-1-1-19-00)
+TARTALOM:
+# Milwaukee Bucks vs. Philadelphia 76ers - January 01, 2027
+Jan 2 @ 03:00amon WCGV
+
+Bucks logo  
+\
+MIL
+
+Preview
+
+Standings
+
+Fiserv ForumMilwaukee, WI
+
+Injuries logo
+
+Injuries
+
+D. Wade-avatar
+
+D. WadePF
+
+Hamstring
+
+DTD
+
+J. Brown-avatar
+
+J. BrownSF
+
+Hamstring
+
+DTD
+
+A. Hukporti-avatar
+
+A. HukportiC
+
+Achilles
+
+OFS
+
+Injuries logo
+
+Injuries
+
+M. Turner-avatar
+
+M. TurnerC
+
+Knee
+
+OUT
+
+Team Comparison
+
+PHI logo
+
+PHI
+
+MIL
+
+MIL logo
+
+18-6
+
+SEASON RECORD
+
+5-19
+
+13-10
+
+RECORD vs. SPREAD
+
+11-12
+
+2-0
+
+HEAD-TO-HEAD
+
+0-2
+
+8-3 (A)
+
+HOME/AWAY
+
+4-9 (H)
+
+L1
+
+TEAM STREAK
+
+L1 [...] 
+
+7-3
+
+LAST 10
+
+4-6
+
+League Rankings
+
+PHI logo
+
+PHI
+
+MIL
+
+MIL logo
+
+14th(112.9)
+
+PPG
+
+23rd(110.2)
+
+12th(1.6)
+
+PT DIFF
+
+29th(-9.5)
+
+16th(26.4)
+
+APG
+
+21st(25.6)
+
+14th(8.1)
+
+SPG
+
+30th(6.9)
+
+21st(4.5)
+
+BPG
+
+17th(4.8)
+
+22nd(42.3)
+
+RPG
+
+6th(45.7)
+
+Season Leaders
+
+PHI logo
+
+PHI
+
+MIL
+
+MIL logo
+
+avatar
+
+T. Maxey24.7 PPG
+
+POINTS
+
+avatar
+
+T. Herro21.8 PPG
+
+avatar
+
+J. Embiid9.1 RPG
+
+REBOUNDS
+
+avatar
+
+K. Ware7.5 RPG
+
+avatar
+
+T. Maxey5.7 APG
+
+ASSISTS
+
+avatar
+
+T. Herro4.6 APG
+
+avatar [...] 
+
+V. Edgecombe1.6 SPG
+
+STEALS
+
+avatar
+
+R. Rollins1.1 SPG
+
+avatar
+
+J. Embiid1.1 BPG
+
+BLOCKS
+
+avatar
+
+M. Turner2.3 BPG
+
+Bleacher Report
+
+About
+
+Advertise
+
+Contact Us
+
+Get Help
+
+Careers
+
+Sitemap
+
+Community Guidelines
+
+Privacy
+
+Cookie Preferences
+
+Terms Of Use
+
+B/R Sports on HBO Max
+
+B/R Writers
+
+Latest Articles
+
+RSS
+
+FanDuel Sportsbook
+
+Copyright © 2026Bleacher Report, Inc. A Warner Bros. Discovery Company. All Rights Reserved.
+----------------------------------------
+FORRÁS: Preview: Milwaukee Bucks vs. Philadelphia 76ers: Player props, injury report and prediction | NBA - Sports Mole (https://www.sportsmole.co.uk/basketball/philadelphia-76ers/preview/milwaukee-bucks-vs-philadelphia-76ers-player-props-injury-report-and-prediction--nba_609484.html)
+TARTALOM:
+# Milwaukee Bucks vs. Philadelphia 76ers team news and rotations
+Philadelphia are without Brown, who is out with a left hamstring strain and is due to be re-evaluated over the weekend, while Maxey (right foot) and Dean Wade (left hamstring) are both day-to-day after missing the Orlando game. [...] Adem Bona and Dominick Barlow are out with back problems and Ariel Hukporti is out for the season with a ruptured Achilles, but Embiid and James are not on the injury list despite foot and sciatica management earlier this season, and the 76ers have still won four in a row while coping with those absences, which suggests the rotation can absorb more. [...] Herro, Kuzma, Turner, Jaquez and Brayden Burries are the projected Milwaukee starters, and Philadelphia are expected to use Maxey, VJ Edgecombe, James, Embiid and Wade if those two are fit. The Bucks also have only one day of rest after hosting Portland on Thursday following a trip to Miami on Wednesday, while the 76ers have had two days off, as the NBA schedule shows.
+----------------------------------------
+FORRÁS: Bucks vs. 76ers Preview, Start Time, TV Schedule & Injury Report | Brew Hoop (https://www.brewhoop.com/bucks-game-previews/81768/milwaukee-vs-philadelphia-76ers-game-preview-discussion-start-time-tv-schedule-injury-report)
+TARTALOM:
+# Milwaukee Bucks vs. Philadelphia 76ers Preview & Game Thread: Slay the dragon?
+## Injury Report
+Bucks:
+- Ousmane Dieng: Out (finger)
+- Bogljub Markovic: Out (G League assignment)
+76ers:
+- Dominick Barlow: Probable (back)
+- Tyrese Maxey: Questionable (foot)
+- Jaylen Brown: Out (hamstring)
+- Adem Bona: Out (back)
+- Ariel Hukporti: Out (Achilles)
+- Dean Wade: Out (hamstring) [...] 
+## Projected Starters
+|  |  |  |
+|---|---|---|
+| Bucks | Position | 76ers |
+| Brayden Burries | PG | Tyrese Maxey |
+| Tyler Herro | SG | VJ Edgecombe |
+| Nate Ament | SF | Kentavious Caldwell-Pope |
+| Kyle Kuzma | PF | LeBron James |
+| Myles Turner | C | Joel Embiid |
+----------------------------------------
+FORRÁS: Bucks vs 76ers Injury Report: Jaylen Brown, Tyrese Maxey Statuses Revealed - Yahoo Sports (https://sports.yahoo.com/articles/bucks-vs-76ers-injury-report-155845075.html)
+TARTALOM:
+# Bucks vs 76ers Injury Report: Jaylen Brown, Tyrese Maxey Statuses Revealed
+Nance and Ware should continue to get minutes in a reserve role. Jaime Jaquez Jr., Kasparas Jakucionis, and Ryan Rollins also see strong minutes coming off the bench.
+
+Tyrese Maxey is QUESTIONABLE with a right foot sprain. Maxey missed the last game against the Magic. He is averaging 26.5 points, 3.3 rebounds, and 5.8 assists in 15 games this season. [...] Jaylen Brown is OUT with a left hamstring strain. He also missed the last game against Orlando. In his first season with the 76ers, he's averaging 22.6 points, 6.6 rebounds, and 3.6 assists.
+
+Dominick Barlow is PROBABLE with a low back stress reaction. He has yet to play this season.
+
+Dean Wade is OUT with left hamstring tightness and soreness. He was out against the Magic. [...] Ariel Hukporti is OUT with a right Achilles tendon rupture. He suffered the injury in preseason and will be out for the year.
+
+Philadelphia started VJ Edgecombe, Anfernee Simons, Joel Embiid, Kentavious Caldwell-Pope, and LeBron James against the Magic. If Maxey is in the lineup, he will start in place of Simons.
+
+Simons will be the top option off the bench. Labaron Philon Jr., Justin Edwards, Jabari Walker, and Tacko Fall all played more than ten minutes against the Magic.
+----------------------------------------
+FORRÁS: Milwaukee Bucks vs. Philadelphia 76ers Preview & Game Thread: End of suffering and an era? - Yahoo Sports (https://sports.yahoo.com/articles/milwaukee-bucks-vs-philadelphia-76ers-140950188.html)
+TARTALOM:
+# Milwaukee Bucks vs. Philadelphia 76ers Preview & Game Thread: End of suffering and an era?
+## Injury Report
+The Bucks will not have Giannis Antetokounpo (knee), Kevin Porter Jr. (knee), Bobby Portis (wrist), Kyle Kuzma (achilles), Myles Turner (ankle), Gary Trent Jr. (oblique), and Ryan Rollins (thumb). Gary Harris (groin) and Pete Nance (knee) are listed as questionable.
+
+The Sixers will not have Joel Embiid (appendicitis) and Johni Broome (knee), but will have Tyrese Maxey (finger) available.
+----------------------------------------
 
 
 ==================================================
@@ -128,8 +1206,254 @@ MECCS: [NBA] Houston Rockets vs Dallas Mavericks (UTC: 2027-01-02T01:30Z)
               INJURIES: Rockets: <a href="http://www.espn.com/nba/player/_/id/4433192/tari-eason">Tari Eason</a>: day to day (thigh), <a href="http://www
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Houston Rockets Injury Report Today: Who Is Out vs Mavericks (https://statz.ai/nba/teams/houston-rockets/injuries)
+TARTALOM:
+Houston Rockets
 
+# Houston Rockets injury report and the Mavericks injuries
+
+Updated Dec 31 at 1:40 AM ET.
+
+Houston Rockets logo Southwest · 2nd
+
++7.3Net pts
+
+1stOffense
+
+9thDefense
+
+10.00xTitle odds
+
+NextHFri 8:30 PM ET
+
+DAL Mavericks
+
+The Houston Rockets list 4 players on the injury report: Tari Eason (Day-to-Day, expected back 1 Jan), Julian Phillips (Day-to-Day, expected back 2 Jan), Kevin Durant (Day-to-Day, expected back 1 Jan) and Fred VanVleet (Day-to-Day, expected back 1 Jan). [...] 
+## Dallas Mavericks injury report
+Lawal (ankle) has been ruled out for Tuesday's game against the Heat. Lawal will miss his third consecutive contest due to a right ankle impingement, and his next chance to suit up will arrive Jan. 1 against the Rockets. His absence won't have an impact on the Mavericks' rotation.
+  
+  Expected back 1 Jan
+- Cooper Flagg [...] 
+During that same span, Flagg is averaging 35.8 points, 8.8 rebounds, 11.3 assists, 1.7 steals, 1.8 blocks and 2.2 threes in 37.5 minutes per game.
+  
+  Expected back 1 Jan
+
+## Expected starting five vs Mavericks
+
+Depth chart →
+
+PGVanVleet26.3 min proj
+
+Fred VanVleet
+
+SGThompson30.4 min proj
+
+Amen Thompson
+
+SFDurant30.1 min proj
+
+Kevin Durant
+
+PFJr.30.6 min proj
+
+Jabari Smith Jr.
+
+CSengun34.6 min proj
+----------------------------------------
+FORRÁS: Houston Rockets vs. Dallas Mavericks - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/dallas-mavericks-vs-houston-rockets-2027-1-1-19-30)
+TARTALOM:
+# Houston Rockets vs. Dallas Mavericks - January 01, 2027
+Mavericks logo Rockets logo
+
+Toyota Center
+
+Injuries logoC. Flagg-avatar
+
+C. Flagg
+
+J. Howard-avatar
+
+J. Howard
+
+K. Irving-avatar
+
+K. Irving
+
+T. Lawal-avatar
+
+T. Lawal
+
+D. Lively-avatar
+
+D. Lively
+
+P. Washington-avatar
+
+P. Washington
+
+Injuries logoA. Şengün-avatar
+
+A. Şengün
+
+T. Eason-avatar
+
+T. Eason
+
+F. VanVleet-avatar
+
+F. VanVleet
+
+K. Durant-avatar
+
+K. Durant
+
+Team Comparison DAL logo HOU logo
+
+DAL logo
+
+DAL
+
+HOU
+
+HOU logo [...] 
+
+League Rankings
+
+DAL logo
+
+HOU HOU logo
+
+HOU logo
+
+Season Leaders DAL logoDAL avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
+
+DAL logo
+
+HOU HOU logo
+
+HOU logoavataravataravataravataravataravataravataravataravataravatar
+----------------------------------------
+FORRÁS: Rockets vs. Mavericks Injury Report and Predicted Starting Lineup: Latest Update on Anthony Davis, Dereck Lively II, Jabari Smith Jr. - The Playoffs (https://theplayoffs.news/en/rockets-vs-mavericks-injury-report-and-predicted-starting-lineup-latest-update-on-anthony-davis-dereck-lively-ii-jabari-smith-jr)
+TARTALOM:
+Dante Exum is sidelined by a knee issue and will not play Monday against the Rockets. His earliest return is projected for November 5.
+
+Anthony Davis is out with a calf injury and has been ruled out of contest against the Rockets. His earliest return is projected for November 5.
+
+Kyrie Irving is recovering from knee surgery and will not play. His earliest return is projected for January 1.
+
+Houston Rockets
+
+Dallas Mavericks
+----------------------------------------
+FORRÁS: Preview: Dallas Mavericks vs. Houston Rockets: Player props, injury report and prediction | NBA - Sports Mole (https://www.sportsmole.co.uk/basketball/dallas-mavericks/preview/dallas-mavericks-vs-houston-rockets-player-props-injury-report-and-prediction--nba_612176.html)
+TARTALOM:
+# Dallas Mavericks vs. Houston Rockets team news and rotations
+Flagg is the major call for Dallas as he deals with a right arm problem, although X-rays came back negative.
+
+Kyrie Irving has missed the last six games with his left knee, while P.J. Washington and Dereck Lively II are ruled out.
+
+A probable Mavericks five is Walter Clayton Jr., Caleb Martin, Flagg if cleared, Morez Johnson Jr. and Daniel Gafford, with Zaccharie Risacher an option on the wing. [...] Houston rested Kevin Durant on Wednesday and were also without Fred VanVleet and Tari Eason, so all three need checking before tip-off.
+
+The Rockets' expected starters are VanVleet, Amen Thompson, Durant, Smith and Alperen Sengun, with Reed Sheppard the obvious guard cover.
+
+Steven Adams also sat out at Golden State with a back issue, which leaves Clint Capela as the more likely relief behind Sengun.
+----------------------------------------
+FORRÁS: Rockets vs Mavs: Where to Watch, Injury Report and Everything You Need to Know - EssentiallySports (https://www.essentiallysports.com/nba-active-basketball-news-mavs-vs-rockets-where-to-watch-injury-report-and-everything-you-need-to-know-2)
+TARTALOM:
+# Rockets vs Mavs: Where to Watch, Injury Report and Everything You Need to Know
+## What Is the Mavs vs Rockets Injury Report?
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Team | Player | Status | Injury / Reason |
+| Mavericks | Dereck Lively II | Out | Right foot surgery |
+| Mavericks | Santi Aldama | Out | Right knee surgery |
+| Mavericks | Caleb Martin | Out | Right thumb sprain |
+| Mavericks | Tarik Biberovic | Out | Right heel bursitis |
+| Mavericks | Jett Howard | Questionable | Calf |
+| Rockets | Steven Adams | Questionable | Right calf tightness/soreness |
+| Rockets | Julian Phillips | Questionable | Illness | [...] 
+## What Are the Expected Starting Lineups for Mavs vs Rockets?
+These are projections, not confirmed lineups, injury reports and coach’s decisions can still flip things before tip-off.
+
+Mavericks (projected):
+
+Kyrie Irving
+
+Max Christie
+
+Cooper Flagg
+
+P.J. Washington
+
+Daniel Gafford
+
+This is the group Dallas rolled out in the second China preseason game, Irving’s first action since his ACL tear. [...] The logic holds: Gafford is the best healthy rim protector, Washington is the Swiss Army knife, and Risacher gives the starting unit length and defensive versatility on the wing. The real debate is Risacher vs. Max Christie, Christie is the better shooter and a safer floor, while Risacher has the higher ceiling and more athleticism. Dallas’ coaching staff has a genuine decision on its hands there.
+
+Rockets (projected):
+
+Fred VanVleet
+
+Amen Thompson
+
+Kevin Durant
+
+Jabari Smith Jr.
+----------------------------------------
+FORRÁS: Rockets vs. Mavericks Prediction: Preview, Injury Report, Team Advantages, And X-Factors - Fadeaway World (https://fadeawayworld.net/nba/houston-rockets/rockets-vs-mavericks-prediction-preview-injury-report-team-advantages-and-x-factors)
+TARTALOM:
+# Kyrie Irving returns to regular-season action alongside Cooper Flagg as Dallas faces Kevin Durant’s Houston Rockets.
+Dallas endured a much tougher year, finishing 12th at 26-56 as injuries tore through its rotation. The Mavericks moved forward with Flagg as their centerpiece and traded Anthony Davis, who had arrived in the Luka Doncic deal. Irving’s return should give their young star considerably more help.
+
+ 
+
+## Injury Report
+
+## Houston Rockets
+
+Julian Phillips: Questionable (illness)
+
+Steven Adams: Questionable (calf)
+
+## Dallas Mavericks
+
+Jett Howard: Questionable (calf)
+
+Caleb Martin: Out (thumb) [...] 
+
+# Rockets vs. Mavericks Prediction: Preview, Injury Report, Team Advantages, And X-Factors
+## Dallas Mavericks
+Tarik Biberovic: Out (heel)
+
+Dereck Lively II: Out (foot)
+
+Santi Aldama: Out (knee)
+----------------------------------------
+FORRÁS: Injury Report and Preview for the Houston Rockets vs Dallas Mavericks - Yahoo Sports (https://sports.yahoo.com/articles/injury-report-preview-houston-rockets-234839705.html)
+TARTALOM:
+# Injury Report and Preview for the Houston Rockets vs Dallas Mavericks
+Both teams will be welcoming back their starting point guards, as Kyrie Irving and Fred VanVleet are both returning from season ending ACL injuries. For Irving, this game marks a highly anticipated return to regular-season action following a long rehabilitation from a left knee ACL tear suffered in March 2025. [...] Both teams have some bench players listed on the injury reports. Houston's back up center Steven Adams was also expected to return from his extended absence due to injury, but he is currently listed as questionable due to right calf tightness/soreness. Julian Philips is also questionable, but due to illness. [...] For the Mavericks, Santi Aldama is unavailable as he is recovering from his right knee arthroscopic procedure; Tarik Biberovic is out with right heel bursitis; Dereck Lively is out as he is recovering from right foot surgery; Caleb Martin is out due to a right thumb sprain.
+----------------------------------------
+FORRÁS: Houston Rockets vs. Dallas Mavericks Injury Report (https://www.si.com/nba/rockets/onsi/news/houston-rockets-vs-dallas-mavericks-injury-report-anthony-davis-fred-vanvleet)
+TARTALOM:
+# Houston Rockets vs. Dallas Mavericks Injury Report
+On Saturday, the Rockets will look to stop the skid against their in-state rival Dallas, who’ve been amidst controversy of their own after trading away young superstar Luka Doncic. The team has split games since trading away Doncic, but has largely been ridiculed as an organization for its trading of the 25-year-old phenom.
+
+Here are the injury reports for both teams ahead of the Saturday’s bout:
+
+## Houston Rockets injuries:
+
+Jabari Smith Jr. — Out: left metacarpal fracture [...] Fred VanVleet — Out: Right ankle sprain
+
+## Dallas Mavericks injuries:
+
+Anthony Davis — Probable: Abdominal muscle strain
+
+Dereck Lively II — Out: Right ankle stress fracture
+
+Caleb Martin — Out: right hip strain
+
+Dwight Powell — Out: Right hip strain
+----------------------------------------
 
 
 ==================================================
@@ -183,8 +1507,326 @@ MECCS: [NBA] Utah Jazz vs Boston Celtics (UTC: 2027-01-02T02:30Z)
               INJURIES: Jazz: <a href="http://www.espn.com/nba/player/_/id/4432811/josh-green">Josh Green</a>: out (ankle), <a href="http://www.espn.com/nba/player/_/id/5041955/darryn-peterson">Darryn Peterson</a>: out (groin), <a href="http://www.espn.com/
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Celtics vs Jazz Prediction: 67% Boston on 10-0 Run (Jan 1) (https://saintpicks.com/blog/celtics-vs-jazz-prediction-picks-jan-1-2027)
+TARTALOM:
+# Celtics vs Jazz Prediction: 67% Boston on 10-0 Run (Jan 1)
+## Injury watch and lineup status
+No January 1 injury report exists yet. On the latest official NBA injury report (Dec. 25, 2:00 PM ET PDF, checked Dec 25, 2:12 PM ET), Boston listed only Amari Williams (wisdom teeth extraction) out for Christmas Day against Miami, keeping its entire main rotation healthy. Utah's December 26 report was not yet submitted.
 
+From the final December 23 report (11:45 PM ET PDF, checked Dec 25, 2:12 PM ET): [...] 
+- Boston Celtics: Amari Williams was out; Neemias Queta (right knee contusion/bone bruise) was available and started alongside Derrick White, Jordan Walsh, Paul George and Jayson Tatum against Portland.
+- Utah Jazz: Darryn Peterson (right adductor strain) and Josh Green (right ankle sprain) were out, along with two-way players Jonas Aidoo, Kobe Bufkin and Harrison Ingram. Keyonte George, Brice Sensabaugh, Ace Bailey, Lauri Markkanen and Jaren Jackson Jr. started at New York. [...] 
+## FAQ
+### When will injuries and odds be updated for Celtics vs Jazz?
+We will update this same page on the morning of January 1 before tip-off with the official NBA injury report, confirmed starting lineups and live odds.
+----------------------------------------
+FORRÁS: Boston Celtics Injury Report Today: Who Is Out vs Jazz (https://statz.ai/nba/teams/boston-celtics/injuries)
+TARTALOM:
+# Boston Celtics injury report and the Jazz injuries
+UTA Jazz
+
+The Boston Celtics list 1 player on the injury report: Devin Carter (Day-to-Day, expected back 1 Jan). Their next game is at the Utah Jazz tomorrow, who list 4 players: Josh Green (Out, expected back 4 Jan), Darryn Peterson (Out, expected back 4 Jan), Jusuf Nurkic (Out, expected back 1 Jan) and Jaxson Hayes (Day-to-Day, expected back 1 Jan). The report was last updated Thursday 31 December at 1:40 AM ET.
+
+Updated Thu, Dec 31 1:40 AM ET [...] 
+## Utah Jazz injury report
+Hayes (knee) has been ruled out for Wednesday's game against the Knicks. Hayes will miss his first outing since Nov. 23 due to left knee tendinitis, and his next chance to play will arrive Friday against the Celtics. With Jusuf Nurkic (foot) also sidelined, Mo Bamba and Kyle Filipowski could see larger roles off the Jazz bench.
+  
+  Expected back 1 Jan
+
+## Expected starting five vs Jazz
+
+Depth chart →
+
+PGWhite32.2 min proj
+
+Derrick White
+
+SGWalsh12.7 min proj
+
+Jordan Walsh [...] 
+## Who is injured for the Utah Jazz?
+The Utah Jazz list 4 players: Josh Green (Out, expected back 4 Jan), Darryn Peterson (Out, expected back 4 Jan), Jusuf Nurkic (Out, expected back 1 Jan) and Jaxson Hayes (Day-to-Day, expected back 1 Jan).
+----------------------------------------
+FORRÁS: Celtics vs. Jazz (Jan 1, 2027) Live Score - ESPN (https://www.espn.com/nba/game/_/gameId/401910240)
+TARTALOM:
+# Boston Celtics @ Utah Jazz
+## Season Leaders
+Points
+
+Keyonte George  
+\
+21.0  
+\
+K. George#3  
+\
+44.3 FG%, 83.7 FT%  
+\
+21.0
+
+Rebounds
+
+Neemias Queta  
+\
+7.3  
+\
+N. Queta#88  
+\
+4.6 DRPG, 2.7 ORPG  
+\
+7.3
+
+Rebounds
+
+Jaxson Hayes  
+\
+6.8  
+\
+J. Hayes#11  
+\
+4.7 DRPG, 2.1 ORPG  
+\
+6.8
+
+Assists
+
+Jayson Tatum  
+\
+6.9  
+\
+J. Tatum#0  
+\
+3.3 TOPG, 34.7 MPG  
+\
+6.9
+
+Assists
+
+Keyonte George  
+\
+6.3  
+\
+K. George#3  
+\
+3.6 TOPG, 34.2 MPG  
+\
+6.3
+
+Full Player Stats
+
+## Injury Report
+
+Utah Jazz
+
+NameStatusEst. Return
+
+Lauri MarkkanenL. MarkkanenF [...] OutHand
+
+Jan 4
+
+Jaren Jackson Jr.J. Jackson Jr.F
+
+OutKnee
+
+Dec 23
+
+Svi MykhailiukS. MykhailiukG
+
+GTDCalf
+
+Dec 10
+
+Josh GreenJ. GreenG
+
+OutAnkle
+
+Dec 16
+
+Full Injury Report
+
+## Team Stats
+
+  
+\
+BOS
+
+  
+\
+UTAH
+
+111.3
+
+Points
+
+109.5
+
+102.7
+
+Points Against
+
+114.8
+
+45%
+
+Field Goal %
+
+46%
+
+44.7
+
+Rebounds
+
+44.3
+
+26.7
+
+Assists
+
+25.8
+
+4.3
+
+Blocks
+
+5.4
+
+8.3
+
+Steals
+
+7.5
+----------------------------------------
+FORRÁS: Boston Celtics vs Utah Jazz Injury Report and Predicted Starting Lineups (https://theplayoffs.news/en/boston-celtics-vs-utah-jazz-injury-report-and-predicted-starting-lineups)
+TARTALOM:
+# Boston Celtics vs Utah Jazz Injury Report
+## Utah Jazz’s Injuries
+|  |  |  |  |
+| --- | --- | --- | --- |
+| Players | Position | Injury | Status |
+| Isaiah Collier | PG | Hamstring | Questionable |
+| Walker Kessler | C | Shoulder | Questionable |
+| Georges Niang | PF | Foot | Out | [...] 
+Isaiah Collier was given clearance for his return from hamstring injury, but he was headed to the G League to regain his conditioning. He didn’t appear against the Hornets as well, and has been listed as questionable for the match up against the Celtics.
+
+Walker Kessler could likely miss his second straight game with a shoulder injury. He returned to Utah to undergo testing on his left shoulder before their clash against the Charlotte Hornets. [...] Georges Niang is dealing with a left foot injury, a fourth metatarsal stress reaction which he suffered during the offseason training. He is yet to make his regular season debut.
+
+## Boston Celtics vs Utah Jazz Predicted Starting Lineups
+
+Boston Celtics: Jaylen Brown, Josh Minott, Neemias Queta, Derrick White, Payton Pritchard
+
+Utah Jazz: Taylor Hendricks, Lauri Markkanen, Jusuf Nrukic, Keyonte George, Sviatoslav Mykhailiuk
+----------------------------------------
+FORRÁS: Utah Jazz vs. Boston Celtics - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/boston-celtics-vs-utah-jazz-2027-1-1-19-30)
+TARTALOM:
+# Utah Jazz vs. Boston Celtics - January 01, 2027
+Celtics logo Jazz logo
+
+Delta Center
+
+Injuries logoD. Carter-avatar
+
+D. Carter
+
+Injuries logoJ. Hayes-avatar
+
+J. Hayes
+
+D. Peterson-avatar
+
+D. Peterson
+
+J. Green-avatar
+
+J. Green
+
+J. Nurkić-avatar
+
+J. Nurkić
+
+Team Comparison BOS logo UTA logo
+
+BOS logo
+
+BOS
+
+UTA
+
+UTA logo
+
+League Rankings
+
+BOS logo
+
+UTA UTA logo
+
+UTA logo
+
+Season Leaders BOS logoBOS avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
+
+BOS logo
+
+UTA UTA logo
+----------------------------------------
+FORRÁS: Boston Celtics at Utah Jazz - NBA Game Summary - Jan 01, 2027 | USA TODAY (https://sportsdata.usatoday.com/basketball/nba/summary/3018872)
+TARTALOM:
+TV: NBSB, KJZZ, PBOS Utah Jazz UTA 8-23 , 5th in Northwest, 12th in Western 8-23 Summary Stats News Odds Advertisement Game Info Delta Center Salt Lake City, Utah Coverage NBSB, KJZZ, PBOS Standings Celtics 1st in Eastern Atlantic Jazz 5th in Western Northwest View All Game Odds Highlights & Analysis Injuries Celtics Jazz Boston Celtics Amari Williams C Expected Return:Dec 28 Dec 24 Wisdom teeth extraction View Celtics Full Injuries Utah Jazz Darryn Peterson SG Expected Return:Dec 27 Dec 15 [...] Strained groin Josh Green SF Expected Return:Dec 27 Dec 05 Ankle sprain View Jazz Full Injuries View Full Injuries Advertisement Schedules Celtics Jazz Boston Celtics vs MIA 20-10 vs CLE 14-17 @ CHI 13-17 @ POR 17-13 @ PHX 15-15 vs POR 17-13 W 107-104 vs DET 16-12 W 118-115 vs UTA 7-22 W 144-129 vs WAS 9-18 W 119-114 vs WAS 9-17 W 134-103 View Celtics Full Schedule Utah Jazz vs IND 13-17 @ SAC 4-25 vs NYK 15-15 @ OKC 16-14 vs BKN 11-19 @ NYK 15-15 W 127-114 @ CLE 12-17 L 115-119 @ BOS
+----------------------------------------
+FORRÁS: Boston Celtics Injury Report & Lineup Tonight (https://whosstarting.com/nba/team/boston-celtics)
+TARTALOM:
+Boston Celtics
+
+BOS
+
+# Boston Celtics Roster & Injury Report
+
+25-8
+
+## Who's starting for the Boston Celtics tonight
+
+No Celtics game on Thu, Dec 31. Next: at Utah, Fri, Jan 1, 9:30 PM ET. ESPN lists 1 player on the injury report (1 day-to-day). Nobody is listed as out.
+
+Injuries as of Dec 31, 5:23 PM ET. This page is saved daily, so check the live lineups page for changes.
+
+See tonight's NBA lineups
+
+Coach the Boston Celtics
+
+🏀 Team Rating · Legend [...] 
+## Boston Celtics Schedule
+1. at Utah JazzFri, Jan 1, 9:30 PM ET
+### Later games
+1. at Portland Trail BlazersSat, Jan 2, 10:00 PM ET
+2. at Phoenix SunsMon, Jan 4, 9:00 PM ET
+3. at Los Angeles LakersThu, Jan 7, 10:00 PM ET
+4. at LA ClippersSat, Jan 9, 10:30 PM ET
+Next five games from the 2026-27 schedule. Times are Eastern and can change.
+----------------------------------------
+FORRÁS: Boston Celtics vs. Utah Jazz: Stream, lineups, injury reports, broadcast (1/1) - Yahoo Sports (https://sports.yahoo.com/nba/articles/boston-celtics-vs-utah-jazz-170033867.html)
+TARTALOM:
+# Boston Celtics vs. Utah Jazz: Stream, lineups, injury reports, broadcast (1/1)
+One of those 13 victories came against the Utah Jazz, who did a lot of losing in 2026. The 9-25 Jazz did manage to beat the reigning champion New York Knicks and the 25-8 Los Angeles Lakers in December, though, meaning that the C's cannot afford to underestimate their interconference opponent too much when they meet up on Friday (Jan. 1) night in downtown Salt Lake City. [...] Because the Celtics' second encounter of the season with the Jazz falls on the first leg of a back-to-back, the Green Team may rest some guys. Who sits and who starts will matter on New Year's Day and perhaps reveal how committed Boston is to keeping its incredible winning streak alive in 2027.
+
+The Celtics have won 13 straight games (14 when counting the NBA Cup final) and sit in first place in the Eastern Conference thanks to a 25-8 record. [...] The Celtics and Jazz have yet to submit official injury reports. Friday night does mark the first leg of a back-to-back set of games for Boston, so it could rest a player or two in Salt Lake City. As for the Jazz, rookie Darryn Peterson (right adductor strain) has already been sidelined for multiple weeks and might not be back in time to face the C's.
+
+Boston
+
+Jayson Tatum
+
+Paul George
+
+Derrick White
+
+Jordan Walsh
+
+Neemias Queta
+
+Utah
+
+Lauri Markkanen
+
+Jaren Jackson Jr.
+
+Svi Mykhailiuk
+----------------------------------------
 
 
 ==================================================
@@ -238,8 +1880,198 @@ MECCS: [NHL] Nashville Predators vs Florida Panthers (UTC: 2027-01-01T19:00Z)
               The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/">Data Skrive</a> and data from <a href="https://www.sportradar.com
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Panthers vs Predators Prediction: #1 PK Test (Jan 1) (https://saintpicks.com/blog/panthers-vs-predators-prediction-picks-jan-1-2027)
+TARTALOM:
+# Panthers vs Predators Prediction: #1 PK Test (Jan 1)
+## Goaltending and injuries
+| Team | Projected goalies (not confirmed) | Reported injuries (as of Dec 19–22, 2026) |
+|---|---|---|
+| Florida | Jacob Markstrom (2.63 GAA, .901 SV%) / Akira Schmid (2.92 GAA, .885 SV%) | Brad Marchand (upper body), Jonah Gadjovich (neck) |
+| Nashville | Juuse Saros (2.59 GAA, .910 SV%) / Justus Annunen (3.68 GAA, .871 SV%) | None reported | [...] 
+Sources: NHL.com Flames at Panthers preview and NHL.com Jets at Predators preview, checked Dec 25, 2026, 2:45 PM ET.
 
+Nashville entered the holiday break with zero players on the Dec 22 injury list, giving the Predators full forward and defensive continuity behind Juuse Saros (.910 SV%). Florida listed Brad Marchand and Jonah Gadjovich as injured on Dec 19, and Jacob Markstrom's start status will be key because Akira Schmid carries a 2.92 GAA and .885 SV%. [...] 
+## Looking ahead
+Schedules: official NHL API for Florida and Nashville.
+
+## Frequently asked questions
+
+### What time does Panthers at Predators start on Jan 1, 2027?
+
+Puck drop is 2:00 PM ET on Friday, Jan 1, 2027, at Bridgestone Arena in Nashville, Tennessee.
+
+### Who are the projected starting goalies for Panthers vs Predators?
+
+As of Dec 25, 2026, 2:45 PM ET, starters are projected only, not confirmed: Jacob Markstrom or Akira Schmid for Florida, and Juuse Saros or Justus Annunen for Nashville.
+----------------------------------------
+FORRÁS: Panthers vs. Predators (Jan 1, 2027) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401893042/panthers-predators)
+TARTALOM:
+# Florida Panthers @ Nashville Predators
+## Injury Report
+| Name, Pos | Status | Est. Return Date |
+|---|---|---|
+| LW | IR-LT | Jan 24 | [...] 
+| C | IR | Jan 7 |
+----------------------------------------
+FORRÁS: Florida Panthers Lose Starting Goalie to Injury. What’s Next - Yahoo Sports (https://sports.yahoo.com/articles/florida-panthers-lose-starting-goalie-104700170.html)
+TARTALOM:
+# Florida Panthers Lose Starting Goalie to Injury. What’s Next
+NHL: Seattle Kraken at Florida Panthers
+
+FORT LAUDERDALE — The Florida Panthers will be without starting goalie Jacob Markstrom tonight in Ottawa after he left Monday's practice with an upper-body injury.
+
+Markstrom appears to have taken a hard shot off his shoulder.
+
+On Tuesday, the Panthers placed him on Injured Reserve which means he will miss at least the next seven days.
+
+Coach Paul Maurice said Markstrom would be out 10-14 days with the injury. [...] Markstrom, 36, had already missed a start on Florida's previous road trip when he left an eventual 5-3 loss to the Buffalo Sabres on Oct. 12 with some lower body tightening.
+
+Akira Schmid came in to play the second period and finish that game; he then started the following game in Columbus and also got the start against Vancouver.
+
+Markstrom returned Saturday against Seattle and made 20 saves in the 8-3 win against the Kraken.
+
+Florida once again brought up Cooper Black to backup Schmid. [...] Although Schmid is expected to get the start tonight against the Senators, Black will likely make his NHL debut on Thursday in Pittsburgh against the Penguins.
+
+"He's going to see some action,'' Maurice said. "He played a full exhibition game, and this is the progression of how these guys serve in the league, get some games. He's been good. He's been good in practice, looks like he fits. He looks comfortable. It's the right time for him to get in. He's got enough under his belt to feel good.''
+----------------------------------------
+FORRÁS: Florida Panthers vs Nashville Predators Prediction, Odds and NHL Betting Preview – Fri, Jan 1 (https://www.tonyspicks.com/2026/12/31/panthers-vs-predators-prediction-picks-1-1-27)
+TARTALOM:
+# Nashville Predators Preview
+## Predators Key Players
+Stats, form, leaders as of 2027-01-01 04:19 UTC.
+
+## Panthers vs Predators Stat Comparison
+
+Season averages. For ‘allowed’ and turnover rows, lower is better.
+
+## Panthers vs Predators Betting Trends
+
+Season series: FLA leads series 1-0.
+
+## Panthers vs Predators Injury Report
+
+### Panthers Injuries
+
+No players listed. [...] 
+
+## Predators Injuries
+| Player | Status | Injury |
+|---|---|---|
+| Ross Colton, C | Day-To-Day | Upper Body | [...] 
+Status as of 2027-01-01 04:19 UTC. Refreshed before the game.
+
+## Panthers vs Predators FAQ
+
+### Who is favored in Panthers vs Predators?
+
+The Florida Panthers are favored by 1.5 points (-1.5), with a moneyline of -125 (at the time of the last update).
+
+### What is the over/under for Panthers vs Predators?
+
+The total is 6.5 points (Over +110, Under -130).
+----------------------------------------
+FORRÁS: Panthers Starting Goalie Sidelined, Cooper Black to See Action - HEAVY (https://heavy.com/sports/nhl/florida-panthers/florida-panthers-starting-goalie-injured-cooper-black-to-see-nhl-action)
+TARTALOM:
+# Florida Panthers Starting Goalie Injured, Cooper Black to See NHL Action
+## Unlock the latest Heavy on FL Panthers news — direct to your inbox.
+Paul Maurice said it was a puck that injured Markstrom, presumably hitting him when he least expected it. According to Jameson Olive, Markstrom was injured during practice on Monday.
+
+## NHL debut coming for Cooper Black
+
+Over the last four years, undrafted goalie Cooper Black has been fighting to make it to the NHL.
+
+Black attended Dartmouth College (2022-2024), playing in 60 games for the Big Green. Over that time, he posted a goals-against average of 2.82 and a save percentage of .904. [...] 
+## Panthers off to a good start to the 2026-27 season
+After missing the playoffs last season, the Florida Panthers are poised to make some noise. Through nine games, they’re 5-2-2 and have managed to play well with several pieces out of the lineup.
+
+Brad Marchand, Alexsander Barkov, and Jonah Gadjovich are the lone players on injured reserve. Florida has still put together solid wins and seen a handful of hat tricks over the last handful of games. [...] Now the Panthers will aim to keep their impressive offensive play going on their next road trip.
+
+Follow Nick Kieser on Twitter/X: @KieserNick
+
+Nick Kieser Nick Kieser is a reporter covering the NHL & Nashville Predators for Heavy Sports & Lower Broad Hockey. He grew up playing hockey in Nashville & and lo
+----------------------------------------
+FORRÁS: Nashville Predators at Florida Panthers: Game Central, How To Watch, Injury Updates - Yahoo Sports (https://sports.yahoo.com/nhl/articles/nashville-predators-florida-panthers-game-204254601.html?guccounter=1)
+TARTALOM:
+# Nashville Predators at Florida Panthers: Game Central, How To Watch, Injury Updates
+- Story byNashville Predators On SINashville Predators On SI
+- Nashville Predators at Florida Panthers: Game Central, How To Watch, Injury Updates
+Nashville
+
+The Nashville Predators open a two-game Florida swing tonight against the Panthers in Sunrise, with puck drop set for 6 p.m. CT. It's the first half of a back-to-back, with a game in Tampa Bay waiting on Tuesday. [...] The Panthers have been up and down lately. They're 2-3 in their last five games and have allowed four or more goals in three of them, including a 7-5 loss to St. Louis on Dec. 21. They bounced back with a 4-1 win over Tampa Bay on Saturday, though, and they played well at home earlier this month with a 7-3 win over Boston. [...] A back-to-back also puts extra attention on goaltending, as Nashville has to manage the workload of Juuse Saros and Justus Annunen across two games in two nights. How the Predators handle that rotation, and whether they can avoid slow starts in two different buildings, could shape how this trip goes.
+
+Who: Nashville Predators at Florida Panthers
+
+What: The 39th NHL regular-season game for Nashville
+
+When: Monday, Dec. 28, 6:00 p.m. CT
+
+Where: Amerant Bank Arena, Sunrise, Fla.
+----------------------------------------
+FORRÁS: Panthers vs. Predators: Where to Watch, TV Channel and Time (Jan. 1) (https://www.fubo.tv/news/nhl/florida-panthers-vs-nashville-predators-where-to-watch-january-1-2027)
+TARTALOM:
+# Stat Leaders
+| Florida Panthers | Nashville Predators |  |
+|---|---|---|
+| Goals | Sam Reinhart: 19G, 19A, 38 PTS | Steven Stamkos: 20G, 22A, 42 PTS |
+| Assists | Matthew Tkachuk: 11G, 37A, 48 PTS | Roman Josi: 9G, 30A, 39 PTS |
+| Points | Matthew Tkachuk: 11G, 37A, 48 PTS | Filip Forsberg: 15G, 29A, 44 PTS |
+| Penalty Minutes | Brady Tkachuk: 87 PIM | Nicolas Hague: 36 PIM |
+| Goalie | Jacob Markstrom: 17-5-2, 2.57 GAA | Juuse Saros: 15-8-6, 2.58 GAA | [...] 
+# What to Watch For
+Lundell, who scored the overtime winner last time out, has 11 goals and 8 assists. Uvis Balinskis, a defenseman with 1 goal and 3 assists on the season, scored on a penalty shot 23 seconds into Florida’s most recent game.
+
+## Nashville Predators Injury Report
+
+Mavrik Bourque – Upper-Body (Out) – The Nashville Predators placed F Mavrik Bourque on injured reserve.  
+Ross Colton – Upper Body (Day To Day) – Colton did not play in Tuesday’s (Dec. 29) game against the Lightning. [...] 
+
+# Florida Panthers Injury Report
+Jonah Gadjovich – Neck (Out) – The Florida Panthers said that Gadjovich took the ice on Thursday (Nov. 19) in a non-contact sweater, per George Richards of Florida Hockey Now.
+## Up Next
+- Florida Panthers: Jan. 2 vs. Montreal Canadiens; Jan. 5 at Calgary Flames; Jan. 7 at Edmonton Oilers (Panthers TV schedule)
+- Nashville Predators: Jan. 2 at Carolina Hurricanes; Jan. 5 vs. Edmonton Oilers; Jan. 7 at Winnipeg Jets (Predators TV schedule)
+----------------------------------------
+FORRÁS: Nashville Predators vs. Florida Panthers - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/florida-panthers-vs-nashville-predators-2027-1-1-13-00)
+TARTALOM:
+# Nashville Predators vs. Florida Panthers - January 01, 2027
+Panthers logo Predators logo
+
+Bridgestone Arena
+
+Injuries logoJ. Gadjovich-avatar
+
+J. Gadjovich
+
+Injuries logoM. Bourque-avatar
+
+M. Bourque
+
+Team Comparison FLA logo NSH logo
+
+FLA logo
+
+FLA
+
+NSH
+
+NSH logo
+
+League Rankings
+
+FLA logo
+
+NSH NSH logo
+
+NSH logo
+
+Season Leaders FLA logoFLA avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
+
+FLA logo
+
+NSH NSH logo [...] 
+
+NSH logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
+----------------------------------------
 
 
 ==================================================
@@ -292,8 +2124,230 @@ MECCS: [NHL] Chicago Blackhawks vs Boston Bruins (UTC: 2027-01-01T20:00Z)
               Bruins: <a href="http://www.espn.com/nhl/player/_/id/2968818/hampus-lindholm">Hampus Lindholm</a>: out (upper body), <a href="http://www.espn.com/nhl/player/_/id/3041994/elias-lindholm">Elias Lin
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Bruins vs Blackhawks Prediction: 4-Game Skid (Jan 1) (https://saintpicks.com/blog/bruins-vs-blackhawks-prediction-picks-jan-1-2027)
+TARTALOM:
+# Bruins vs Blackhawks Prediction: 4-Game Skid (Jan 1)
+## Goaltending and injuries
+| Team | Projected goalies (not confirmed) | Reported injuries (as of Dec 20–22, 2026) |
+|---|---|---|
+| Boston | Jeremy Swayman (3.26 GAA, .883 SV%) / Michael DiPietro (2.37 GAA, .920 SV%) | Elias Lindholm (hand), Nikita Zadorov (forearm fracture), Hampus Lindholm (upper body), Will Borgen (undisclosed) |
+| Chicago | Spencer Knight (3.54 GAA, .884 SV%) / Drew Commesso (2.54 GAA, .908 SV%) | Connor Bedard (shoulder), Patrick Kane (lower body), Bowen Byram (upper body) | [...] 
+Both rosters are dealing with key absences: Boston was missing three defensemen (Nikita Zadorov, Hampus Lindholm, Will Borgen) plus Elias Lindholm on Dec 22, while Chicago was without Connor Bedard, Patrick Kane, and Bowen Byram on Dec 20. In goal, Michael DiPietro (.920 SV% in 12 games) has outperformed Jeremy Swayman (.883 SV%) for Boston, while Spencer Knight (.884 SV%, 3.54 GAA) has carried the bulk of Chicago's starts.
 
+Verified record:397 settled69.5% win rate+12.2% ROISee every result [...] 
+## Looking ahead
+Schedules: official NHL API for Boston and Chicago.
+
+## Frequently asked questions
+
+### What time does Bruins at Blackhawks start on Jan 1, 2027?
+
+Puck drop is 3:00 PM ET on Friday, Jan 1, 2027, at United Center in Chicago, Illinois.
+
+### Who are the projected starting goalies for Bruins vs Blackhawks?
+
+As of Dec 25, 2026, 2:45 PM ET, starters are projected only, not confirmed: Jeremy Swayman or Michael DiPietro for Boston, and Spencer Knight or Drew Commesso for Chicago.
+----------------------------------------
+FORRÁS: NHL injury report | Pucks & Stats (https://pucksandstats.com/injuries)
+TARTALOM:
+# NHL injury report
+## By team
+### Boston Bruins
+Elias LindholmWristIRApr 1, 2027
+
+Hampus LindholmUpper BodyIRJan 1, 2027
+
+Nikita ZadorovForearmIRFeb 13, 2027
+
+Will BorgenUndisclosedOutDec 20
+
+###  Buffalo Sabres
+
+Lines
+
+Team report →
+
+Matt GrzelcykLower BodyIRDec 20
+
+Mattias SamuelssonLower BodyIRJan 4, 2027
+
+Noah OstlundLower BodyIRDec 26
+
+###  Calgary Flames
+
+Lines
+
+Team report →
+
+Brennan OthmannUpper BodyIRDec 26
+
+Kevin BahlAchillesIROut for season
+
+###  Chicago Blackhawks
+
+Lines
+
+Team report →
+
+Bowen ByramUpper BodyIRDec 20
+----------------------------------------
+FORRÁS: Blackhawks vs Bruins Prediction 1/01/2027 – Odds, Tips & Analysis - Ice Hockey, head-to-head statistics (https://scores24.live/en/ice-hockey/m-01-01-2027-chicago-blackhawks-boston-bruins-prediction)
+TARTALOM:
+# Blackhawks vs Bruins Prediction 1 January 2027
+## Geekie saves Boston
+📊 In Boston on 31 October, Connor Bedard gave Chicago a two-goal lead in the third period. Mason Lohrei cut the deficit, and Morgan Geekie equalised with 12 seconds left after the Bruins pulled their goalie. In overtime, Elias Lindholm gave Boston a 5:4 win. According to ESPN, both Bedard and Lindholm are currently on the injured list. [...] 
+## What DiPietro's saves are hiding
+Michael DiPietro has allowed just two five-on-five goals in Boston's last three games. Across those contests, the Bruins' opponents created chances worth 6.45 expected goals at five-on-five, according to MoneyPuck's model. The defence are still leaving the goaltender with plenty of work. [...] 
+## Latest news
+### Boston Bruins
+Jeremy Swayman returned to training on 29 December after an illness and was the backup against Edmonton the following day. DiPietro started for the third consecutive game. Marco Sturm now has a choice between the two goaltenders again.
+----------------------------------------
+FORRÁS: Bruins vs. Blackhawks (Jan 1, 2027) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401893043/bruins-blackhawks)
+TARTALOM:
+# Boston Bruins @ Chicago Blackhawks
+## Team Stats
+### Injury Report
+| Name, Pos | Status | Est. Return Date |
+|---|---|---|
+| G | OUT | Dec 30 |
+| D | IR | Dec 30 |
+| D | IR | Jan 1 |
+| D | IR | Feb 13 |
+| C | IR | Apr 1 | [...] 
+| D | IR | Jan 2 |
+| C | IR | Mar 23 | [...] 
+| DATE | OPP | RESULT |
+|---|---|---|
+| 12/20/26 | vs | L5-2 |
+| 12/18/26 | vs | W5-1 |
+| 12/12/26 | vs | L7-1 |
+| 12/10/26 | @ | L5-2 |
+| 12/8/26 | @ | L5-3 |
+----------------------------------------
+FORRÁS: Chicago Blackhawks vs Boston Bruins Prediction & Odds (https://www.sportbotai.com/news/chicago-blackhawks-vs-boston-bruins-prediction-2027)
+TARTALOM:
+# Chicago Blackhawks vs Boston Bruins Prediction & Preview (Jan 1, 2027)
+## Points leaders and goalies
+Bruins
+- David Pastrnak12 G, 27 A in 34 GP
+- Morgan Geekie12 G, 22 A in 40 GP
+- JJ Peterka12 G, 18 A in 40 GP
+- GoalieJeremy Swayman13-13-1, 3.26 GAA, .883 SV% in 27 GP
+- GoalieMichael DiPietro8-5-0, 2.30 GAA, .923 SV% in 15 GP
+Blackhawks
+- Roman Kantserov15 G, 12 A in 38 GP
+- Frank Nazar15 G, 9 A in 36 GP
+- Sam Rinzel4 G, 18 A in 37 GP
+- GoalieSpencer Knight11-15-1, 3.46 GAA, .883 SV% in 28 GP
+- GoalieDrew Commesso3-4-0, 2.54 GAA, .908 SV% in 8 GP [...] 
+
+## Injury report
+Bruins
+- Will BorgenInjured Reserve · listed Dec 26
+- Hampus LindholmInjured Reserve · listed Dec 17
+- Nikita ZadorovInjured Reserve · listed Dec 12
+- Elias LindholmInjured Reserve · listed Dec 1
+Blackhawks
+- Bowen ByramInjured Reserve · listed Dec 19
+- Connor BedardInjured Reserve · listed Nov 24
+- Patrick KaneDay-To-Day · listed Dec 30 [...] 
+## Questions
+### Who is injured for this game?
+Bruins: Will Borgen (Injured Reserve), Hampus Lindholm (Injured Reserve), Nikita Zadorov (Injured Reserve), Elias Lindholm (Injured Reserve). Blackhawks: Bowen Byram (Injured Reserve), Connor Bedard (Injured Reserve), Patrick Kane (Day-To-Day). Source: ESPN injury report.
+----------------------------------------
+FORRÁS: Chicago Blackhawks vs. Boston Bruins - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/boston-bruins-vs-chicago-blackhawks-2027-1-1-14-00)
+TARTALOM:
+# Chicago Blackhawks vs. Boston Bruins - January 01, 2027
+Bruins logo Blackhawks logo
+
+United Center
+
+Injuries logoJ. Swayman-avatar
+
+J. Swayman
+
+E. Lindholm-avatar
+
+E. Lindholm
+
+H. Lindholm-avatar
+
+H. Lindholm
+
+N. Zadorov-avatar
+
+N. Zadorov
+
+W. Borgen-avatar
+
+W. Borgen
+
+Injuries logoB. Byram-avatar
+
+B. Byram
+
+C. Bedard-avatar
+
+C. Bedard
+
+S. Knight-avatar
+
+S. Knight
+
+R. Ellis-avatar
+
+R. Ellis
+
+Team Comparison BOS logo CHI logo
+
+BOS logo
+
+BOS
+
+CHI
+
+CHI logo
+
+League Rankings
+
+BOS logo [...] 
+
+CHI CHI logo
+
+CHI logo
+
+Season Leaders BOS logoBOS avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
+
+BOS logo
+
+CHI CHI logo
+
+CHI logoavataravataravataravataravataravataravataravataravataravataravataravataravatar
+----------------------------------------
+FORRÁS: Bruins vs. Blackhawks: Where to Watch, TV Channel and Time (Jan. 1) (https://www.fubo.tv/news/nhl/boston-bruins-vs-chicago-blackhawks-where-to-watch-january-1-2027)
+TARTALOM:
+# Stat Leaders
+|  | Boston Bruins | Chicago Blackhawks |
+|---|---|---|
+| Goals | Fraser Minten: 13G, 9A, 22 PTS | Frank Nazar: 15G, 9A, 24 PTS |
+| Assists | David Pastrnak: 12G, 27A, 39 PTS | Sam Rinzel: 4G, 18A, 22 PTS |
+| Points | David Pastrnak: 12G, 27A, 39 PTS | Roman Kantserov: 15G, 12A, 27 PTS |
+| Penalty Minutes | Nikita Zadorov: 84 PIM | Wyatt Kaiser: 44 PIM |
+| Goalie | Michael DiPietro: 8-5-0, 2.29 GAA | Drew Commesso: 3-4-0, 2.55 GAA | [...] 
+# Chicago Blackhawks Injury Report
+Connor Bedard – Shoulder (Out) – The Chicago Blackhawks said on Monday (Nov. 23) that Bedard underwent successful shoulder surgery and is expected to make a full recovery in approximately four months.  
+Ryan Ellis – Back (Out For Season) – The Chicago Blackhawks placed D Ryan Ellis on injured reserve.  
+Patrick Kane – Foot (Day To Day) – Kane did not play in Tuesday’s (Dec. 29) game against the Golden Knights. [...] Bowen Byram – Upper-body (Out) – The Blackhawks reported on Saturday (Dec. 19) that Byram has no timetable for a return.
+
+## Boston Bruins Injury Report
+
+Hampus Lindholm – Upper Body (Out) – The Boston Bruins placed D Hampus Lindholm on injured reserve on Thursday (Dec. 17).  
+Elias Lindholm – Wrist (Out) – The Bruins said on Tuesday (Dec. 1) that Lindholm will miss months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal.
+----------------------------------------
+FORRÁS: Boston Bruins at Chicago Blackhawks - NHL Game Summary - Jan 01, 2027 | USA TODAY (https://sportsdata.usatoday.com/hockey/nhl/summary/2998244)
+TARTALOM:
+RSN, TVA Chicago Blackhawks CHI 14-22-2 , 8th in Central, 15th in Western 14-22-2 Summary Stats News Odds Advertisement Game Info United Center Chicago, Illinois Coverage CHSN, NESN, RSN, TVA Standings Bruins 6th in Eastern Atlantic Blackhawks 8th in Western Central View All Game Odds Highlights & Analysis Injuries Bruins Blackhawks Boston Bruins Will Borgen D Injured-Reserve Dec 18 Undisclosed injury Hampus Lindholm D Day-to-Day Dec 13 Upper body injury Nikita Zadorov D Day-to-Day Dec 10 [...] Upper-body injury - left game David Pastrnak RW Day-to-Day Dec 09 Undisclosed injury Elias Lindholm C Day-to-Day Nov 29 Upper body injury - left game James Hagens C Day-to-Day Nov 05 Low back injury - left game Matthew Poitras C Day-to-Day Sep 27 lower body View Bruins Full Injuries Chicago Blackhawks Patrick Kane RW Injured-Reserve Dec 28 Foot injury Spencer Knight G Injured-Reserve Dec 19 Illness Kevin Korchinski D Day-to-Day Dec 04 Upper body injury - left game Patrick [...] Kane RW Day-to-Day Nov 27 Foot Tyler Bertuzzi LW Injured-Reserve Nov 25 Illness Connor Bedard C Day-to-Day Nov 18 Shoulder injury Patrick Kane RW Day-to-Day Nov 02 Upper body injury - left game Bowen Byram D Injured-Reserve Oct 15 Upper Body Andrew Mangiapane LW Day-to-Day Oct 07 lower body injury Andrew Mangiapane LW Injured-Reserve Sep 29 Lower body - left game Connor Bedard C Injured-Reserve Sep 08 Left shoulder surgery View Blackhawks Full Injuries View Full Injuries
+----------------------------------------
 
 
 ==================================================
@@ -352,8 +2406,192 @@ MECCS: [NHL] Anaheim Ducks vs New Jersey Devils (UTC: 2027-01-01T21:00Z)
               The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/"
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Devils vs Ducks Prediction: +46 Diff Meets #1 PP (Jan 1) (https://saintpicks.com/blog/devils-vs-ducks-prediction-picks-jan-1-2027)
+TARTALOM:
+# Devils vs Ducks Prediction: +46 Diff Meets #1 PP (Jan 1)
+## Goaltending and injuries
+| Team | Projected goalies (not confirmed) | Reported injuries (as of Dec 22, 2026) |
+|---|---|---|
+| New Jersey | Connor Hellebuyck (2.33 GAA, .909 SV%) / Jake Allen (3.24 GAA, .880 SV%) | Brett Pesce (throat), Johnathan Kovacevic (ankle) |
+| Anaheim | Ville Husso (3.08 GAA, .875 SV%) / Lukas Dostal (4.00 GAA, .848 SV%) | Troy Terry (lower body), Tim Washe (hamstring), Jeff Malott (lower body) | [...] 
+The crease gap is the defining variable in this matchup: Connor Hellebuyck has posted a 16-4-0 record, 2.33 GAA, and .909 save percentage for New Jersey, whereas Anaheim's top two goalies by games played — Lukas Dostal (.848 SV%) and Ville Husso (.875 SV%) — have struggled to keep pucks out. Both clubs have manageable injury lists, though Troy Terry's absence trims Anaheim's scoring depth.
 
+Verified record:397 settled69.5% win rate+12.2% ROISee every result [...] 
+## Looking ahead
+Schedules: official NHL API for New Jersey and Anaheim.
+
+## Frequently asked questions
+
+### What time does Devils at Ducks start on Jan 1, 2027?
+
+Puck drop is 4:00 PM ET on Friday, Jan 1, 2027, at Honda Center in Anaheim, California.
+
+### Who are the projected starting goalies for Devils vs Ducks?
+
+As of Dec 25, 2026, 2:45 PM ET, starters are projected only, not confirmed: Connor Hellebuyck or Jake Allen for New Jersey, and Ville Husso or Lukas Dostal for Anaheim.
+----------------------------------------
+FORRÁS: Anaheim Ducks vs New Jersey Devils Prediction & Odds (https://www.sportbotai.com/news/anaheim-ducks-vs-new-jersey-devils-prediction-2027)
+TARTALOM:
+# Anaheim Ducks vs New Jersey Devils Prediction & Preview (Jan 1, 2027)
+## Points leaders and goalies
+Devils
+- Jack Hughes18 G, 34 A in 41 GP
+- Arseny Gritsyuk16 G, 22 A in 41 GP
+- Nico Hischier20 G, 16 A in 41 GP
+- GoalieConnor Hellebuyck16-6-0, 2.57 GAA, .901 SV% in 23 GP
+- GoalieJake Allen9-6-0, 3.30 GAA, .875 SV% in 15 GP
+Ducks
+- Cutter Gauthier32 G, 15 A in 40 GP
+- Beckett Sennecke18 G, 23 A in 37 GP
+- Leo Carlsson12 G, 29 A in 36 GP
+- GoalieLukas Dostal7-11-1, 3.98 GAA, .850 SV% in 21 GP
+- GoalieVille Husso7-6-1, 3.08 GAA, .878 SV% in 17 GP [...] 
+
+## Injury report
+Devils
+- Anton SilaevInjured Reserve · listed Dec 30
+- Brett PesceInjured Reserve · listed Dec 27
+- Luke HughesDay-To-Day · listed Dec 30
+Ducks
+- Ville HussoOut · listed Dec 29
+- Troy TerryInjured Reserve · listed Dec 28
+- Jeff MalottInjured Reserve · listed Dec 17
+- Tim WasheInjured Reserve · listed Dec 9 [...] 
+## Questions
+### Who is favoured, the Ducks or the Devils?
+The market makes the New Jersey Devils the favourite at -146, a 56.9% chance once the bookmaker margin is removed; the Anaheim Ducks are +123 (43.1%).
+
+### Who is injured for this game?
+
+Devils: Anton Silaev (Injured Reserve), Brett Pesce (Injured Reserve), Luke Hughes (Day-To-Day). Ducks: Ville Husso (Out), Troy Terry (Injured Reserve), Jeff Malott (Injured Reserve), Tim Washe (Injured Reserve). Source: ESPN injury report.
+----------------------------------------
+FORRÁS: Ducks Morning Skate: Preview vs New Jersey Devils, Injury Updates, How to Watch, Lines, Odds (https://www.thesportingtribune.com/2025/11/02/anaheim-ducks-new-jersey-devils-preview-injury-update-how-to-watch-lines-odds)
+TARTALOM:
+# Ducks Morning Skate: Preview vs New Jersey Devils, Injury Updates, How to Watch, Lines, Odds
+Line: NJD -1.5
+
+O/U: 6.5
+
+Projected Starting Goaltenders: Ducks - Lukáš Dostál; Devils - Jake Allen
+
+Injuries: Ducks - Radko Gudas (OUT, lower-body), Mikael Granlund (OUT, lower-body), Ryan Strome (IR, upper-body); Devils - Connor Brown (day-to-day,), Cody Glass (IR), Brett Pesce (OUT, upper-body)
+
+ANAHEIM, Calif. – As the calendar turns to November, the schedule does not let up after the first 10 games of the season for the Anaheim Ducks.
+----------------------------------------
+FORRÁS: New Jersey Devils at Anaheim Ducks, Jan 1, 2027: Time & TV (https://www.nhlschedule.org/games/2026020652/new-jersey-devils-at-anaheim-ducks)
+TARTALOM:
+# New Jersey Devils at Anaheim Ducks — Jan 1, 2027
+## Goalie comparison · 2026-27 · Regular season · starters not confirmed
+| Goalie comparison · 2026-27 · Regular season · starters not confirmed |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|
+| Team | Goalie | GP | W–L–OT | GAA | SV% | SO |
+| NJD | Jake Allen | 15 | 9-6-0 | 3.30 | .875 | 0 |
+| NJD | Connor Hellebuyck | 22 | 16-5-0 | 2.45 | .905 | 1 |
+| ANA | Ville Husso | 17 | 7-6-1 | 3.08 | .878 | 0 |
+| ANA | Lukas Dostal | 20 | 7-10-1 | 3.98 | .850 | 0 | [...] 
+### Skater season statistics · 2026-27 · Regular season
+| Skater season statistics · 2026-27 · Regular season |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+| ANA | M. Granlund | C | 39 | 11 | 28 | 39 | 20:39 |
+| ANA | T. Luneau | D | 40 | 6 | 17 | 23 | 20:08 |
+| NJD | B. Steeves | L | 3 | 0 | 1 | 1 | 7:57 |
+| NJD | J. Boqvist | C | 38 | 8 | 8 | 16 | 11:11 |
+| NJD | J. Siegenthaler | D | 40 | 1 | 13 | 14 | 20:06 |
+| NJD | L. Evangelista | R | 37 | 8 | 19 | 27 | 17:04 | [...] 
+### Goalie season statistics · 2026-27 · Regular season
+| Goalie season statistics · 2026-27 · Regular season |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Team | Goalie | GP | W | L | OT | GAA | SV% | Saves | Shots faced | SO |
+| NJD | J. Allen | 15 | 9 | 6 | 0 | 3.30 | .875 | 342 | 391 | 0 |
+| ANA | L. Dostal | 20 | 7 | 10 | 1 | 3.98 | .850 | 385 | 453 | 0 |
+| ANA | V. Husso | 17 | 7 | 6 | 1 | 3.08 | .878 | 325 | 370 | 0 |
+| NJD | C. Hellebuyck | 22 | 16 | 5 | 0 | 2.45 | .905 | 493 | 545 | 1 |
+----------------------------------------
+FORRÁS: Anaheim Ducks Injury Report, Starting Goalies & Schedule (https://slamwager.com/teams/nhl/anaheim-ducks)
+TARTALOM:
+NHL · 2026-27
+
+# Anaheim Ducks
+
+Injury updates, recent form, schedules and results for Anaheim Ducks. Open a game for current Polymarket markets and any published Slam Pick.
+
+## Next games
+
+Jan 1
+
+## New Jersey Devils at Anaheim Ducks
+
+See who’s available for both teams. True Strength looks at who’s playing, who each team has faced, and how they match up. [...] 
+
+## Ducks injury report
+| Player | Pos | Status |
+|---|---|---|
+| Ville Husso | G | Out |
+| Jeff Malott | LW | Injured Reserve |
+| Tim Washe | C | Injured Reserve |
+| Troy Terry | RW | Injured Reserve | [...] 
+
+## Next game
+MLSpreadTotal
+
+Devils
+
+-144Last seen
+
+-1.5Last seen
+
+O 6.5Last seen
+
+Ducks
+
++138Last seen+1.5Last seenU 6.5Last seen
+----------------------------------------
+FORRÁS: Devils vs. Ducks (Jan 1, 2027) Live Score - ESPN (https://www.espn.com/nhl/game/_/gameId/401893044/devils-ducks)
+TARTALOM:
+# New Jersey Devils @ Anaheim Ducks
+## Team Stats
+### Injury Report
+| Name, Pos | Status | Est. Return Date |
+|---|---|---|
+| D | OUT | Jan 1 |
+| D | IR-LT | Jan 30 | [...] 
+| G | OUT | Feb 9 |
+| RW | IR | Jan 3 |
+| LW | IR | Jan 5 |
+| C | IR | Jan 16 | [...] 
+| DATE | OPP | RESULT |
+|---|---|---|
+| 12/27/26 | vs | W4-3 |
+| 12/22/26 | vs | W3-1 |
+| 12/20/26 | @ | L3-2 |
+| 12/18/26 | @ | L3-2 |
+| 12/16/26 | vs | W4-2 |
+----------------------------------------
+FORRÁS: New Jersey Devils Goalie Out with Injury - Last Word On Hockey (https://lastwordonsports.com/hockey/2025/01/24/new-jersey-devils-goalie-out-with-injury)
+TARTALOM:
+# New Jersey Devils Goalie Out with Injury
+The New Jersey Devils got some bad news on Friday as Jacob Markstrom is injured and has been ruled out four to six weeks. News emerged that the nature of the ailment is a sprained MCL. Markstrom will miss the remainder of the schedule leading up to the Four Nations break. The Devils staff will then start a rehab program for the Swedish goalie. [...] 
+## Jacob Markstrom Injured; Out 4-6 Weeks
+He has played for the Florida Panthers, Vancouver Canucks, Calgary Flames and the Devils across his 15-year NHL career. The soon-to-be 35-year-old has been a great pickup for the Devils since coming over from the Flames in the most-recent off-season. He has a 21-9-5 mark with a 2.20 goals-against-average and .912 save percentage. The Gavle, Sweden native also has three shutouts this season. [...] Markstrom has a career-mark of 236-205-62 with 23 career shutouts. The veteran goalie also has a career GAA of 2.69 and save percentage of .909.
+
+### What It Means
+
+The injury means will see plenty of Jake Allen in the pipes as the Devils try to keep pace in the Eastern Conference. New Jersey finally got on track with its win over Boston on Thursday. However, it will sting not having its number one for a bit.
+----------------------------------------
+FORRÁS: Devils vs. Ducks: Where to Watch, TV Channel and Time (Jan. 1) (https://www.fubo.tv/news/nhl/how-to-stream-new-jersey-devils-at-anaheim-ducks-live-tv-channel)
+TARTALOM:
+# Stat Leaders
+|  | New Jersey Devils | Anaheim Ducks |
+|---|---|---|
+| Goals | Nico Hischier: 20G, 16A, 36 PTS | Cutter Gauthier: 32G, 15A, 47 PTS |
+| Assists | Jack Hughes: 18G, 34A, 52 PTS | Jackson LaCombe: 3G, 37A, 40 PTS |
+| Points | Jack Hughes: 18G, 34A, 52 PTS | Cutter Gauthier: 32G, 15A, 47 PTS |
+| Penalty Minutes | Brenden Dillon: 52 PIM | A.J. Greer: 53 PIM |
+| Goalie | Connor Hellebuyck: 16-6-0, 2.57 GAA | Ville Husso: 7-6-1, 3.08 GAA | [...] 
+
+# What to Watch For
+The goaltending comparison starts with Connor Hellebuyck, who has a 2.57 GAA and 16 wins for New Jersey. Jake Allen is at 3.3 with 9 wins. Anaheim’s options look different. Laurent Brossoit has a 3.28 GAA and 5 wins, and Lukas Dostal has 7 wins with a 3.99 GAA. Ville Husso is out with a lower-body injury, and Brossoit was brought up from the minors as a result.
+----------------------------------------
 
 
 ==================================================
@@ -410,8 +2648,237 @@ MECCS: [NHL] San Jose Sharks vs Philadelphia Flyers (UTC: 2027-01-01T21:00Z)
               The Associated Press created this story using technology provided by <a href="https://www.dataskrive.com/">Data Skrive</a> and data 
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Philadelphia Flyers vs San Jose Sharks Picks, Prediction and NHL Preview – Fri, Jan 1 (https://www.tonyspicks.com/2026/12/31/flyers-vs-sharks-prediction-picks-1-1-27)
+TARTALOM:
+# Flyers vs Sharks Expert Picks
+## Tom Reighard's Pick: San Jose Sharks -108
+Tom has Owen Tippett out for Philadelphia with a lower-body injury and Nikita Grebenkin out with an upper-body injury. For San Jose he lists goalie Yaroslav Askarov as day-to-day with a hand injury, Michael Misa day-to-day with an upper-body injury and Zack Ostapchuk out with a lower-body injury. The injury report has Tippett, Askarov and Ostapchuk on injured reserve and Misa day-to-day; Grebenkin isn’t on it. [...] 
+# Flyers vs Sharks Injury Report
+## Flyers Injuries
+| Player | Status | Injury |
+|---|---|---|
+| Owen Tippett, RW | Injured Reserve | Lower Body | [...] 
 
+## Sharks Injuries
+| Player | Status | Injury |
+|---|---|---|
+| Michael Misa, C | Day-To-Day | Upper Body |
+| Yaroslav Askarov, G | Injured Reserve | Hand |
+| Zack Ostapchuk, C | Injured Reserve | Lower Body |
+----------------------------------------
+FORRÁS: Flyers vs. Sharks Time, TV & Live Stream – 1/1/2027 - NewsBreak (https://www.newsbreak.com/iheartsports-399562707/5101572820741-flyers-vs-sharks-time-tv-live-stream-1-1-2027)
+TARTALOM:
+# Flyers vs. Sharks Time, TV & Live Stream – 1/1/2027
+## Flyers vs. Sharks Top Players
+#### Flyers
+- One of Philadelphia's top offensive players this season is Matvei Michkov, who has put up 28 points in 38 games.
+- With nine goals and 17 assists, Denver Barkey is one of the most important contributors for Philadelphia with his 26 points (0.7 per game).
+- On 66 shots (for 10 goals) and 15 assists, Christian Dvorak has contributed 25 points this season.
+- In 24 games played this season, Joseph Woll (9-12-3) has allowed 70 goals. [...] 
+
+#### Sharks
+- Macklin Celebrini has scored 17 goals (0.4 per game) and put up 41 assists (1.0 per game), contributing to the San Jose offense with 58 total points (1.3 per game). He averages 3.5 shots per game, shooting 11.3%.
+- Will Smith is a top offensive contributor for San Jose with 36 total points this season. He has scored 19 goals and added 17 assists in 43 games. [...] 
+## Flyers vs. Sharks Injury Report
+#### Flyers
+
+Owen Tippett: Out (Lower Body),
+
+Nikita Grebyonkin: Out (Upper Body)
+
+#### Sharks
+
+Michael Misa: Day-To-Day (Upper Body),
+
+Yaroslav Askarov: Out (Hand),
+
+Zack Ostapchuk: Out (Lower Body)
+
+Sign up for ESPN+ to watch the Flyers square off against Sharks.
+----------------------------------------
+FORRÁS: San Jose Sharks vs Philadelphia Flyers Prediction & Odds (https://www.sportbotai.com/news/san-jose-sharks-vs-philadelphia-flyers-prediction-2027)
+TARTALOM:
+# San Jose Sharks vs Philadelphia Flyers Prediction & Preview (Jan 1, 2027)
+## Points leaders and goalies
+Flyers
+- Matvei Michkov16 G, 12 A in 38 GP
+- Denver Barkey9 G, 17 A in 37 GP
+- Christian Dvorak10 G, 15 A in 41 GP
+- GoalieJoseph Woll9-12-3, 2.92 GAA, .896 SV% in 24 GP
+- GoalieDan Vladar5-7-4, 3.12 GAA, .885 SV% in 16 GP
+Sharks
+- Macklin Celebrini17 G, 41 A in 41 GP
+- Will Smith19 G, 17 A in 43 GP
+- Ivar Stenberg15 G, 19 A in 42 GP
+- GoalieYaroslav Askarov10-12-2, 3.35 GAA, .887 SV% in 27 GP
+- GoalieAlex Nedeljkovic11-6-1, 3.18 GAA, .893 SV% in 18 GP [...] 
+
+## Injury report
+Flyers
+- Owen TippettInjured Reserve · listed Dec 22
+- Nikita GrebenkinInjured Reserve · listed Oct 10
+Sharks
+- Yaroslav AskarovInjured Reserve · listed Dec 31
+- Zack OstapchukInjured Reserve · listed Dec 28
+- Michael MisaDay-To-Day · listed Dec 30 [...] 
+## Questions
+### Who is favoured, the Sharks or the Flyers?
+The market makes the Philadelphia Flyers the favourite at -110, a 50.1% chance once the bookmaker margin is removed; the San Jose Sharks are -109 (49.9%).
+
+### Who is injured for this game?
+
+Flyers: Owen Tippett (Injured Reserve), Nikita Grebenkin (Injured Reserve). Sharks: Yaroslav Askarov (Injured Reserve), Zack Ostapchuk (Injured Reserve), Michael Misa (Day-To-Day). Source: ESPN injury report.
+----------------------------------------
+FORRÁS: Flyers vs. Sharks (1 Jan, 2027) Pregame - ESPN (https://africa.espn.com/nhl/preview/_/gameId/401893045)
+TARTALOM:
+# Flyers bring losing streak into matchup with the Sharks
+San Jose is 11-7-1 at home and 21-19-3 overall. The Sharks serve 11.6 penalty minutes per game to rank fourth in the league.
+
+Philadelphia has a 6-12-3 record on the road and a 15-19-7 record overall. The Flyers are 5-9-6 in games decided by a goal.
+
+Friday's game is the first time these teams square off this season.
+
+TOP PERFORMERS: Will Smith has 19 goals and 17 assists for the Sharks. Ivar Stenberg has five goals and six assists over the past 10 games. [...] Jamie Drysdale has three goals and 19 assists for the Flyers. Christian Dvorak has scored five goals and added two assists over the past 10 games.
+
+LAST 10 GAMES: Sharks: 8-2-0, averaging 3.7 goals, 6.3 assists, 4.9 penalties and 15.6 penalty minutes while giving up 2.8 goals per game.
+
+Flyers: 5-4-1, averaging 2.9 goals, 4.5 assists, 3.2 penalties and 7.5 penalty minutes while giving up 2.2 goals per game. [...] INJURIES: Sharks: Yaroslav Askarov: out (hand), Michael Misa: day to day (upper body), Zack Ostapchuk: out (lower body).
+
+Flyers: Owen Tippett: out (lower body), Nikita Grebenkin: out (upper-body).
+
+\------
+
+The Associated Press created this story using technology provided by Data Skrive and data from Sportradar.
+----------------------------------------
+FORRÁS: Flyers vs. Sharks Prediction, Odds & Props (Jan 1) | OPTIMAL (https://www.optimal-bet.com/nhl/games/e8e8a18c-a589-44ff-984c-a4efd37fa383/flyers-at-sharks-2027-01-01)
+TARTALOM:
+# Flyers vs. Sharks
+49%Win probability SJS
+
+51%
+
+The San Jose Sharks host the Philadelphia Flyers on Friday, January 1 at 4:00 PM ET at SAP Center at San Jose. The Sharks are moneyline favorites at -116 and the total is 5.5. OPTIMAL's fair odds give the Sharks a 51% chance to win and the Flyers 49%. This page compares puck line, total and moneyline odds across sportsbooks, alternate lines included, alongside the injury report and player props. [...] 
+
+## Goalies
+Goalies are usually confirmed close to puck drop.
+
+## Injury report
+
+### Philadelphia Flyers
+
+No injuries listed
+
+### San Jose Sharks
+
+No injuries listed
+
+## Player props
+
+Open a player for lines, projections and game logs
+
+### Philadelphia Flyers
+
+No props posted yet
+
+### San Jose Sharks
+
+No props posted yet
+----------------------------------------
+FORRÁS: San Jose Sharks vs. Philadelphia Flyers - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/philadelphia-flyers-vs-san-jose-sharks-2027-1-1-15-00)
+TARTALOM:
+# San Jose Sharks vs. Philadelphia Flyers - January 01, 2027
+Flyers logo Sharks logo
+
+SAP Center at San Jose
+
+Injuries logoD. Vladar-avatar
+
+D. Vladar
+
+N. Grebenkin-avatar
+
+N. Grebenkin
+
+O. Tippett-avatar
+
+O. Tippett
+
+Injuries logoI. Chernyshov-avatar
+
+I. Chernyshov
+
+Q. Musty-avatar
+
+Q. Musty
+
+Y. Askarov-avatar
+
+Y. Askarov
+
+Team Comparison PHI logo SJ logo
+
+PHI logo
+
+PHI
+
+SJ
+
+SJ logo
+
+League Rankings
+
+PHI logo
+
+SJ SJ logo
+
+SJ logo [...] 
+
+Season Leaders PHI logoPHI avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
+
+PHI logo
+
+SJ SJ logo
+
+SJ logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
+----------------------------------------
+FORRÁS: NHL Injury Report Today: Who Is Out for Every Game (https://www.scoresandstats.com/blog/nhl-injury-report)
+TARTALOM:
+# Goalies on the injury report
+| Team | Goalie | ESPN status | Injury or reason | ESPN return date |
+|---|---|---|---|---|
+| Detroit Red Wings | Sam Montembeault | Injured Reserve | Lower Body | Dec 31 |
+| Buffalo Sabres | Ukko-Pekka Luukkonen | Day-To-Day | Lower Body | Dec 28 |
+| Edmonton Oilers | Frederik Andersen | Injured Reserve | Knee | Jan 30, 2027 |
+| San Jose Sharks | Yaroslav Askarov | Injured Reserve | Hand | Jan 9, 2027 | [...] 
+| Colorado Avalanche | Mackenzie Blackwood | Out | Ankle | Jan 16, 2027 |
+| Colorado Avalanche | Trent Miner | Out | Lower Body | Sep 15, 2027 |
+| Toronto Maple Leafs | Elvis Merzlikins | Injured Reserve | Shoulder | Apr 3, 2027 |
+| Anaheim Ducks | Ville Husso | Out | Lower Body | Dec 29 | [...] 
+# San Jose Sharks at Winnipeg Jets, Mon Dec 28, 8:00 p.m. ET
+| Team | Player | Position | ESPN status | Injury or reason | ESPN return date |
+|---|---|---|---|---|---|
+| Sharks | Michael Misa | Center | Day-To-Day | Upper Body | Dec 28 |
+| Sharks | Igor Chernyshov | Left Wing | Injured Reserve | Upper Body | Dec 28 |
+| Sharks | Quentin Musty | Left Wing | Injured Reserve | Upper Body | Jan 1, 2027 |
+| Sharks | Yaroslav Askarov | Goaltender | Injured Reserve | Hand | Jan 9, 2027 |
+----------------------------------------
+FORRÁS: Flyers vs. Sharks: Where to Watch, TV Channel and Time (Jan. 1) (https://www.fubo.tv/news/nhl/philadelphia-flyers-vs-san-jose-sharks-where-to-watch-january-1-2027)
+TARTALOM:
+# Stat Leaders
+|  | Philadelphia Flyers | San Jose Sharks |
+|---|---|---|
+| Goals | Matvei Michkov: 16G, 12A, 28 PTS | Will Smith: 19G, 17A, 36 PTS |
+| Assists | Jamie Drysdale: 3G, 19A, 22 PTS | Macklin Celebrini: 17G, 41A, 58 PTS |
+| Points | Matvei Michkov: 16G, 12A, 28 PTS | Macklin Celebrini: 17G, 41A, 58 PTS |
+| Penalty Minutes | Porter Martone: 43 PIM | Ty Dellandrea: 51 PIM |
+| Goalie | Joseph Woll: 9-12-3, 2.92 GAA | Alex Nedeljkovic: 11-6-1, 3.18 GAA | [...] 
+
+# What to Watch For
+The goaltending numbers frame the game. Alex Nedeljkovic has a 3.18 GAA and 11 wins for San Jose. Joseph Woll has a 2.92 GAA and 9 wins for Philadelphia, while Dan Vladar has a 3.12 GAA and 5 wins. San Jose’s Yaroslav Askarov (3.35 GAA, 10 wins) is out with a hand injury. [...] 
+# Philadelphia Flyers Injury Report
+Owen Tippett – Lower Body (Out) – The Philadelphia Flyers placed F Owen Tippett on injured reserve on Tuesday (Dec. 22).  
+Nikita Grebenkin – Upper-body (Out) – The Philadelphia Flyers placed F Nikita Grebenkin on injured reserve and is expected to miss at least four months.
+----------------------------------------
 
 
 ==================================================
@@ -428,17 +2895,532 @@ MECCS: [NHL] Pittsburgh Penguins vs Minnesota Wild (UTC: 2027-01-01T23:00Z)
 - [ESPN Injury] Minnesota Wild: Yakov Trenin (Injured Reserve - Lower Body)
 
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Wild vs Penguins Prediction: 14-5-3 Road Pace (Jan 1) (https://saintpicks.com/blog/wild-vs-penguins-prediction-picks-jan-1-2027)
+TARTALOM:
+# Wild vs Penguins Prediction: 14-5-3 Road Pace (Jan 1)
+## Goaltending and injuries
+| Team | Projected goalies (not confirmed) | Reported injuries (as of Dec 22, 2026) |
+|---|---|---|
+| Minnesota | Jesper Wallstedt (2.41 GAA, .904 SV%) / Filip Gustavsson (3.58 GAA, .838 SV%) | Yakov Trenin (lower body) | [...] 
+| Pittsburgh | Arturs Silovs (3.17 GAA, .880 SV%) / Sergei Murashov (3.11 GAA, .893 SV%) | Evgeni Malkin (upper body), Samuel Girard (undisclosed), Rickard Rakell (upper body), Ryan Graves (knee), Egor Chinakhov (lower body), Trevor van Riemsdyk (upper body), Blake Lizotte (lower body) | [...] 
+Minnesota enters the break nearly healthy, with only Yakov Trenin on the Dec 22 injury report and Kirill Kaprizov back on the top line alongside Joel Eriksson Ek and Matt Boldy. Pittsburgh had seven players listed as injured on Dec 22, including Evgeni Malkin and Rickard Rakell, and neither Arturs Silovs (.880 SV%) nor Sergei Murashov (.893 SV%) has matched Jesper Wallstedt's 2.41 GAA.
 
+Verified record:401 settled·69.6% win rate·+12.3% ROI—See every result
+----------------------------------------
+FORRÁS: Injury Report | Minnesota Wild (https://www.nhl.com/wild/team/injury-report)
+TARTALOM:
+Stay up to date on the Minnesota Wild's latest injuries, player statuses and return timelines throughout the 2026-27 season.
+
+View Additional Injury Updates [...] 
+
+# 2026-27 Injury Report
+| PLAYER | INJURY | DATE OF INJURY | GAMES MISSED | RETURN |
+|---|---|---|---|---|
+| F Yakov Trenin | Lower Body | 12/05/26 | 4 | Injured Reserve |
+| Kirill Kaprizov | Lower Body | 12/12/26 | 2 | Injured Reserve |
+----------------------------------------
+FORRÁS: Pittsburgh Penguins vs Minnesota Wild Prediction & Odds (https://www.sportbotai.com/news/pittsburgh-penguins-vs-minnesota-wild-prediction-2027)
+TARTALOM:
+# Pittsburgh Penguins vs Minnesota Wild Prediction & Preview (Jan 1, 2027)
+## Points leaders and goalies
+Wild
+- Kirill Kaprizov23 G, 35 A in 38 GP
+- Matt Boldy19 G, 27 A in 41 GP
+- Quinn Hughes10 G, 34 A in 35 GP
+- GoalieJesper Wallstedt20-6-6, 2.43 GAA, .904 SV% in 33 GP
+- GoalieFilip Gustavsson4-2-0, 3.47 GAA, .840 SV% in 7 GP
+Penguins
+- Evgeni Malkin11 G, 22 A in 33 GP
+- Erik Karlsson6 G, 27 A in 40 GP
+- Sidney Crosby14 G, 14 A in 40 GP
+- GoalieArturs Silovs9-13-1, 3.48 GAA, .869 SV% in 23 GP
+- GoalieSergei Murashov6-9-2, 3.28 GAA, .888 SV% in 17 GP [...] 
+
+## Injury report
+Wild
+- Zach BogosianInjured Reserve · listed Dec 28
+- Yakov TreninInjured Reserve · listed Dec 12
+Penguins
+- Rickard RakellInjured Reserve · listed Dec 18
+- Blake LizotteInjured Reserve · listed Dec 18
+- Owen PickeringOut · listed Dec 16
+- Egor ChinakhovInjured Reserve · listed Dec 16
+- Ryan GravesInjured Reserve · listed Sep 27 [...] 
+## Questions
+### Who is injured for this game?
+Wild: Zach Bogosian (Injured Reserve), Yakov Trenin (Injured Reserve). Penguins: Rickard Rakell (Injured Reserve), Blake Lizotte (Injured Reserve), Owen Pickering (Out), Egor Chinakhov (Injured Reserve), Ryan Graves (Injured Reserve). Source: ESPN injury report.
+----------------------------------------
+FORRÁS: Minnesota Wild at Pittsburgh Penguins - NHL Game Summary - Jan 01, 2027 | USA TODAY (https://sportsdata.usatoday.com/hockey/nhl/summary/2999389)
+TARTALOM:
+RSN Pittsburgh Penguins PIT 15-21-3 , 8th in Metropolitan, 15th in Eastern 15-21-3 Summary Stats News Odds Advertisement Game Info PPG Paints Arena Pittsburgh, Pennsylvania Coverage NHL, MWHN, SNPT, RSN Standings Wild 1st in Western Central Penguins 8th in Eastern Metropolitan View All Game Odds Highlights & Analysis Injuries Wild Penguins Minnesota Wild Zach Bogosian D Day-to-Day Dec 26 Lower-body injury - left game Yakov Trenin C Day-to-Day Dec 05 Lower body injury Danila Yurov RW Day-to-Day [...] Wild Full Injuries Pittsburgh Penguins Connor Dewar C Injured-Reserve Dec 27 Lower body injury Samuel Girard D Day-to-Day Dec 22 Lower body injury Evgeni Malkin C Injured-Reserve Dec 18 Upper body injury Blake Lizotte C Injured-Reserve Dec 17 Undisclosed injury Rickard Rakell RW Day-to-Day Dec 17 Upper body injury - left game Trevor van Riemsdyk D Day-to-Day Dec 11 Upper body injury Egor Chinakhov RW Day-to-Day Nov 25 Undisclosed injury Nick Robertson LW Day-to-Day Nov 20 Lower body injury [...] Elmer Soderblom LW Day-to-Day Oct 27 Upper-body injury Ben Kindel C Day-to-Day Oct 20 Hospitalized due to medical episode. Bryan Rust RW Day-to-Day Oct 19 Lower body injury - left game Trevor van Riemsdyk D Day-to-Day Oct 10 lower body injury Ryan Graves D Day-to-Day Sep 27 lower body Justin Brazeau RW Day-to-Day Sep 27 lower body Bryan Rust RW Day-to-Day Sep 26 Upper body Gabriel D'Aigle G Day-to-Day Sep 24 undisclosed View Penguins Full Injuries View Full Injuries
+----------------------------------------
+FORRÁS: Minnesota Wild vs Pittsburgh Penguins Prediction and Picks for Friday, January 1, 2027 (https://picksandparlays.net/free-picks/nhl/minnesota-wild-vs-pittsburgh-penguins-prediction-and-picks-for-friday-january-1-2027)
+TARTALOM:
+# Minnesota Wild vs Pittsburgh Penguins Prediction and Picks for Friday, January 1, 2027
+## Minnesota Looks to Build on Monday's Victory
+Injuries: Zach Bogosian and Yakov Trenin are both out.
+
+## Pittsburgh Continues to Struggle Defensively
+
+Sidney Crosby scored twice against Carolina, and Tommy Novak and Ville Koivunen each scored once. Sergei Murashov made 24 saves. Pittsburgh erased a two-goal deficit before allowing three unanswered goals in the third period. The Penguins allowed 15 goals in two consecutive losses to Carolina. [...] Erik Karlsson leads Pittsburgh in points with 33, assists with 27 and power play assists with 10. Novak leads in goals with 14, followed by Crosby with 13. Injured Rickard Rakell leads in power play goals with four. Arturs Silovs is 9-12-1 with a 3.39 goals-against average, an .873 save percentage and two shutouts.
+- Goals per game: 3.03
+- Goals allowed per game: 3.62
+- Shots per game: 27.4
+- Power play: 17.0%
+- Penalty kill: 78.6% [...] 
+Injuries: Samuel Girard, Rickard Rakell, Blake Lizotte, Owen Pickering and Egor Chinakhov are all out.
+
+## Minnesota Wild vs Pittsburgh Penguins Prediction
+
+Minnesota has won 14 of its 22 road games and ranks seventh in scoring and fourth in goals allowed per game. Pittsburgh ranks 28th in goals allowed and has won just nine of 21 home games. Kaprizov, Boldy and Hughes have combined for 148 points, giving Minnesota several dangerous scoring options against Pittsburgh's struggling defense.
+----------------------------------------
+FORRÁS: Pittsburgh Penguins vs. Minnesota Wild - January 01, 2027 | Live Scores, Updates, Odds, Injury News and Recaps | Bleacher Report (https://bleacherreport.com/game/minnesota-wild-vs-pittsburgh-penguins-2027-1-1-17-00)
+TARTALOM:
+# Pittsburgh Penguins vs. Minnesota Wild - January 01, 2027
+Wild logo Penguins logo
+
+PPG Paints Arena
+
+Injuries logoM. Foligno-avatar
+
+M. Foligno
+
+Z. Bogosian-avatar
+
+Z. Bogosian
+
+Y. Trenin-avatar
+
+Y. Trenin
+
+Injuries logoC. Dewar-avatar
+
+C. Dewar
+
+B. Lizotte-avatar
+
+B. Lizotte
+
+E. Chinakhov-avatar
+
+E. Chinakhov
+
+E. Malkin-avatar
+
+E. Malkin
+
+R. Graves-avatar
+
+R. Graves
+
+R. Rakell-avatar
+
+R. Rakell
+
+S. Girard-avatar
+
+S. Girard
+
+T. van Riemsdyk-avatar
+
+T. van Riemsdyk [...] 
+
+Team Comparison MIN logo PIT logo
+
+MIN logo
+
+MIN
+
+PIT
+
+PIT logo
+
+League Rankings
+
+MIN logo
+
+PIT PIT logo
+
+PIT logo
+
+Season Leaders MIN logoMIN avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar avatar
+
+MIN logo
+
+PIT PIT logo
+
+PIT logoavataravataravataravataravataravataravataravataravataravataravataravataravataravatar
+----------------------------------------
+FORRÁS: Injury Timeline Updated for Wild’s Other Swedish Goalie - Yahoo Sports (https://sports.yahoo.com/articles/injury-timeline-updated-wild-other-232800768.html)
+TARTALOM:
+# Injury Timeline Updated for Wild’s Other Swedish Goalie
+Unfortunately, that was most of the good news on the injury front, where the only other official note was captain Jared Spurgeon being placed on injured reserve. The other injury updates came via head coach John Hynes' pregame press conference. Again, none of them were particularly positive. [...] Let's start at goalie, where Jesper Wallstedt started in net yet again Sunday against the Blue Jackets. From what Hynes told Michael Russo (The Athletic) and other reporters today, we'll be seeing a lot of the 23-year-old Swede for at least the next month.
+
+While Gus Bus has returned to the practice ice, following offseason surgery on his hip, Minnesota's older Swedish goalie (28 y/o) is still "quite a ways" out from returning to the active roster. [...] > Filip Gustavsson, who had hip surgery after last season's playoffs to address a lingering injury, has started getting on the ice. But that doesn't mean he's close to making his season debut.
+> 
+> Coach John Hynes said Sunday that Gustavsson is "quite a ways" away from playing. "I don't think less than a month," Hynes said.
+> 
+> Michael Russo, via The Athletic
+
+Related: MN Wild Goalie Calls Out Blues Goalie for "Dirty Play" on Kirill Kaprizov
+----------------------------------------
+FORRÁS: Penguins Game 20, Home Again; Lines, Goalies, & How to Watch vs. Wild (https://pittsburghhockeynow.com/pittsburgh-penguins-game-20-home-again-lines-goalies-how-to-watch-vs-wild)
+TARTALOM:
+# Penguins Game 20, Home Again; Lines, Goalies, & How to Watch vs. Wild
+Penguins goalie Tristan Jarry remains injured, so Murashov will get one of the starts this weekend, as the Penguins have back-to-back games with Minnesota and Seattle.
+
+Friday will see another rookie in the Penguins’ lineup, as the team demoted Philip Tomasino, placed Ville Koivunen on injured reserve, and also recalled Sam Poulin. Despite being drafted in 2019, Poulin still counts as a rookie because he has only played in 13 NHL games and has not played more than six once. [...] 
+## Penguins Game Notes
+Arturs Silovs’ .917 save percentage is fifth in the NHL.
+
+## Penguins-Wild Injuries
+
+Penguins: Tristan Jary, Noel Acciari, Justin Brazeau, and Rickard Rakell are still out weeks, but progressing.
+
+Wild Injury List: Ryan Hartman, Nico Sturm, Zach Bogosian, Marco Rossi, Vladimir Tarasenko
+
+Tags: Minnesota Wild Penguins game Penguins lines penguins notes Penguins starting goalie Pittsburgh Penguins   
+ 
+
+Categorized: Penguins Pregame
+
+3What do you think?Post a comment.
+----------------------------------------
 
 
 ==================================================
 MECCS: [Premier League] Leeds United vs Everton (UTC: 2027-01-01T20:00Z)
 ==================================================
 
-[KERESÉS HIBA – csak ESPN adatok szerepelnek: ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com]
+FORRÁS: Leeds vs Everton - live score, predicted lineups and H2H stats (https://www.fotmob.com/en-GB/matches/leeds-united-vs-everton/2fdf72)
+TARTALOM:
+# Leeds United vs Everton — Fri, 1 January 2027, 20:00 UTC
+LeedsLeeds United
+
+‌  
+‌
+
+EvertonEverton
+
+## Injured and suspended players
+
+ 
+
+  Daniel James
+
+  Back injury / Doubtful
+
+  
+
+  Ja­mesBack injuryDoubtful
+ 
+
+  Joe Rodon
+
+  Hamstring injury / Early November 2026
+
+  
+
+  Ro­donHamstring injuryEarly November 2026
+ 
+
+  Mateo Joseph
+
+  Knee injury / Early January 2027
+
+  
+
+  Jo­sephKnee injuryEarly January 2027 [...] 
+## About the match
+* Unavailable players for Leeds United:Daniel James (injury), Joe Rodon (injury), Mateo Joseph (injury). Everton does not have any unavailable players.
+* Team form & Head-to-head history: Compare recent results and see howLeeds United and Everton have performed against each other.
+* TV and streaming info: Find out where to watch the match.
+----------------------------------------
+FORRÁS: Leeds vs Everton predicted lineup · 1 Jan 2027 | Starting 11 (https://starting11.com/fixtures/leeds-vs-everton)
+TARTALOM:
+# Leeds
+GK
+
+RB
+
+CB
+
+CB
+
+LB
+
+CM
+
+CM
+
+CM
+
+RW
+
+ST
+
+LW
+
+Predict Leeds's XI →
+
+### Everton
+
+GK
+
+RB
+
+CB
+
+CB
+
+LB
+
+CM
+
+CM
+
+CM
+
+RW
+
+ST
+
+LW
+
+Predict Everton's XI →
+## Team news
+- FWDJosephKnee Injury - ACLOut
+- MIDAaronsonFoot InjuryOut
+- MIDGudmundssonGroin InjuryDoubtful
+- MIDStachRib InjuryDoubtful
+- FWDBahoyaGroin InjuryDoubtful [...] 
+# Leeds vs Everton record
+About this match
+
+## Leeds vs Everton lineups
+
+Updated
+
+Predicted lineups and team news for Leeds vs Everton in the Premier League on 1 Jan 2027. Build your Starting 11 before kickoff and see how the crowd expects both teams to line up. Confirmed XIs are added the moment they are announced, usually about an hour before the 8pm GMT kickoff.
+
+What is the predicted lineup for Leeds vs Everton?
+----------------------------------------
+FORRÁS: Leeds United vs Everton Predicted Lineups & XI (1 Jan) (https://touchlinewire.com/match/1557552/leeds-united-vs-everton)
+TARTALOM:
+# Leeds United vs Everton Predicted Starting 11 & Lineups
+## What is the predicted Leeds United vs Everton starting 11 (1 Jan)?
+Under David Moyes (4-2-3-1), Everton's projected starting 11 is: GK: Jordan Pickford; DEF: Vitalii Mykolenko, Jarrad Branthwaite, Michael Keane; MID: Merlin Röhl, Hayden Hackney, James Garner, Jack Grealish, Kiernan Dewsbury-Hall, Tyler Dibling; FWD: Thierno Barry. Customize formations and export a 1080×1350 matchday graphic in the Interactive 2D Pitch Builder or inspect starter-filtered Leeds United vs Everton Per-90 Bet Builder Stats. [...] 
+## Leeds United (Home)
+### Expected Starting 11
+#### Injury & Fitness Updates
+- Okafor: Knock - 75% chance of playing (75% chance)
+- James: Hamstring injury - Unknown return date (0% chance)
+- Mateo Joseph: Knee injury - Unknown return date (0% chance)
+## Everton (Away)
+
+4-2-3-1
+
+Manager: David Moyes [...] 
+- GK: Jordan Pickford
+- DEF: Vitalii Mykolenko
+- DEF: Jarrad Branthwaite
+- DEF: Michael Keane
+- MID: Merlin Röhl
+- MID: Hayden Hackney
+- MID: James Garner
+- MID: Jack Grealish
+- MID: Kiernan Dewsbury-Hall
+- MID: Tyler Dibling
+- FWD: Thierno Barry
+Penalties: Thierno Barry / James Garner
+
+Free Kicks: James Garner
+#### Injury & Fitness Updates
+- Nørgaard: Achilles injury - Unknown return date (0% chance)
+----------------------------------------
+FORRÁS: Leeds United vs Everton: kick-off time, line-ups and team news (Fri 1 Jan) | Football Fixtures (https://football-fixtures.co.uk/match/leeds-united-vs-everton-2027-01-01)
+TARTALOM:
+Preview
+
+Premier League· Matchday 19 · Friday, 1 January 2027Leeds United crest
+
+Leeds United
+
+7th · 24 ptsWWLWD
+
+20:00
+
+Kick-off, UK time
+
+Everton crest
+
+Everton
+
+LDLDL13th · 18 pts
+
+Out for Leeds United
+
+D. James
+
+Hamstring Injury · back 18 Dec
+
+N. Okafor
+
+Calf Injury · back 31 Dec
+
+M. Joseph
+
+Knee Injury · back 10 Jan 2027
+
+B. Aaronson
+
+Foot Injury · back 10 Mar 2027
+
+Out for Everton
+
+C. Nørgaard
+
+Achilles Tendon Injury · back 20 Dec
+
+Head to head, 33 meetings
+
+10Leeds United
+
+13Draws [...] 
+
+10Everton
+
+# Leeds United vs Everton
+
+Leeds United v Everton kicks off at 20:00 UK time on Friday, 1 January 2027 at Elland Road, Leeds, in the Premier League (Matchday 19). Here are the predicted line-ups, who is injured or suspended, recent form and the head to head; confirmed teams appear about an hour before kick-off.
+
+## Form
+
+Last five matches
+
+Leeds UnitedWWLWD
+
+D12 Decat Liverpool
+
+0-0
+
+Liverpool FC crest
+
+W5 Decv Ipswich Town
+
+2-1
+
+Ipswich Town crest
+
+L2 Decat Man City
+
+2-0
+----------------------------------------
+FORRÁS: Everton XI vs Leeds United – Predicted lineup and team news - Yahoo Sports (https://sports.yahoo.com/soccer/articles/everton-xi-vs-leeds-united-050000257.html)
+TARTALOM:
+# Everton XI vs Leeds United – Predicted lineup and team news
+Christian Nørgaard is the only absentee, still recovering from the Achilles surgery he had last month. Harrison Armstrong came off with cramp late on against City, but Moyes confirmed he is fit: "He's fine." Other players who cramped up are also available. Everton have no new injury concerns and no suspension concerns going into the game.
+
+Jack Grealish returns after missing the City game because his loan agreement made him ineligible against his parent club. [...] Thierno Barry, Everton's leading scorer with 13 goals in all competitions, started on the bench against City and could return. Tyrique George and Brennan Johnson are expected to drop out if he does. Barry has seven league goals from 50 shots this season, and Dewsbury-Hall has created 34 chances in 1,592 minutes. Grealish is tipped to start alongside Carlos Alcaraz and Kiernan Dewsbury-Hall in the attacking midfield line. [...] Everton possible starting XI: Pickford; O'Brien, Tarkowski, Branthwaite, Mykolenko; Armstrong, Garner; Alcaraz, Dewsbury-Hall, Grealish; Barry
+
+The Premier League match kicks off at 8pm on Friday 1 January 2027 at Elland Road. Farai Hallam is the referee and John Brooks the VAR.
+
+The match will be broadcast live on Sky Sports in the UK.
+
+Read more – The top assist to goal partnerships in the Premier League so far in 2026/27
+----------------------------------------
+FORRÁS: Leeds United vs Everton – Predicted lineup and team news - Yahoo Sports (https://sports.yahoo.com/soccer/articles/leeds-united-vs-everton-predicted-051500499.html?guccounter=1)
+TARTALOM:
+# Leeds United vs Everton – Predicted lineup and team news
+Brenden Aaronson is out with a foot injury, and Farke said nobody else is due back. Leeds have no new injuries after the Hull game and hope to have everybody else available. Noah Okafor is a question mark after his first start following injury at Hull, and Joe Rodon played his first 90 minutes in a long time there. Anton Stach did not train on Wednesday as a precaution after his cameo, and Gabriel Gudmundsson is back from injury but will be managed carefully. [...] Leeds United possible starting XI: Trafford; Rodon, Elvedi, Muharemović; Bogle, Ampadu, Stach, Justin; Longstaff, Calvert-Lewin, Wilson
+
+The Premier League match kicks off at 8pm on Friday 1 January 2027 at Elland Road. Farai Hallam is the referee and John Brooks the VAR.
+
+The match will be broadcast live on Sky Sports in the UK.
+
+Read more – The top assist to goal partnerships in the Premier League so far in 2026/27
+
+See also – Pochettino says Man Utd wins won't change transfer plans
+----------------------------------------
+FORRÁS: Predicted Lineups: Leeds United vs Everton - 1 Jan 2027 (https://tips.gg/news/football/teams/leeds-united-vs-everton-2027-01-01-lineups)
+TARTALOM:
+# Leeds United Predicted XI
+| Line | \# | Player | Starts in last 6 | Last 3 |
+|---|---|---|---|---|
+| G | 1 | James Trafford | 6/6 | 3/3 |
+| D | 5 | Tarik Muharemovic | 6/6 | 3/3 |
+| D | 24 | James Justin | 6/6 | 3/3 |
+| D | 30 | Nico Elvedi | 6/6 | 3/3 |
+| D | 6 | Joe Rodon | 2/6 | 1/3 |
+| M | 8 | Sean Longstaff | 6/6 | 3/3 |
+| M | 22 | Ao Tanaka | 6/6 | 3/3 |
+| M | 2 | Jayden Bogle | 5/6 | 3/3 |
+| M | 4 | Ethan Ampadu | 5/6 | 2/3 |
+| M | 10 | Harry Wilson | 3/6 | 2/3 |
+| F | 9 | Dominic Calvert-Lewin | 6/6 | 3/3 | [...] 
+# Everton Predicted XI
+| Line | \# | Player | Starts in last 6 | Last 3 |
+|---|---|---|---|---|
+| M | 8 | Kiernan Dewsbury-Hall | 6/6 | 3/3 |
+| M | 37 | James Garner | 5/6 | 2/3 |
+| M | 20 | Tyler Dibling | 5/6 | 2/3 |
+| M | 45 | Harrison Armstrong | 3/6 | 2/3 |
+| M | 19 | Tyrique George | 3/6 | 2/3 |
+| F | 11 | Thierno Barry | 5/6 | 2/3 | [...] 
+# FAQ
+## Who is unavailable for Leeds United vs Everton?
+Leeds United have Mateo Joseph and Brenden Aaronson out injured. Everton are without Christian Nørgaard, who is out injured, and Jack Grealish, who is unavailable through suspension.
+----------------------------------------
+FORRÁS: Leeds United vs Everton: Team News and Predicted Lineups (https://lastwordonsports.com/football/2026/12/31/leeds-united-vs-everton)
+TARTALOM:
+# Leeds United vs Everton: Team News and Predicted Lineups for First PL Game of 2027
+## Leeds United Team News
+Turning his attention to the Everton game, the German said he was ‘thankful’ that there were no new injuries to report, but said some late decisions will be made with the matchday squad.
+
+He added: “I have a few question marks for Noah Okafor, it was his first start after his injury, so we have to see how he can recover.”
+
+Joe Rodon, Anton Stach and Gabriel Gudmundsson have also recently returned from injury, and could be rested. [...] 
+
+## Everton Team News
+Speaking ahead of Leeds United vs Everton, Moyes confirmed that midfielder Harrison Armstrong is available after going off injured against Manchester City in midweek.
+
+The Scot said: “He’s fine. We had a couple of players cramping up. They put in a huge effort and did a brilliant job.”
+
+The Toffees secured a 0-0 draw against City without key man Jack Grealish, who was ineligible to face his parent club. The winger is likely to start at Elland Road. [...] 
+## Leeds United Predicted Lineup
+CM: Ao Tanaka
+
+CM: Ethan Ampadu
+
+AM: Anton Stach
+
+AM: Harry Wilson
+
+ST: Dominic Calvert-Lewin
+
+### Everton Predicted Lineup
+
+GK: Jordan Pickford
+
+RB: Jake O’Brien
+
+CB: James Tarkowski
+
+CB: Jarrad Branthwaite
+
+LB: Vitalii Mykolenko
+
+DM: Harrison Armstrong
+
+DM: James Garner
+
+RW: Merlin Rohl
+
+AM: Kiernan Dewsbury-Hall
+
+LW: Jack Grealish
+
+ST: Thierno Barry
+----------------------------------------
 
 
-
-
-MEGJEGYZÉS: a webkeresés hibázott (ForbiddenError: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com), a fájl ESPN-adatokkal frissült.
